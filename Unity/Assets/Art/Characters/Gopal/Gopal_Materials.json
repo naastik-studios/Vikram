@@ -1,0 +1,447 @@
+{
+ "character": "Gopal",
+ "fbx": "Gopal.fbx",
+ "materials": [
+  {
+   "name": "Gopal_Skin",
+   "albedo": "Gopal_Skin.png",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "smoothness": 1.0,
+   "metallic": 0.0,
+   "alphaClip": -1.0,
+   "twoSided": false,
+   "metalSmooth": "Gopal_Skin_MetalSmooth.png",
+   "normal": "Gopal_Skin_N.png",
+   "detail": "",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "kind": "skin",
+   "detailScale": 1.0
+  },
+  {
+   "name": "Gopal_Cuff",
+   "albedo": "Gopal_Cuff.png",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "smoothness": 0.08,
+   "metallic": 0.0,
+   "alphaClip": -1.0,
+   "twoSided": true,
+   "metalSmooth": "",
+   "normal": "Gopal_Cuff_N.png",
+   "detail": "Handloom",
+   "tiling": [
+    7.645,
+    1.02
+   ],
+   "kind": "cloth",
+   "detailScale": 0.7
+  },
+  {
+   "name": "Gopal_Gold",
+   "albedo": "Gopal_Gold.png",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "smoothness": 0.7,
+   "metallic": 0.9,
+   "alphaClip": -1.0,
+   "twoSided": false,
+   "metalSmooth": "",
+   "normal": "Gopal_Gold_N.png",
+   "detail": "",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "kind": "metal",
+   "detailScale": 1.0
+  },
+  {
+   "name": "Gopal_Hair",
+   "albedo": "Gopal_Hair.png",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "smoothness": 0.5,
+   "metallic": 0.0,
+   "alphaClip": 0.33,
+   "twoSided": true,
+   "metalSmooth": "",
+   "normal": "",
+   "detail": "",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "kind": "hair",
+   "detailScale": 1.0
+  },
+  {
+   "name": "Gopal_Fringe0",
+   "albedo": "Gopal_Fringe0.png",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "smoothness": 0.1,
+   "metallic": 0.0,
+   "alphaClip": -1.0,
+   "twoSided": true,
+   "metalSmooth": "",
+   "normal": "Gopal_Fringe0_N.png",
+   "detail": "",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "kind": "cloth",
+   "detailScale": 1.0
+  },
+  {
+   "name": "Gopal_Fringe1",
+   "albedo": "Gopal_Fringe1.png",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "smoothness": 0.1,
+   "metallic": 0.0,
+   "alphaClip": -1.0,
+   "twoSided": true,
+   "metalSmooth": "",
+   "normal": "Gopal_Fringe1_N.png",
+   "detail": "",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "kind": "cloth",
+   "detailScale": 1.0
+  },
+  {
+   "name": "Gopal_Gamcha",
+   "albedo": "Gopal_Gamcha.png",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "smoothness": 0.12,
+   "metallic": 0.0,
+   "alphaClip": -1.0,
+   "twoSided": true,
+   "metalSmooth": "",
+   "normal": "Gopal_Gamcha_N.png",
+   "detail": "Handloom",
+   "tiling": [
+    5.2,
+    28.256
+   ],
+   "kind": "cloth",
+   "detailScale": 0.7
+  },
+  {
+   "name": "Gopal_Headband",
+   "albedo": "Gopal_Headband.png",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "smoothness": 0.1,
+   "metallic": 0.0,
+   "alphaClip": -1.0,
+   "twoSided": true,
+   "metalSmooth": "",
+   "normal": "Gopal_Headband_N.png",
+   "detail": "Handloom",
+   "tiling": [
+    12.164,
+    0.52
+   ],
+   "kind": "cloth",
+   "detailScale": 0.814
+  },
+  {
+   "name": "Gopal_Eye",
+   "albedo": "Gopal_Eye.png",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "smoothness": 0.82,
+   "metallic": 0.0,
+   "alphaClip": 0.5,
+   "twoSided": false,
+   "metalSmooth": "",
+   "normal": "",
+   "detail": "",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "kind": "",
+   "detailScale": 1.0
+  },
+  {
+   "name": "Gopal_Hipwrap",
+   "albedo": "Gopal_Hipwrap.png",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "smoothness": 0.1,
+   "metallic": 0.0,
+   "alphaClip": -1.0,
+   "twoSided": true,
+   "metalSmooth": "",
+   "normal": "Gopal_Hipwrap_N.png",
+   "detail": "Handloom",
+   "tiling": [
+    20.2,
+    4.5
+   ],
+   "kind": "cloth",
+   "detailScale": 0.8
+  },
+  {
+   "name": "Gopal_Kurta",
+   "albedo": "Gopal_Kurta.png",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "smoothness": 0.1,
+   "metallic": 0.0,
+   "alphaClip": -1.0,
+   "twoSided": true,
+   "metalSmooth": "",
+   "normal": "Gopal_Kurta_N.png",
+   "detail": "Handloom",
+   "tiling": [
+    18.024,
+    24.146
+   ],
+   "kind": "cloth",
+   "detailScale": 0.814
+  },
+  {
+   "name": "Gopal_MouthCavity",
+   "albedo": "",
+   "color": [
+    0.12,
+    0.03,
+    0.03
+   ],
+   "smoothness": 0.25,
+   "metallic": 0.0,
+   "alphaClip": -1.0,
+   "twoSided": false,
+   "metalSmooth": "",
+   "normal": "",
+   "detail": "",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "kind": "",
+   "detailScale": 1.0
+  },
+  {
+   "name": "Gopal_Placket",
+   "albedo": "Gopal_Placket.png",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "smoothness": 0.1,
+   "metallic": 0.0,
+   "alphaClip": -1.0,
+   "twoSided": true,
+   "metalSmooth": "",
+   "normal": "Gopal_Placket_N.png",
+   "detail": "Handloom",
+   "tiling": [
+    0.6,
+    2.08
+   ],
+   "kind": "cloth",
+   "detailScale": 0.814
+  },
+  {
+   "name": "Gopal_Sash",
+   "albedo": "Gopal_Sash.png",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "smoothness": 0.1,
+   "metallic": 0.0,
+   "alphaClip": -1.0,
+   "twoSided": true,
+   "metalSmooth": "",
+   "normal": "Gopal_Sash_N.png",
+   "detail": "Handloom",
+   "tiling": [
+    19.147,
+    1.7
+   ],
+   "kind": "cloth",
+   "detailScale": 0.8
+  },
+  {
+   "name": "Gopal_SashEnd0",
+   "albedo": "Gopal_SashEnd0.png",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "smoothness": 0.1,
+   "metallic": 0.0,
+   "alphaClip": -1.0,
+   "twoSided": true,
+   "metalSmooth": "",
+   "normal": "Gopal_SashEnd0_N.png",
+   "detail": "Handloom",
+   "tiling": [
+    3.4,
+    7.2
+   ],
+   "kind": "cloth",
+   "detailScale": 0.8
+  },
+  {
+   "name": "Gopal_Teeth",
+   "albedo": "Gopal_Teeth.png",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "smoothness": 0.55,
+   "metallic": 0.0,
+   "alphaClip": -1.0,
+   "twoSided": false,
+   "metalSmooth": "",
+   "normal": "",
+   "detail": "",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "kind": "",
+   "detailScale": 1.0
+  },
+  {
+   "name": "Gopal_Toggle",
+   "albedo": "Gopal_Toggle.png",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "smoothness": 0.2,
+   "metallic": 0.9,
+   "alphaClip": -1.0,
+   "twoSided": false,
+   "metalSmooth": "",
+   "normal": "Gopal_Toggle_N.png",
+   "detail": "",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "kind": "metal",
+   "detailScale": 1.0
+  },
+  {
+   "name": "Gopal_Tongue",
+   "albedo": "Gopal_Tongue.png",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "smoothness": 0.45,
+   "metallic": 0.0,
+   "alphaClip": -1.0,
+   "twoSided": false,
+   "metalSmooth": "",
+   "normal": "",
+   "detail": "",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "kind": "",
+   "detailScale": 1.0
+  },
+  {
+   "name": "Gopal_Trousers",
+   "albedo": "Gopal_Trousers.png",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "smoothness": 0.08,
+   "metallic": 0.0,
+   "alphaClip": -1.0,
+   "twoSided": true,
+   "metalSmooth": "",
+   "normal": "Gopal_Trousers_N.png",
+   "detail": "Handloom",
+   "tiling": [
+    14.069,
+    32.019
+   ],
+   "kind": "cloth",
+   "detailScale": 0.643
+  },
+  {
+   "name": "Gopal_Turnup",
+   "albedo": "Gopal_Turnup.png",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "smoothness": 0.08,
+   "metallic": 0.0,
+   "alphaClip": -1.0,
+   "twoSided": true,
+   "metalSmooth": "",
+   "normal": "Gopal_Turnup_N.png",
+   "detail": "Handloom",
+   "tiling": [
+    9.214,
+    1.26
+   ],
+   "kind": "cloth",
+   "detailScale": 0.643
+  }
+ ],
+ "hidden": []
+}

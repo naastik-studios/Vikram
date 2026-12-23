@@ -4,6 +4,10 @@ Hindi animated series made with Blender and Unity. The first chapter is **सा
 
 | File | Use |
 | --- | --- |
+| [Hindi mouth shapes](Production/Series/Visemes/README.md) | 13 CC0 visemes for the MPFB cast (dental vs retroflex, फ vs फ़), mouth cavity, Unity export, Hindi text-to-lip-sync timing and the Unity lip-sync driver |
+| [Vikram for Unity (MPFB rebuild)](Blender/Characters/Vikram_MPFB/README.md) | Production Vikram on an MPFB body with the concept's costume, painted groom, Hindi visemes and a URP prefab |
+| [Betal for Unity (MPFB rebuild)](Blender/Characters/Betal_MPFB/README.md) | Production Shyam Munshi on the same pipeline: worn grey angarkha, shoulder cloth, swollen and wrapped right-ankle states, Hindi visemes and a URP prefab |
+| [Gopal for Unity (MPFB rebuild)](Blender/Characters/Gopal_MPFB/README.md) | Production boatman on the same pipeline: teal kurta, gamchha, headband, earring, painted river silt, Hindi visemes and a URP prefab |
 | [Vikram hero model](Blender/Characters/Vikram/README.md) | Adult character model with an anatomical bind pose, layered court costume and Blender review renders |
 | [श्याम मुंशी उर्फ़ बेताल](Blender/Characters/Betal/README.md) | Former royal clerk, with a right-ankle state control and four story poses |
 | [गोपाल, नाविक](Blender/Characters/Gopal/README.md) | Adult boatman, dry-silt foot material, and three editable Chapter 1 poses |
@@ -17,6 +21,8 @@ Hindi animated series made with Blender and Unity. The first chapter is **सा
 | [काग़ज़ और राजकीय सबूत](Blender/Props/Documents/Documents.blend) | Seven statements, arrival list, order, withdrawal, tally, decree and ledger |
 | [सहायक: दो नाविक](Blender/Characters/Sailor_Assistants/README.md) | Two sailor assistants who write the refuge list on the slope, built on the citizen rig with boatman dress, for the previous-night scenes |
 | [Agent notes](AGENTS.md) | Blender 5.2.2 executable path (`D:\Tools\Blender\blender-5.2.2-windows-x64\blender.exe`) and scripting conventions |
+| [Human models: the standard tool](Production/HUMAN_MODELS.md) | Every human in every chapter is built with MPFB 2 (MakeHuman) through `cast_build.py`: recipes, commands and what it replaces |
+| [Finished cast](Blender/Characters/CAST.md) | Table of all human models with review picture, height, reference and recipe |
 | [Art production gates](Production/ART_PASSES.md) | Modeling, palace kit, performance, reusable effects and export checks |
 | [Chapter 1](अध्याय%2001%20-%20सात%20गवाह,%20एक%20आवाज़.md) | Original Hindi story |
 | [Chapter 2](अध्याय%2002%20-%20जिस%20मुहल्ले%20में%20कोई%20नहीं%20मरा.md) | Original Hindi story |

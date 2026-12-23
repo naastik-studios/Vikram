@@ -1,5 +1,6 @@
 using System;
 using UnityEngine;
+using System.Collections.Generic;
 using UnityEngine.Rendering;
 using Vikram.Dialogue;
 
@@ -88,6 +89,9 @@ namespace Vikram.Performance
     {
         public GameObject root;
         public AnimationClip clip;
+        // Recast actors: the clip plays on a hidden source rig and its human pose is copied onto root.
+        public GameObject source;
+        public Avatar sourceAvatar;
     }
 
     [Serializable]
@@ -115,6 +119,9 @@ namespace Vikram.Performance
         private double startTime;
         private bool playing;
         private DialogueLipSync lips;
+        // Recast actors copy the source rig's human pose (HumanPoseHandler works outside Play mode too).
+        private readonly Dictionary<GameObject, (HumanPoseHandler from, HumanPoseHandler to)> retarget = new();
+        private HumanPose pose;
 
         public int Fps => fps;
         public int FrameCount => frameCount;
@@ -169,6 +176,32 @@ namespace Vikram.Performance
                 playing = false;
         }
 
+        private void Retarget(FilmModelTrack model, float time)
+        {
+            model.clip.SampleAnimation(model.source, time);
+            if (!retarget.TryGetValue(model.root, out var handlers))
+            {
+                var animator = model.root.GetComponent<Animator>();
+                if (animator == null || animator.avatar == null || !animator.avatar.isHuman)
+                    return;
+                handlers = (new HumanPoseHandler(model.sourceAvatar, model.source.transform),
+                            new HumanPoseHandler(animator.avatar, model.root.transform));
+                retarget[model.root] = handlers;
+            }
+            handlers.from.GetHumanPose(ref pose);
+            handlers.to.SetHumanPose(ref pose);
+        }
+
+        private void OnDisable()
+        {
+            foreach (var handlers in retarget.Values)
+            {
+                handlers.from.Dispose();
+                handlers.to.Dispose();
+            }
+            retarget.Clear();
+        }
+
         public void ApplyFrame(float frame)
         {
             if (frameCount == 0)
@@ -179,7 +212,13 @@ namespace Vikram.Performance
             foreach (FilmModelTrack model in models)
             {
                 if (model.clip != null)
-                    model.clip.SampleAnimation(model.root, Mathf.Min(seconds, model.clip.length));
+                {
+                    float time = Mathf.Min(seconds, model.clip.length);
+                    if (model.source != null && model.sourceAvatar != null)
+                        Retarget(model, time);
+                    else
+                        model.clip.SampleAnimation(model.root, time);
+                }
             }
 
             if (lipTrack != null)
