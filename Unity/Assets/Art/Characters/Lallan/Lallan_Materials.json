@@ -1,0 +1,381 @@
+{
+ "character": "Lallan",
+ "fbx": "Lallan.fbx",
+ "materials": [
+  {
+   "name": "Lallan_Skin",
+   "albedo": "Lallan_Skin.png",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "smoothness": 1.0,
+   "metallic": 0.0,
+   "alphaClip": -1.0,
+   "twoSided": false,
+   "metalSmooth": "Lallan_Skin_MetalSmooth.png",
+   "normal": "Lallan_Skin_N.png",
+   "detail": "",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "kind": "skin",
+   "detailScale": 1.0
+  },
+  {
+   "name": "Lallan_Collar",
+   "albedo": "Lallan_Collar.png",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "smoothness": 0.1,
+   "metallic": 0.0,
+   "alphaClip": -1.0,
+   "twoSided": true,
+   "metalSmooth": "",
+   "normal": "Lallan_Collar_N.png",
+   "detail": "Handloom",
+   "tiling": [
+    8.42,
+    1.008
+   ],
+   "kind": "cloth",
+   "detailScale": 0.7
+  },
+  {
+   "name": "Lallan_Dhoti",
+   "albedo": "Lallan_Dhoti.png",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "smoothness": 0.08,
+   "metallic": 0.0,
+   "alphaClip": -1.0,
+   "twoSided": true,
+   "metalSmooth": "",
+   "normal": "Lallan_Dhoti_N.png",
+   "detail": "Handloom",
+   "tiling": [
+    14.202,
+    39.312
+   ],
+   "kind": "cloth",
+   "detailScale": 0.7
+  },
+  {
+   "name": "Lallan_Hair",
+   "albedo": "Lallan_Hair.png",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "smoothness": 0.5,
+   "metallic": 0.0,
+   "alphaClip": 0.33,
+   "twoSided": true,
+   "metalSmooth": "",
+   "normal": "",
+   "detail": "",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "kind": "hair",
+   "detailScale": 1.0
+  },
+  {
+   "name": "Lallan_Eye",
+   "albedo": "Lallan_Eye.png",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "smoothness": 0.82,
+   "metallic": 0.0,
+   "alphaClip": 0.5,
+   "twoSided": false,
+   "metalSmooth": "",
+   "normal": "",
+   "detail": "",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "kind": "",
+   "detailScale": 1.0
+  },
+  {
+   "name": "Lallan_Kurta",
+   "albedo": "Lallan_Kurta.png",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "smoothness": 0.1,
+   "metallic": 0.0,
+   "alphaClip": -1.0,
+   "twoSided": true,
+   "metalSmooth": "",
+   "normal": "Lallan_Kurta_N.png",
+   "detail": "Handloom",
+   "tiling": [
+    22.965,
+    35.221
+   ],
+   "kind": "cloth",
+   "detailScale": 0.7
+  },
+  {
+   "name": "Lallan_MouthCavity",
+   "albedo": "",
+   "color": [
+    0.12,
+    0.03,
+    0.03
+   ],
+   "smoothness": 0.25,
+   "metallic": 0.0,
+   "alphaClip": -1.0,
+   "twoSided": false,
+   "metalSmooth": "",
+   "normal": "",
+   "detail": "",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "kind": "",
+   "detailScale": 1.0
+  },
+  {
+   "name": "Lallan_Placket",
+   "albedo": "Lallan_Placket.png",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "smoothness": 0.1,
+   "metallic": 0.0,
+   "alphaClip": -1.0,
+   "twoSided": true,
+   "metalSmooth": "",
+   "normal": "Lallan_Placket_N.png",
+   "detail": "Handloom",
+   "tiling": [
+    0.6,
+    3.46
+   ],
+   "kind": "cloth",
+   "detailScale": 0.7
+  },
+  {
+   "name": "Lallan_Button",
+   "albedo": "Lallan_Button.png",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "smoothness": 0.6,
+   "metallic": 0.9,
+   "alphaClip": -1.0,
+   "twoSided": false,
+   "metalSmooth": "",
+   "normal": "Lallan_Button_N.png",
+   "detail": "",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "kind": "metal",
+   "detailScale": 1.0
+  },
+  {
+   "name": "Lallan_Leather",
+   "albedo": "Lallan_Leather.png",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "smoothness": 0.5,
+   "metallic": 0.0,
+   "alphaClip": -1.0,
+   "twoSided": false,
+   "metalSmooth": "",
+   "normal": "Lallan_Leather_N.png",
+   "detail": "",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "kind": "leather",
+   "detailScale": 1.0
+  },
+  {
+   "name": "Lallan_Sole",
+   "albedo": "Lallan_Sole.png",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "smoothness": 0.3,
+   "metallic": 0.0,
+   "alphaClip": -1.0,
+   "twoSided": false,
+   "metalSmooth": "",
+   "normal": "Lallan_Sole_N.png",
+   "detail": "",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "kind": "leather",
+   "detailScale": 1.0
+  },
+  {
+   "name": "Lallan_Sash",
+   "albedo": "Lallan_Sash.png",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "smoothness": 0.1,
+   "metallic": 0.0,
+   "alphaClip": -1.0,
+   "twoSided": true,
+   "metalSmooth": "",
+   "normal": "Lallan_Sash_N.png",
+   "detail": "Handloom",
+   "tiling": [
+    19.722,
+    1.5
+   ],
+   "kind": "cloth",
+   "detailScale": 0.7
+  },
+  {
+   "name": "Lallan_SashEnd0",
+   "albedo": "Lallan_SashEnd0.png",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "smoothness": 0.1,
+   "metallic": 0.0,
+   "alphaClip": -1.0,
+   "twoSided": true,
+   "metalSmooth": "",
+   "normal": "Lallan_SashEnd0_N.png",
+   "detail": "Handloom",
+   "tiling": [
+    2.8,
+    5.6
+   ],
+   "kind": "cloth",
+   "detailScale": 0.7
+  },
+  {
+   "name": "Lallan_SashEnd1",
+   "albedo": "Lallan_SashEnd1.png",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "smoothness": 0.1,
+   "metallic": 0.0,
+   "alphaClip": -1.0,
+   "twoSided": true,
+   "metalSmooth": "",
+   "normal": "Lallan_SashEnd1_N.png",
+   "detail": "Handloom",
+   "tiling": [
+    2.17,
+    4.032
+   ],
+   "kind": "cloth",
+   "detailScale": 0.7
+  },
+  {
+   "name": "Lallan_Teeth",
+   "albedo": "Lallan_Teeth.png",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "smoothness": 0.55,
+   "metallic": 0.0,
+   "alphaClip": -1.0,
+   "twoSided": false,
+   "metalSmooth": "",
+   "normal": "",
+   "detail": "",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "kind": "",
+   "detailScale": 1.0
+  },
+  {
+   "name": "Lallan_Tongue",
+   "albedo": "Lallan_Tongue.png",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "smoothness": 0.45,
+   "metallic": 0.0,
+   "alphaClip": -1.0,
+   "twoSided": false,
+   "metalSmooth": "",
+   "normal": "",
+   "detail": "",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "kind": "",
+   "detailScale": 1.0
+  },
+  {
+   "name": "Lallan_Turban",
+   "albedo": "Lallan_Turban.png",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "smoothness": 0.08,
+   "metallic": 0.0,
+   "alphaClip": -1.0,
+   "twoSided": true,
+   "metalSmooth": "",
+   "normal": "Lallan_Turban_N.png",
+   "detail": "Handloom",
+   "tiling": [
+    12.163,
+    4.239
+   ],
+   "kind": "cloth",
+   "detailScale": 0.7
+  }
+ ],
+ "hidden": []
+}

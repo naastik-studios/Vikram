@@ -10,7 +10,7 @@ Animals, props and sets are not covered by this.
 | --- | --- |
 | MPFB 2.0.18 | MakeHuman body, face targets, rig, eyes, teeth and tongue. Installed in the portable Blender 5.2.2, with the CC0 MakeHuman system assets |
 | [cast_build.py](../Blender/tools/cast_build.py) | The only entry point. Stages: `body`, `dress`, `render`, `details`, `states`, `export` |
-| [cast_recipes.py](../Blender/tools/cast_recipes.py), [_men](../Blender/tools/cast_recipes_men.py), [_women](../Blender/tools/cast_recipes_women.py), [_support](../Blender/tools/cast_recipes_support.py), [_crowd](../Blender/tools/cast_recipes_crowd.py) | One recipe per character in `CAST`: face, body, skin, height, clothes and hair |
+| [cast_recipes.py](../Blender/tools/cast_recipes.py), [_men](../Blender/tools/cast_recipes_men.py), [_women](../Blender/tools/cast_recipes_women.py), [_support](../Blender/tools/cast_recipes_support.py), [_crowd](../Blender/tools/cast_recipes_crowd.py), [_guests](../Blender/tools/cast_recipes_guests.py) | One recipe per character in `CAST`: face, body, skin, height, clothes and hair |
 | [cast_face.py](../Blender/tools/cast_face.py) | Shapes the head to the reference: solves the MakeHuman face targets from points marked on the portrait, then fits face width, skull depth and crown to the front view |
 | [cast_portrait.py](../Blender/tools/cast_portrait.py), [cast_age.py](../Blender/tools/cast_age.py) | Skin detail (lines, moles, stubble) taken from the reference portrait, or painted by age when there is none |
 | [cast_wardrobe.py](../Blender/tools/cast_wardrobe.py), [cast_cloth.py](../Blender/tools/cast_cloth.py), [cast_fabric.py](../Blender/tools/cast_fabric.py), [cast_pieces.py](../Blender/tools/cast_pieces.py) | Clothes cut from patterns, sewn and settled by cloth simulation, with painted fabric |
@@ -92,4 +92,4 @@ These stay in the repository for reference. Do not use them for new work:
 
 ## Status
 
-On 24 December 2026, 29 characters are finished: every person in Chapter 1 and the main cast of the later chapters. Each has a Blender file, a review sheet and a humanoid Unity prefab with the Hindi mouth shapes. The [cast page](../Blender/Characters/CAST.md) lists them with their pictures, and names the guests of later chapters that are still being built.
+On 24 December 2026, all 42 characters are finished: every person in Chapter 1, the main cast, and the named guests of the later chapters. Each has a Blender file, a review sheet and a humanoid Unity prefab with the Hindi mouth shapes. The [cast page](../Blender/Characters/CAST.md) lists them with their pictures.

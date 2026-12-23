@@ -57,22 +57,22 @@ Each character `<Name>` has the same files:
 
 In the Chapter 1 shot list, `Ojha` is Bhairavnath and `Chela` is the Apprentice.
 
-## Not built yet
+## Guests of later chapters
 
-These named guests of later chapters have no model:
+All follow the words of their chapters; none has a reference picture yet. Recipes: [cast_recipes_guests.py](../tools/cast_recipes_guests.py).
 
-| Who | Chapters |
-| --- | --- |
-| लल्लन मुनीम | 3, 10, 24 |
-| घसीटा हलवाई | 4 |
-| तेलिया बाबा | 9 |
-| उस्ताद रहमत, the bonesetter | 9, 11 |
-| The potter | 12, 18 and others |
-| पोथीराम, the archivist | 14, 20, 21, 22, 24 |
-| सोमदत्त, the astrologer | 15 |
-| चंपत जुआरी | 17 |
-| गिरधारी मुनीम | 18, 20, 21, 22, 24 |
-| कमला | 18, 25 |
-| भोला, keeper of the cremation ground | 19 |
-| Dharmpal's old nurse | 20 |
-| रामू | 2, 5, 8, 11, 15, 21, 22 |
+| Name | Who | Chapters | Height |
+| --- | --- | --- | --- |
+| [Lallan](../Previews/Lallan_MPFB_Review.png) | Lallan Munim, clerk with the ration contract | 3, 10, 24 | 1.66 m |
+| [Ghasita](../Previews/Ghasita_MPFB_Review.png) | Ghasita, the rival sweet seller | 4 | 1.71 m |
+| [Telia](../Previews/Telia_MPFB_Review.png) | Telia Baba | 9 | 1.73 m |
+| [Rahmat](../Previews/Rahmat_MPFB_Review.png) | Ustad Rahmat, the bonesetter | 9, 11 | 1.78 m |
+| [Potter](../Previews/Potter_MPFB_Review.png) | Old potter of Kumhartola | 12, 18 and others | 1.62 m |
+| [Pothiram](../Previews/Pothiram_MPFB_Review.png) | Pothiram, the archivist; his short left leg is acted, not modelled | 14, 20, 21, 22, 24 | 1.64 m |
+| [Somdatt](../Previews/Somdatt_MPFB_Review.png) | Somdatt, the royal astrologer | 15 | 1.68 m |
+| [Champat](../Previews/Champat_MPFB_Review.png) | Champat, the dice man | 17 | 1.73 m |
+| [Girdhari](../Previews/Girdhari_MPFB_Review.png) | Girdhari Munim | 18, 20, 21, 22, 24 | 1.74 m |
+| [Kamla](../Previews/Kamla_MPFB_Review.png) | Kamla, Betal's sister | 18, 25 | 1.60 m |
+| [Bhola](../Previews/Bhola_MPFB_Review.png) | Bhola, keeper of the cremation ground | 19 | 1.70 m |
+| [Ganga](../Previews/Ganga_MPFB_Review.png) | Ganga, Dharmpal's old nurse | 20 | 1.47 m |
+| [Ramu](../Previews/Ramu_MPFB_Review.png) | Ramu, the washerman | 2, 5, 8, 11, 15, 21, 22 | 1.68 m |

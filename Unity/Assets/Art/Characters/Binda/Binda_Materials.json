@@ -69,6 +69,28 @@
    "detailScale": 1.0
   },
   {
+   "name": "Binda_HairLash",
+   "albedo": "Binda_HairLash.png",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "smoothness": 0.5,
+   "metallic": 0.0,
+   "alphaClip": 0.33,
+   "twoSided": true,
+   "metalSmooth": "",
+   "normal": "",
+   "detail": "",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "kind": "hair",
+   "detailScale": 1.0
+  },
+  {
    "name": "Binda_Eye",
    "albedo": "Binda_Eye.png",
    "color": [

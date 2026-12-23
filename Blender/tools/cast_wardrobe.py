@@ -1159,7 +1159,10 @@ class Wardrobe:
         return o
 
     def lashes(self, **kw):
-        o = hair.lashes(self.B, self.L, self.id("lashes"), self.hair_mat, self.B.coll, self.rng, **kw)
+        mat = self.hair_mat
+        if self.hair_look["grey"] >= 0.5 or self.hair_look["light"]:  # white lashes glow in Unity's light like the rim of a pair of glasses
+            mat = self.hair_setup("#2e2520", "#4a3e36", second="Lash")
+        o = hair.lashes(self.B, self.L, self.id("lashes"), mat, self.B.coll, self.rng, **kw)
         self.face.append(o)
         return o
 
