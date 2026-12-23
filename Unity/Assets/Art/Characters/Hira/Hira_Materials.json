@@ -1,0 +1,227 @@
+{
+ "character": "Hira",
+ "fbx": "Hira.fbx",
+ "materials": [
+  {
+   "name": "Hira_Skin",
+   "albedo": "Hira_Skin.png",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "smoothness": 1.0,
+   "metallic": 0.0,
+   "alphaClip": -1.0,
+   "twoSided": false,
+   "metalSmooth": "Hira_Skin_MetalSmooth.png",
+   "normal": "Hira_Skin_N.png",
+   "detail": "",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "kind": "skin",
+   "detailScale": 1.0
+  },
+  {
+   "name": "Hira_Cord",
+   "albedo": "Hira_Cord.png",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "smoothness": 0.08,
+   "metallic": 0.0,
+   "alphaClip": -1.0,
+   "twoSided": true,
+   "metalSmooth": "",
+   "normal": "Hira_Cord_N.png",
+   "detail": "",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "kind": "cloth",
+   "detailScale": 1.0
+  },
+  {
+   "name": "Hira_Hair",
+   "albedo": "Hira_Hair.png",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "smoothness": 0.5,
+   "metallic": 0.0,
+   "alphaClip": 0.33,
+   "twoSided": true,
+   "metalSmooth": "",
+   "normal": "",
+   "detail": "",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "kind": "hair",
+   "detailScale": 1.0
+  },
+  {
+   "name": "Hira_Eye",
+   "albedo": "Hira_Eye.png",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "smoothness": 0.82,
+   "metallic": 0.0,
+   "alphaClip": 0.5,
+   "twoSided": false,
+   "metalSmooth": "",
+   "normal": "",
+   "detail": "",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "kind": "",
+   "detailScale": 1.0
+  },
+  {
+   "name": "Hira_Kurta",
+   "albedo": "Hira_Kurta.png",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "smoothness": 0.1,
+   "metallic": 0.0,
+   "alphaClip": -1.0,
+   "twoSided": true,
+   "metalSmooth": "",
+   "normal": "Hira_Kurta_N.png",
+   "detail": "Handloom",
+   "tiling": [
+    17.057,
+    26.528
+   ],
+   "kind": "cloth",
+   "detailScale": 0.7
+  },
+  {
+   "name": "Hira_MouthCavity",
+   "albedo": "",
+   "color": [
+    0.12,
+    0.03,
+    0.03
+   ],
+   "smoothness": 0.25,
+   "metallic": 0.0,
+   "alphaClip": -1.0,
+   "twoSided": false,
+   "metalSmooth": "",
+   "normal": "",
+   "detail": "",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "kind": "",
+   "detailScale": 1.0
+  },
+  {
+   "name": "Hira_Patch0",
+   "albedo": "Hira_Patch0.png",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "smoothness": 0.1,
+   "metallic": 0.0,
+   "alphaClip": -1.0,
+   "twoSided": true,
+   "metalSmooth": "",
+   "normal": "Hira_Patch0_N.png",
+   "detail": "Handloom",
+   "tiling": [
+    0.9,
+    1.0
+   ],
+   "kind": "cloth",
+   "detailScale": 0.7
+  },
+  {
+   "name": "Hira_Pyjama",
+   "albedo": "Hira_Pyjama.png",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "smoothness": 0.08,
+   "metallic": 0.0,
+   "alphaClip": -1.0,
+   "twoSided": true,
+   "metalSmooth": "",
+   "normal": "Hira_Pyjama_N.png",
+   "detail": "Handloom",
+   "tiling": [
+    12.927,
+    29.805
+   ],
+   "kind": "cloth",
+   "detailScale": 0.7
+  },
+  {
+   "name": "Hira_Teeth",
+   "albedo": "Hira_Teeth.png",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "smoothness": 0.55,
+   "metallic": 0.0,
+   "alphaClip": -1.0,
+   "twoSided": false,
+   "metalSmooth": "",
+   "normal": "",
+   "detail": "",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "kind": "",
+   "detailScale": 1.0
+  },
+  {
+   "name": "Hira_Tongue",
+   "albedo": "Hira_Tongue.png",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "smoothness": 0.45,
+   "metallic": 0.0,
+   "alphaClip": -1.0,
+   "twoSided": false,
+   "metalSmooth": "",
+   "normal": "",
+   "detail": "",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "kind": "",
+   "detailScale": 1.0
+  }
+ ],
+ "hidden": []
+}

@@ -1,0 +1,425 @@
+{
+ "character": "Motichand",
+ "fbx": "Motichand.fbx",
+ "materials": [
+  {
+   "name": "Motichand_Skin",
+   "albedo": "Motichand_Skin.png",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "smoothness": 1.0,
+   "metallic": 0.0,
+   "alphaClip": -1.0,
+   "twoSided": false,
+   "metalSmooth": "Motichand_Skin_MetalSmooth.png",
+   "normal": "Motichand_Skin_N.png",
+   "detail": "",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "kind": "skin",
+   "detailScale": 1.0
+  },
+  {
+   "name": "Motichand_Angarkha",
+   "albedo": "Motichand_Angarkha.png",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "smoothness": 0.4,
+   "metallic": 0.0,
+   "alphaClip": -1.0,
+   "twoSided": true,
+   "metalSmooth": "",
+   "normal": "Motichand_Angarkha_N.png",
+   "detail": "Silk",
+   "tiling": [
+    23.127,
+    39.927
+   ],
+   "kind": "cloth",
+   "detailScale": 0.7
+  },
+  {
+   "name": "Motichand_Churidar",
+   "albedo": "Motichand_Churidar.png",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "smoothness": 0.08,
+   "metallic": 0.0,
+   "alphaClip": -1.0,
+   "twoSided": true,
+   "metalSmooth": "",
+   "normal": "Motichand_Churidar_N.png",
+   "detail": "Handloom",
+   "tiling": [
+    15.547,
+    43.791
+   ],
+   "kind": "cloth",
+   "detailScale": 0.7
+  },
+  {
+   "name": "Motichand_Collar",
+   "albedo": "Motichand_Collar.png",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "smoothness": 0.1,
+   "metallic": 0.0,
+   "alphaClip": -1.0,
+   "twoSided": true,
+   "metalSmooth": "",
+   "normal": "Motichand_Collar_N.png",
+   "detail": "Handloom",
+   "tiling": [
+    8.644,
+    1.512
+   ],
+   "kind": "cloth",
+   "detailScale": 0.7
+  },
+  {
+   "name": "Motichand_Gold",
+   "albedo": "Motichand_Gold.png",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "smoothness": 0.75,
+   "metallic": 0.9,
+   "alphaClip": -1.0,
+   "twoSided": false,
+   "metalSmooth": "",
+   "normal": "Motichand_Gold_N.png",
+   "detail": "",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "kind": "metal",
+   "detailScale": 1.0
+  },
+  {
+   "name": "Motichand_Hair",
+   "albedo": "Motichand_Hair.png",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "smoothness": 0.5,
+   "metallic": 0.0,
+   "alphaClip": 0.33,
+   "twoSided": true,
+   "metalSmooth": "",
+   "normal": "",
+   "detail": "",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "kind": "hair",
+   "detailScale": 1.0
+  },
+  {
+   "name": "Motichand_Eye",
+   "albedo": "Motichand_Eye.png",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "smoothness": 0.82,
+   "metallic": 0.0,
+   "alphaClip": 0.5,
+   "twoSided": false,
+   "metalSmooth": "",
+   "normal": "",
+   "detail": "",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "kind": "",
+   "detailScale": 1.0
+  },
+  {
+   "name": "Motichand_Jutti",
+   "albedo": "Motichand_Jutti.png",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "smoothness": 0.45,
+   "metallic": 0.0,
+   "alphaClip": -1.0,
+   "twoSided": false,
+   "metalSmooth": "",
+   "normal": "Motichand_Jutti_N.png",
+   "detail": "",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "kind": "leather",
+   "detailScale": 1.0
+  },
+  {
+   "name": "Motichand_MouthCavity",
+   "albedo": "",
+   "color": [
+    0.12,
+    0.03,
+    0.03
+   ],
+   "smoothness": 0.25,
+   "metallic": 0.0,
+   "alphaClip": -1.0,
+   "twoSided": false,
+   "metalSmooth": "",
+   "normal": "",
+   "detail": "",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "kind": "",
+   "detailScale": 1.0
+  },
+  {
+   "name": "Motichand_Pearl",
+   "albedo": "Motichand_Pearl.png",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "smoothness": 0.75,
+   "metallic": 0.9,
+   "alphaClip": -1.0,
+   "twoSided": false,
+   "metalSmooth": "",
+   "normal": "Motichand_Pearl_N.png",
+   "detail": "",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "kind": "metal",
+   "detailScale": 1.0
+  },
+  {
+   "name": "Motichand_Sash",
+   "albedo": "Motichand_Sash.png",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "smoothness": 0.4,
+   "metallic": 0.0,
+   "alphaClip": -1.0,
+   "twoSided": true,
+   "metalSmooth": "",
+   "normal": "Motichand_Sash_N.png",
+   "detail": "Silk",
+   "tiling": [
+    20.648,
+    2.0
+   ],
+   "kind": "cloth",
+   "detailScale": 0.7
+  },
+  {
+   "name": "Motichand_SashEnd0",
+   "albedo": "Motichand_SashEnd0.png",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "smoothness": 0.4,
+   "metallic": 0.0,
+   "alphaClip": -1.0,
+   "twoSided": true,
+   "metalSmooth": "",
+   "normal": "Motichand_SashEnd0_N.png",
+   "detail": "Silk",
+   "tiling": [
+    4.0,
+    9.0
+   ],
+   "kind": "cloth",
+   "detailScale": 0.7
+  },
+  {
+   "name": "Motichand_SashEnd1",
+   "albedo": "Motichand_SashEnd1.png",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "smoothness": 0.4,
+   "metallic": 0.0,
+   "alphaClip": -1.0,
+   "twoSided": true,
+   "metalSmooth": "",
+   "normal": "Motichand_SashEnd1_N.png",
+   "detail": "Silk",
+   "tiling": [
+    3.1,
+    6.48
+   ],
+   "kind": "cloth",
+   "detailScale": 0.7
+  },
+  {
+   "name": "Motichand_Stole",
+   "albedo": "Motichand_Stole.png",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "smoothness": 0.42,
+   "metallic": 0.0,
+   "alphaClip": -1.0,
+   "twoSided": true,
+   "metalSmooth": "",
+   "normal": "Motichand_Stole_N.png",
+   "detail": "Silk",
+   "tiling": [
+    4.0,
+    34.097
+   ],
+   "kind": "cloth",
+   "detailScale": 0.7
+  },
+  {
+   "name": "Motichand_Teeth",
+   "albedo": "Motichand_Teeth.png",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "smoothness": 0.55,
+   "metallic": 0.0,
+   "alphaClip": -1.0,
+   "twoSided": false,
+   "metalSmooth": "",
+   "normal": "",
+   "detail": "",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "kind": "",
+   "detailScale": 1.0
+  },
+  {
+   "name": "Motichand_Tongue",
+   "albedo": "Motichand_Tongue.png",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "smoothness": 0.45,
+   "metallic": 0.0,
+   "alphaClip": -1.0,
+   "twoSided": false,
+   "metalSmooth": "",
+   "normal": "",
+   "detail": "",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "kind": "",
+   "detailScale": 1.0
+  },
+  {
+   "name": "Motichand_Turban",
+   "albedo": "Motichand_Turban.png",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "smoothness": 0.38,
+   "metallic": 0.0,
+   "alphaClip": -1.0,
+   "twoSided": true,
+   "metalSmooth": "",
+   "normal": "Motichand_Turban_N.png",
+   "detail": "Silk",
+   "tiling": [
+    12.394,
+    4.32
+   ],
+   "kind": "cloth",
+   "detailScale": 0.7
+  },
+  {
+   "name": "Motichand_Wrap",
+   "albedo": "Motichand_Wrap.png",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "smoothness": 0.4,
+   "metallic": 0.0,
+   "alphaClip": -1.0,
+   "twoSided": true,
+   "metalSmooth": "",
+   "normal": "Motichand_Wrap_N.png",
+   "detail": "Silk",
+   "tiling": [
+    0.6,
+    7.373
+   ],
+   "kind": "cloth",
+   "detailScale": 0.7
+  },
+  {
+   "name": "Motichand_Wrap_Low",
+   "albedo": "Motichand_Wrap_Low.png",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "smoothness": 0.4,
+   "metallic": 0.0,
+   "alphaClip": -1.0,
+   "twoSided": true,
+   "metalSmooth": "",
+   "normal": "Motichand_Wrap_Low_N.png",
+   "detail": "Silk",
+   "tiling": [
+    0.6,
+    8.817
+   ],
+   "kind": "cloth",
+   "detailScale": 0.7
+  }
+ ],
+ "hidden": []
+}
