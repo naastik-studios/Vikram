@@ -32,6 +32,10 @@ Notes:
 - Paths contain Devanagari characters. Keep files UTF-8 and quote every path.
 - Redirect long Blender output to a log file and read it afterwards, then delete the log.
 
+## Human models
+
+Build every human character, in every chapter, with **MPFB 2 (MakeHuman)** through `Blender/tools/cast_build.py` and a recipe in `cast_recipes*.py`. Do not hand-sculpt humans or add one-off builder scripts. See [Production/HUMAN_MODELS.md](Production/HUMAN_MODELS.md).
+
 ## Layout
 
 See [README.md](README.md) for the file index, [Production/ART_PASSES.md](Production/ART_PASSES.md) for the art gates, and the per-character READMEs under `Blender/Characters/`.

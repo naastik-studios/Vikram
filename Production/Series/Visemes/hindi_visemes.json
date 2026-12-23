@@ -1,0 +1,189 @@
+{
+  "version": 1,
+  "about": "Hindi-aware mouth shapes for the rebuilt cast. Each viseme is a weighted mix of MakeHuman's CC0 expression units plus procedural sculpts (millimetres) for the lower-lip tuck and tongue positions. Used by Blender/tools/mpfb_visemes.py (shape keys VIS_<name>) and Production/tools/hindi_lipsync.py (cue timing).",
+  "prefix": "VIS_",
+  "visemes": {
+    "MBP": {
+      "letters": "प फ ब भ म",
+      "note": "Lips sealed and lightly pressed; hold at least 60 ms so closures read.",
+      "units": {
+        "mouth-compression": 0.8
+      }
+    },
+    "FV": {
+      "letters": "फ़ व",
+      "note": "Lower lip tucked under the upper teeth, upper lip lifted a little.",
+      "units": {
+        "mouth-open": 0.03,
+        "mouth-upward-retraction": 0.3,
+        "mouth-compression": 0.15
+      },
+      "sculpt": {
+        "lower_lip_tuck": {
+          "up_mm": 4.5,
+          "back_mm": 4.2
+        }
+      }
+    },
+    "AA": {
+      "letters": "आ ा",
+      "note": "Widest jaw opening, relaxed lips.",
+      "units": {
+        "mouth-open": 0.56,
+        "mouth-part-later": 0.1,
+        "mouth-depression": 0.08
+      },
+      "sculpt": {
+        "tongue": {
+          "region": "body",
+          "up_mm": -1.5,
+          "back_mm": 1.0
+        }
+      }
+    },
+    "A": {
+      "letters": "अ (schwa)",
+      "note": "Neutral half-open mouth.",
+      "units": {
+        "mouth-open": 0.34,
+        "mouth-part-later": 0.1
+      }
+    },
+    "E": {
+      "letters": "ए ऐ े ै",
+      "note": "Half-open with spread lips.",
+      "units": {
+        "mouth-open": 0.28,
+        "mouth-retraction": 0.45,
+        "mouth-corner-puller": 0.15,
+        "mouth-upward-retraction": 0.1
+      }
+    },
+    "I": {
+      "letters": "इ ई ि ी य",
+      "note": "Nearly closed jaw, lips spread, upper teeth showing.",
+      "units": {
+        "mouth-open": 0.12,
+        "mouth-retraction": 0.65,
+        "mouth-corner-puller": 0.3,
+        "mouth-upward-retraction": 0.2
+      },
+      "sculpt": {
+        "tongue": {
+          "region": "middle",
+          "up_mm": 3.0,
+          "back_mm": 0.0
+        }
+      }
+    },
+    "O": {
+      "letters": "ओ औ ो ौ ऑ",
+      "note": "Half-open, rounded lips.",
+      "units": {
+        "mouth-open": 0.34,
+        "mouth-pursing": 0.5,
+        "mouth-protusion": 0.3
+      }
+    },
+    "U": {
+      "letters": "उ ऊ ु ू",
+      "note": "Small tight rounding, lips pushed forward.",
+      "units": {
+        "mouth-open": 0.12,
+        "mouth-pursing": 0.85,
+        "mouth-protusion": 0.55
+      }
+    },
+    "S": {
+      "letters": "स ज़ (and Rhubarb B consonants)",
+      "note": "Teeth almost together, lips slightly spread.",
+      "units": {
+        "mouth-open": 0.06,
+        "mouth-retraction": 0.4,
+        "mouth-upward-retraction": 0.15
+      }
+    },
+    "Dental": {
+      "letters": "त थ द ध न ल",
+      "note": "Slightly open; tongue tip forward against the back of the upper teeth.",
+      "units": {
+        "mouth-open": 0.18,
+        "mouth-retraction": 0.2
+      },
+      "sculpt": {
+        "tongue": {
+          "region": "tip",
+          "up_mm": 6.0,
+          "back_mm": -2.5
+        }
+      }
+    },
+    "Retro": {
+      "letters": "ट ठ ड ढ ण ड़ ढ़ र ऋ",
+      "note": "Slightly open; tongue tip curled up and back (retroflex).",
+      "units": {
+        "mouth-open": 0.22,
+        "mouth-part-later": 0.08
+      },
+      "sculpt": {
+        "tongue": {
+          "region": "tip",
+          "up_mm": 8.0,
+          "back_mm": 4.5,
+          "curl": true
+        }
+      }
+    },
+    "Velar": {
+      "letters": "क ख ग घ ङ ह क़ ख़ ग़",
+      "note": "Open; back of the tongue raised, tip low.",
+      "units": {
+        "mouth-open": 0.26,
+        "mouth-part-later": 0.06
+      },
+      "sculpt": {
+        "tongue": {
+          "region": "back",
+          "up_mm": 6.0,
+          "back_mm": 0.0
+        }
+      }
+    },
+    "Palatal": {
+      "letters": "च छ ज झ ञ श ष",
+      "note": "Teeth nearly closed, lips funnelled forward, tongue body raised.",
+      "units": {
+        "mouth-open": 0.1,
+        "mouth-protusion": 0.38,
+        "mouth-pursing": 0.15,
+        "mouth-eversion": 0.3
+      },
+      "sculpt": {
+        "tongue": {
+          "region": "middle",
+          "up_mm": 5.0,
+          "back_mm": 0.0
+        }
+      }
+    }
+  },
+  "rhubarb": {
+    "A": "MBP",
+    "B": "S",
+    "C": "E",
+    "D": "AA",
+    "E": "O",
+    "F": "U",
+    "G": "FV",
+    "H": "Dental",
+    "X": null
+  },
+  "timing": {
+    "min_closure_s": 0.06,
+    "attack_s": 0.045,
+    "release_s": 0.07,
+    "anticipate_s": 0.03
+  },
+  "expression_units_exported_as": "FX_<unit>",
+  "mouth_cavity": "Each character gets a dark inward-facing mouth cavity (MakeHuman heads are open inside); its lower half follows the lower teeth through the mouth-open unit."
+}
