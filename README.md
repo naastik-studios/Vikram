@@ -22,7 +22,7 @@ Hindi animated series made with Blender and Unity. The first chapter is **सा
 | [सहायक: दो नाविक](Blender/Characters/Sailor_Assistants/README.md) | Two sailor assistants who write the refuge list on the slope, built on the citizen rig with boatman dress, for the previous-night scenes |
 | [Agent notes](AGENTS.md) | Blender 5.2.2 executable path (`D:\Tools\Blender\blender-5.2.2-windows-x64\blender.exe`) and scripting conventions |
 | [Human models: the standard tool](Production/HUMAN_MODELS.md) | Every human in every chapter is built with MPFB 2 (MakeHuman) through `cast_build.py`: recipes, commands and what it replaces |
-| [Finished cast](Blender/Characters/CAST.md) | Table of all human models with review picture, height, reference and recipe, and the guests still to build |
+| [Finished cast](Blender/Characters/CAST.md) | Table of all human models with review picture, height, reference and recipe |
 | [Art production gates](Production/ART_PASSES.md) | Modeling, palace kit, performance, reusable effects and export checks |
 | [Chapter 1](अध्याय%2001%20-%20सात%20गवाह,%20एक%20आवाज़.md) | Original Hindi story |
 | [Chapter 2](अध्याय%2002%20-%20जिस%20मुहल्ले%20में%20कोई%20नहीं%20मरा.md) | Original Hindi story |

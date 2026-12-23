@@ -435,7 +435,7 @@ def dress_ramu(W):
     W.over_shoulder("towel", "#e4e0d2", 1, front_z=waist + 0.02, back_z=waist, width=0.17, gather=0.64, pleats=2, h=0.0125, x_front=0.115, x_back=0.125, x_top=0.135,
                     paint=piece.checks("#b8563f", 0.06, 0.0022))
     piece.sandals(W)
-    groom(W, 0.35, {"length": 0.014, "thick": 0.9, "droop": 0.3}, scalp_kw=dict(sideburn=0.006), hair_kw=dict(part=-0.03, length=0.045))
+    groom(W, 0.16, {"length": 0.014, "thick": 0.9, "droop": 0.3}, scalp_kw=dict(sideburn=0.006), hair_kw=dict(part=-0.03, length=0.045))
 
 
 CAST["Ramu"] = dict(
