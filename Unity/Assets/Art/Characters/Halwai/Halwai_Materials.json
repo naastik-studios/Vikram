@@ -1,0 +1,403 @@
+{
+ "character": "Halwai",
+ "fbx": "Halwai.fbx",
+ "materials": [
+  {
+   "name": "Halwai_Skin",
+   "albedo": "Halwai_Skin.png",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "smoothness": 1.0,
+   "metallic": 0.0,
+   "alphaClip": -1.0,
+   "twoSided": false,
+   "metalSmooth": "Halwai_Skin_MetalSmooth.png",
+   "normal": "Halwai_Skin_N.png",
+   "detail": "",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "kind": "skin",
+   "detailScale": 1.0
+  },
+  {
+   "name": "Halwai_Collar",
+   "albedo": "Halwai_Collar.png",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "smoothness": 0.1,
+   "metallic": 0.0,
+   "alphaClip": -1.0,
+   "twoSided": true,
+   "metalSmooth": "",
+   "normal": "Halwai_Collar_N.png",
+   "detail": "Handloom",
+   "tiling": [
+    8.775,
+    1.008
+   ],
+   "kind": "cloth",
+   "detailScale": 0.965
+  },
+  {
+   "name": "Halwai_Cuff",
+   "albedo": "Halwai_Cuff.png",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "smoothness": 0.08,
+   "metallic": 0.0,
+   "alphaClip": -1.0,
+   "twoSided": true,
+   "metalSmooth": "",
+   "normal": "Halwai_Cuff_N.png",
+   "detail": "Handloom",
+   "tiling": [
+    7.35,
+    1.35
+   ],
+   "kind": "cloth",
+   "detailScale": 0.965
+  },
+  {
+   "name": "Halwai_Dhoti",
+   "albedo": "Halwai_Dhoti.png",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "smoothness": 0.1,
+   "metallic": 0.0,
+   "alphaClip": -1.0,
+   "twoSided": true,
+   "metalSmooth": "",
+   "normal": "Halwai_Dhoti_N.png",
+   "detail": "Handloom",
+   "tiling": [
+    21.8,
+    16.56
+   ],
+   "kind": "cloth",
+   "detailScale": 0.52
+  },
+  {
+   "name": "Halwai_Hair",
+   "albedo": "Halwai_Hair.png",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "smoothness": 0.5,
+   "metallic": 0.0,
+   "alphaClip": 0.33,
+   "twoSided": true,
+   "metalSmooth": "",
+   "normal": "",
+   "detail": "",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "kind": "hair",
+   "detailScale": 1.0
+  },
+  {
+   "name": "Halwai_Fringe0",
+   "albedo": "Halwai_Fringe0.png",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "smoothness": 0.1,
+   "metallic": 0.0,
+   "alphaClip": -1.0,
+   "twoSided": true,
+   "metalSmooth": "",
+   "normal": "Halwai_Fringe0_N.png",
+   "detail": "",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "kind": "cloth",
+   "detailScale": 1.0
+  },
+  {
+   "name": "Halwai_Fringe1",
+   "albedo": "Halwai_Fringe1.png",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "smoothness": 0.1,
+   "metallic": 0.0,
+   "alphaClip": -1.0,
+   "twoSided": true,
+   "metalSmooth": "",
+   "normal": "Halwai_Fringe1_N.png",
+   "detail": "",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "kind": "cloth",
+   "detailScale": 1.0
+  },
+  {
+   "name": "Halwai_Gamcha",
+   "albedo": "Halwai_Gamcha.png",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "smoothness": 0.12,
+   "metallic": 0.0,
+   "alphaClip": -1.0,
+   "twoSided": true,
+   "metalSmooth": "",
+   "normal": "Halwai_Gamcha_N.png",
+   "detail": "Handloom",
+   "tiling": [
+    4.2,
+    28.059
+   ],
+   "kind": "cloth",
+   "detailScale": 0.7
+  },
+  {
+   "name": "Halwai_HairTemple",
+   "albedo": "Halwai_HairTemple.png",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "smoothness": 0.5,
+   "metallic": 0.0,
+   "alphaClip": 0.33,
+   "twoSided": true,
+   "metalSmooth": "",
+   "normal": "",
+   "detail": "",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "kind": "hair",
+   "detailScale": 1.0
+  },
+  {
+   "name": "Halwai_Eye",
+   "albedo": "Halwai_Eye.png",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "smoothness": 0.82,
+   "metallic": 0.0,
+   "alphaClip": 0.5,
+   "twoSided": false,
+   "metalSmooth": "",
+   "normal": "",
+   "detail": "",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "kind": "",
+   "detailScale": 1.0
+  },
+  {
+   "name": "Halwai_Kurta",
+   "albedo": "Halwai_Kurta.png",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "smoothness": 0.1,
+   "metallic": 0.0,
+   "alphaClip": -1.0,
+   "twoSided": true,
+   "metalSmooth": "",
+   "normal": "Halwai_Kurta_N.png",
+   "detail": "Handloom",
+   "tiling": [
+    22.737,
+    36.042
+   ],
+   "kind": "cloth",
+   "detailScale": 0.965
+  },
+  {
+   "name": "Halwai_MouthCavity",
+   "albedo": "",
+   "color": [
+    0.12,
+    0.03,
+    0.03
+   ],
+   "smoothness": 0.25,
+   "metallic": 0.0,
+   "alphaClip": -1.0,
+   "twoSided": false,
+   "metalSmooth": "",
+   "normal": "",
+   "detail": "",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "kind": "",
+   "detailScale": 1.0
+  },
+  {
+   "name": "Halwai_Placket",
+   "albedo": "Halwai_Placket.png",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "smoothness": 0.1,
+   "metallic": 0.0,
+   "alphaClip": -1.0,
+   "twoSided": true,
+   "metalSmooth": "",
+   "normal": "Halwai_Placket_N.png",
+   "detail": "Handloom",
+   "tiling": [
+    0.68,
+    2.68
+   ],
+   "kind": "cloth",
+   "detailScale": 0.965
+  },
+  {
+   "name": "Halwai_Button",
+   "albedo": "Halwai_Button.png",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "smoothness": 0.55,
+   "metallic": 0.9,
+   "alphaClip": -1.0,
+   "twoSided": false,
+   "metalSmooth": "",
+   "normal": "Halwai_Button_N.png",
+   "detail": "",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "kind": "metal",
+   "detailScale": 1.0
+  },
+  {
+   "name": "Halwai_Leather",
+   "albedo": "Halwai_Leather.png",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "smoothness": 0.5,
+   "metallic": 0.0,
+   "alphaClip": -1.0,
+   "twoSided": false,
+   "metalSmooth": "",
+   "normal": "Halwai_Leather_N.png",
+   "detail": "",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "kind": "leather",
+   "detailScale": 1.0
+  },
+  {
+   "name": "Halwai_Sole",
+   "albedo": "Halwai_Sole.png",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "smoothness": 0.3,
+   "metallic": 0.0,
+   "alphaClip": -1.0,
+   "twoSided": false,
+   "metalSmooth": "",
+   "normal": "Halwai_Sole_N.png",
+   "detail": "",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "kind": "leather",
+   "detailScale": 1.0
+  },
+  {
+   "name": "Halwai_Teeth",
+   "albedo": "Halwai_Teeth.png",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "smoothness": 0.55,
+   "metallic": 0.0,
+   "alphaClip": -1.0,
+   "twoSided": false,
+   "metalSmooth": "",
+   "normal": "",
+   "detail": "",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "kind": "",
+   "detailScale": 1.0
+  },
+  {
+   "name": "Halwai_Tongue",
+   "albedo": "Halwai_Tongue.png",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "smoothness": 0.45,
+   "metallic": 0.0,
+   "alphaClip": -1.0,
+   "twoSided": false,
+   "metalSmooth": "",
+   "normal": "",
+   "detail": "",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "kind": "",
+   "detailScale": 1.0
+  }
+ ],
+ "hidden": []
+}
