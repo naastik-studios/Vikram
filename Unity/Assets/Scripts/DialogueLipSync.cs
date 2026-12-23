@@ -7,6 +7,9 @@ namespace Vikram.Dialogue
 {
     // A timeline sampler shared by editor renders and scene playback. Time is
     // measured from the first frame of the cut, independently of Unity playback.
+    // Speakers whose meshes carry the Hindi VIS_* shapes (the MPFB cast) play each cue's
+    // "visemes" list from hindi_lipsync.py (or its Rhubarb cues mapped to Hindi shapes) with
+    // co-articulation and idle blinks; older rigs keep the Rhubarb Mouth_* shapes.
     public sealed class DialogueLipSync
     {
         private static readonly string[] MouthShapes =
@@ -47,6 +50,8 @@ namespace Vikram.Dialogue
             public float start;
             public float duration;
             public MouthCue[] mouthCues;
+            public MouthCue[] visemes;
+            [NonSerialized] public List<VisemeKey> hindi;
         }
 
         [Serializable]
@@ -62,6 +67,8 @@ namespace Vikram.Dialogue
         {
             public readonly List<Cue> Cues = new();
             public readonly List<ShapeBinding> Shapes = new();
+            public HindiVisemeRig Hindi;
+            public int Seed;
         }
 
         private readonly struct ShapeBinding
@@ -87,6 +94,7 @@ namespace Vikram.Dialogue
         }
 
         private readonly Dictionary<string, ActorTrack> actors = new(StringComparer.OrdinalIgnoreCase);
+        private readonly float[] hindiWeights = new float[HindiVisemeSampler.Names.Length];
 
         public int BoundSpeakerCount { get; private set; }
         public int BoundMouthShapeCount { get; private set; }
@@ -100,8 +108,9 @@ namespace Vikram.Dialogue
             foreach (Cue cue in track.cues)
             {
                 if (!actors.TryGetValue(cue.speaker, out ActorTrack actor))
-                    actors.Add(cue.speaker, actor = new ActorTrack());
+                    actors.Add(cue.speaker, actor = new ActorTrack { Seed = HindiVisemeSampler.Seed(cue.speaker) });
                 actor.Cues.Add(cue);
+                cue.hindi = HindiKeys(cue);
             }
 
             SkinnedMeshRenderer[] renderers = castRoot.GetComponentsInChildren<SkinnedMeshRenderer>(true);
@@ -111,12 +120,14 @@ namespace Vikram.Dialogue
                 var actorName = new Regex("(^|[^a-z0-9])" + Regex.Escape(entry.Key) + "([^a-z0-9]|$)",
                     RegexOptions.IgnoreCase | RegexOptions.CultureInvariant);
                 int mouthCount = 0;
+                var matched = new List<SkinnedMeshRenderer>();
                 foreach (SkinnedMeshRenderer renderer in renderers)
                 {
                     Mesh mesh = renderer.sharedMesh;
                     if (mesh == null || mesh.blendShapeCount == 0 ||
                         (!actorName.IsMatch(mesh.name) && !MatchesActor(renderer.transform, castRoot.transform, actorName)))
                         continue;
+                    matched.Add(renderer);
 
                     for (int shape = 0; shape < mesh.blendShapeCount; shape++)
                     {
@@ -138,6 +149,9 @@ namespace Vikram.Dialogue
                     }
                 }
 
+                entry.Value.Hindi = HindiVisemeRig.Bind(matched);
+                if (entry.Value.Hindi != null)
+                    mouthCount += entry.Value.Hindi.VisemeShapeCount;
                 if (mouthCount == 0)
                     Debug.LogWarning($"No mouth blend shapes found for dialogue speaker {entry.Key}.");
                 else
@@ -152,6 +166,23 @@ namespace Vikram.Dialogue
         {
             foreach (ActorTrack actor in actors.Values)
             {
+                if (actor.Hindi != null)
+                {
+                    Array.Clear(hindiWeights, 0, hindiWeights.Length);
+                    foreach (Cue cue in actor.Cues)
+                    {
+                        float clock = timelineSeconds - cue.start;
+                        if (clock < -HindiVisemeSampler.Lead)
+                            break;
+                        if (clock < cue.duration)
+                        {
+                            HindiVisemeSampler.Sample(cue.hindi, clock, hindiWeights);
+                            break;
+                        }
+                    }
+                    actor.Hindi.Apply(hindiWeights, HindiVisemeSampler.Blink(timelineSeconds, actor.Seed));
+                }
+
                 int from = Quiet, to = Quiet;
                 float blend = 0f;
                 foreach (Cue cue in actor.Cues)
@@ -168,6 +199,15 @@ namespace Vikram.Dialogue
                 foreach (ShapeBinding shape in actor.Shapes)
                     shape.Apply(from, to, blend);
             }
+        }
+
+        private static List<VisemeKey> HindiKeys(Cue cue)
+        {
+            var keys = new List<VisemeKey>();
+            bool hindi = cue.visemes != null && cue.visemes.Length > 0;
+            foreach (MouthCue m in hindi ? cue.visemes : cue.mouthCues ?? Array.Empty<MouthCue>())
+                keys.Add(new VisemeKey { start = m.start, end = m.end, value = hindi ? m.value : HindiVisemeSampler.FromRhubarb(m.value) });
+            return keys;
         }
 
         private static bool MatchesActor(Transform renderer, Transform castRoot, Regex actor)
