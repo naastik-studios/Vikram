@@ -1,0 +1,381 @@
+{
+ "character": "Bhairavnath",
+ "fbx": "Bhairavnath.fbx",
+ "materials": [
+  {
+   "name": "Bhairavnath_Skin",
+   "albedo": "Bhairavnath_Skin.png",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "smoothness": 1.0,
+   "metallic": 0.0,
+   "alphaClip": -1.0,
+   "twoSided": false,
+   "metalSmooth": "Bhairavnath_Skin_MetalSmooth.png",
+   "normal": "Bhairavnath_Skin_N.png",
+   "detail": "",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "kind": "skin",
+   "detailScale": 1.0
+  },
+  {
+   "name": "Bhairavnath_Ash",
+   "albedo": "Bhairavnath_Ash.png",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "smoothness": 0.05,
+   "metallic": 0.9,
+   "alphaClip": -1.0,
+   "twoSided": false,
+   "metalSmooth": "",
+   "normal": "Bhairavnath_Ash_N.png",
+   "detail": "",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "kind": "metal",
+   "detailScale": 1.0
+  },
+  {
+   "name": "Bhairavnath_Bindi",
+   "albedo": "Bhairavnath_Bindi.png",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "smoothness": 0.3,
+   "metallic": 0.9,
+   "alphaClip": -1.0,
+   "twoSided": false,
+   "metalSmooth": "",
+   "normal": "Bhairavnath_Bindi_N.png",
+   "detail": "",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "kind": "metal",
+   "detailScale": 1.0
+  },
+  {
+   "name": "Bhairavnath_Cord",
+   "albedo": "Bhairavnath_Cord.png",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "smoothness": 0.08,
+   "metallic": 0.0,
+   "alphaClip": -1.0,
+   "twoSided": true,
+   "metalSmooth": "",
+   "normal": "Bhairavnath_Cord_N.png",
+   "detail": "",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "kind": "cloth",
+   "detailScale": 1.0
+  },
+  {
+   "name": "Bhairavnath_Dhoti",
+   "albedo": "Bhairavnath_Dhoti.png",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "smoothness": 0.08,
+   "metallic": 0.0,
+   "alphaClip": -1.0,
+   "twoSided": true,
+   "metalSmooth": "",
+   "normal": "Bhairavnath_Dhoti_N.png",
+   "detail": "Handloom",
+   "tiling": [
+    15.286,
+    39.477
+   ],
+   "kind": "cloth",
+   "detailScale": 0.7
+  },
+  {
+   "name": "Bhairavnath_Brass",
+   "albedo": "Bhairavnath_Brass.png",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "smoothness": 0.65,
+   "metallic": 0.9,
+   "alphaClip": -1.0,
+   "twoSided": false,
+   "metalSmooth": "",
+   "normal": "Bhairavnath_Brass_N.png",
+   "detail": "",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "kind": "metal",
+   "detailScale": 1.0
+  },
+  {
+   "name": "Bhairavnath_Hair",
+   "albedo": "Bhairavnath_Hair.png",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "smoothness": 0.5,
+   "metallic": 0.0,
+   "alphaClip": 0.33,
+   "twoSided": true,
+   "metalSmooth": "",
+   "normal": "",
+   "detail": "",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "kind": "hair",
+   "detailScale": 1.0
+  },
+  {
+   "name": "Bhairavnath_HairTemple",
+   "albedo": "Bhairavnath_HairTemple.png",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "smoothness": 0.5,
+   "metallic": 0.0,
+   "alphaClip": 0.33,
+   "twoSided": true,
+   "metalSmooth": "",
+   "normal": "",
+   "detail": "",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "kind": "hair",
+   "detailScale": 1.0
+  },
+  {
+   "name": "Bhairavnath_Eye",
+   "albedo": "Bhairavnath_Eye.png",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "smoothness": 0.82,
+   "metallic": 0.0,
+   "alphaClip": 0.5,
+   "twoSided": false,
+   "metalSmooth": "",
+   "normal": "",
+   "detail": "",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "kind": "",
+   "detailScale": 1.0
+  },
+  {
+   "name": "Bhairavnath_Rudraksha",
+   "albedo": "Bhairavnath_Rudraksha.png",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "smoothness": 0.25,
+   "metallic": 0.9,
+   "alphaClip": -1.0,
+   "twoSided": false,
+   "metalSmooth": "",
+   "normal": "Bhairavnath_Rudraksha_N.png",
+   "detail": "",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "kind": "metal",
+   "detailScale": 1.0
+  },
+  {
+   "name": "Bhairavnath_MouthCavity",
+   "albedo": "",
+   "color": [
+    0.12,
+    0.03,
+    0.03
+   ],
+   "smoothness": 0.25,
+   "metallic": 0.0,
+   "alphaClip": -1.0,
+   "twoSided": false,
+   "metalSmooth": "",
+   "normal": "",
+   "detail": "",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "kind": "",
+   "detailScale": 1.0
+  },
+  {
+   "name": "Bhairavnath_Robe",
+   "albedo": "Bhairavnath_Robe.png",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "smoothness": 0.1,
+   "metallic": 0.0,
+   "alphaClip": -1.0,
+   "twoSided": true,
+   "metalSmooth": "",
+   "normal": "Bhairavnath_Robe_N.png",
+   "detail": "Handloom",
+   "tiling": [
+    23.166,
+    48.268
+   ],
+   "kind": "cloth",
+   "detailScale": 0.7
+  },
+  {
+   "name": "Bhairavnath_Leather",
+   "albedo": "Bhairavnath_Leather.png",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "smoothness": 0.5,
+   "metallic": 0.0,
+   "alphaClip": -1.0,
+   "twoSided": false,
+   "metalSmooth": "",
+   "normal": "Bhairavnath_Leather_N.png",
+   "detail": "",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "kind": "leather",
+   "detailScale": 1.0
+  },
+  {
+   "name": "Bhairavnath_Sole",
+   "albedo": "Bhairavnath_Sole.png",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "smoothness": 0.3,
+   "metallic": 0.0,
+   "alphaClip": -1.0,
+   "twoSided": false,
+   "metalSmooth": "",
+   "normal": "Bhairavnath_Sole_N.png",
+   "detail": "",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "kind": "leather",
+   "detailScale": 1.0
+  },
+  {
+   "name": "Bhairavnath_Shawl",
+   "albedo": "Bhairavnath_Shawl.png",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "smoothness": 0.12,
+   "metallic": 0.0,
+   "alphaClip": -1.0,
+   "twoSided": true,
+   "metalSmooth": "",
+   "normal": "Bhairavnath_Shawl_N.png",
+   "detail": "Handloom",
+   "tiling": [
+    4.6,
+    40.763
+   ],
+   "kind": "cloth",
+   "detailScale": 0.7
+  },
+  {
+   "name": "Bhairavnath_Teeth",
+   "albedo": "Bhairavnath_Teeth.png",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "smoothness": 0.55,
+   "metallic": 0.0,
+   "alphaClip": -1.0,
+   "twoSided": false,
+   "metalSmooth": "",
+   "normal": "",
+   "detail": "",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "kind": "",
+   "detailScale": 1.0
+  },
+  {
+   "name": "Bhairavnath_Tongue",
+   "albedo": "Bhairavnath_Tongue.png",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "smoothness": 0.45,
+   "metallic": 0.0,
+   "alphaClip": -1.0,
+   "twoSided": false,
+   "metalSmooth": "",
+   "normal": "",
+   "detail": "",
+   "tiling": [
+    1.0,
+    1.0
+   ],
+   "kind": "",
+   "detailScale": 1.0
+  }
+ ],
+ "hidden": []
+}
