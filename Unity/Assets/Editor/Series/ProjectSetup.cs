@@ -113,12 +113,12 @@ namespace Vikram.Editor.Series
             foreach (var feature in renderer.rendererFeatures.Where(f => f != null && f.GetType() == ssaoType))
             {
                 var fso = new SerializedObject(feature);
-                Set(fso, "m_Settings.Intensity", 1.6f);
-                Set(fso, "m_Settings.Radius", .35f);
+                Set(fso, "m_Settings.Intensity", .6f);    // stronger turns the cloth under a bent arm black
+                Set(fso, "m_Settings.Radius", .25f);
                 Set(fso, "m_Settings.DirectLightingStrength", .35f);
                 Set(fso, "m_Settings.Downsample", false);
                 Set(fso, "m_Settings.AfterOpaque", false);
-                Set(fso, "m_Settings.Source", 1);       // depth normals
+                Set(fso, "m_Settings.Source", 0);       // depth: the visible surface
                 Set(fso, "m_Settings.NormalSamples", 2); // high
                 Set(fso, "m_Settings.Samples", 0);       // high
                 Set(fso, "m_Settings.BlurQuality", 0);   // high

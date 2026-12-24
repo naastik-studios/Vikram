@@ -40,6 +40,8 @@ A character who returns in a later chapter reuses the same prefab. Costume or st
 | `BROW`, `BEARD`, `DYE`, `EYE`, `GAZE` | Hair and eye settings that override the defaults |
 | `MOUSTACHE` | Moustache grown hair by hair inside the `moustache` outline of `<Name>_Face.json`: `length`, `width` and `spacing` of the hairs in metres, `volume` (how far it stands off the lip), `loose` (stray hairs), `grey` (share of silver hairs), `fade` (0 to 1, how much skin shows between short bristles) |
 | `STATES` | Story states of one body part, such as Betal's swollen and bandaged ankle: the bone, the shape key and the pieces shown in each picture. The `states` stage renders them side by side |
+| `SITS` | `True` for a long kurta worn sitting on the ground (Betal, the Clerk): its front lies in the lap as one soft sheet instead of being pulled apart by the knees |
+| `SLIM_SLEEVES` | Share of the room left between arm and sleeve, for sleeves that look too wide with hanging arms (Vikram: 0.45) |
 
 Measure these on the reference picture and check the result beside it: `Renders/<Name>_MPFB/compare.jpg` is written with every review render.
 
@@ -56,6 +58,10 @@ Use these in the recipe, after both garments exist, instead of moving points by 
 | `W.hold(part, over, z)` | A belt goes over a hanging cloth: draws the cloth in at height `z`. Call it before `W.belt` |
 
 After `W.finish` the rig is back in its rest pose, but the measurements in `B.world` still belong to the standing pose. A shape key made in `AFTER_DRESS` must take both the skin and the joints from the rest pose (see `after_betal`).
+
+### Sleeves in motion
+
+Clothes are sewn on hanging arms, so the side of a kurta lies against the arm. `Blender/tools/cast_fit.py` decides from the flat pattern what is sleeve and what is body, so that a raised arm does not lift the side like a wing; it also hides the skin inside the sleeves and under the cloth, relaxes the underarm, and stores the surface directions of the hanging arms (the ones of the rest pose turn into black patches in Unity). `dress` does this as its last step. For a character that is already dressed, `--stage refit` does the same without sewing or painting anything again; export afterwards.
 
 ## Commands
 

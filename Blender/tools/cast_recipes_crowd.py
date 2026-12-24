@@ -173,7 +173,7 @@ def dress_sailor_a(W):
     ear = L["ears"][L["ears"][:, 0] < 0]
     top = np.array([ear[:, 0].min() + 0.004, ear[:, 1].mean(), ear[:, 2].max() + 0.004])
     s = np.linspace(-0.05, 0.075, 9)
-    W.tube("reedpen", top + np.outer(s, [0.05, -0.96, 0.14]), 0.0028, W.metal("Reed", "#b08a4a", 0.7), bone="Head")
+    W.tube("reedpen", top + np.outer(s, [0.05, -0.96, 0.14]), 0.0028, W.plain_matter("Reed", "#b08a4a", 0.7), bone="Head")
 
 
 CAST["SailorA"] = dict(

@@ -305,7 +305,7 @@ def back_plait(W, scalp, length=0.34, radius=0.0175, turns=7, tint="#c9982f"):
     for _ in range(4):
         path[1:-1] = (path[:-2] + 2 * path[1:-1] + path[2:]) / 4
     W.head.append(hair.plait(W.id("plait"), path, radius, W.hair_mat, W.B.coll, W.rng, turns=turns))
-    thread = W.metal("BraidThread", tint, 0.85)
+    thread = W.plain_matter("BraidThread", tint, 0.85)
     spot = path[11]
     for k in range(7):  # yellow thread wound round the end of the plait
         t = np.linspace(0, 2 * np.pi, 20, endpoint=False)
@@ -372,7 +372,7 @@ def dress_bellboy(W):
                 neck_half=0.068, h=0.012, slit=waist - 0.17, canvas=dict(slub=1.2, creased=1.6))
     low = L["neck_base_z"] + 0.035 - 0.125
     piece.placket(W, g, low + 0.004, low - 0.055, 0.0, 0.022, "#7793ab", "#4e6a83", 0)
-    W.bangles("Right", 2, W.metal("RedThread", "#8f2a22", 0.9), spread=0.003, radius=0.0015, part="thread", grow=0.0015)
+    W.bangles("Right", 2, W.plain_matter("RedThread", "#8f2a22", 0.9), spread=0.003, radius=0.0015, part="thread", grow=0.0015)
     W.collar(g, 0.022, "#7793ab", "#4e6a83", lean=0.26)
     W.hair_setup("#130f0e", "#2a211d")
     scalp = hair.scalp_weight(B, L, W.H, nape=0.03, sideburn=0.02)

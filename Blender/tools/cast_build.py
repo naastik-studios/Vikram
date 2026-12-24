@@ -184,7 +184,7 @@ def stage_body(cfg):
     cast.swap_images(made["parts"]["eyes"], "eye", eye)
     cast.tune_eyes(made["parts"]["eyes"], 0.12, 0.5)
     cfg.OUT_DIR.mkdir(parents=True, exist_ok=True)
-    bpy.ops.wm.save_as_mainfile(filepath=str(cfg.BODY_BLEND), compress=True)
+    character.save_blend(cfg.BODY_BLEND)
     log("saved", cfg.BODY_BLEND.name, "height", round(made["height"], 3))
 
 
@@ -223,9 +223,21 @@ def stage_dress(cfg):
     finish_face(cfg, B, W)
     if hasattr(cfg, "AFTER_DRESS"):
         cfg.AFTER_DRESS(B, W)
-    bpy.ops.wm.save_as_mainfile(filepath=str(cfg.FULL_BLEND), compress=True)
+    character.save_blend(cfg.FULL_BLEND)
     tris = sum(len(p.vertices) - 2 for o in bpy.data.objects if o.type == "MESH" and o.get(ROLE) in ("garment", "groom") for p in o.data.polygons)
     log("saved", cfg.FULL_BLEND.name, "costume and hair triangles", tris)
+
+
+def stage_refit(cfg):
+    """New weights for the sleeves and laps of a finished character; nothing is sewn or painted again."""
+    import cast_fit  # pylint: disable=import-outside-toplevel
+    bpy.ops.wm.open_mainfile(filepath=str(cfg.FULL_BLEND))
+    B = character.Body(cfg.NAME)
+    arms_down(B.rig, getattr(cfg, "REVIEW_ARMS", 27), getattr(cfg, "LIFT", 4.0))
+    B.take_stance()
+    cast_fit.refit(B, getattr(cfg, "SITS", False), getattr(cfg, "SLIM_SLEEVES", None))
+    character.save_blend(cfg.FULL_BLEND)
+    log("saved", cfg.FULL_BLEND.name)
 
 
 def keep_inside(B, cavity, margin=0.003):
@@ -582,7 +594,7 @@ def main():
     argv = sys.argv[sys.argv.index("--") + 1:] if "--" in sys.argv else []
     parser = argparse.ArgumentParser(prog="cast_build.py")
     parser.add_argument("--who", nargs="+", required=True)
-    parser.add_argument("--stage", nargs="+", required=True, choices=["body", "dress", "render", "details", "states", "export"])
+    parser.add_argument("--stage", nargs="+", required=True, choices=["body", "dress", "refit", "render", "details", "states", "export"])
     parser.add_argument("--samples", type=int, default=40)
     args = parser.parse_args(argv)
     bpy.context.preferences.filepaths.save_version = 0
@@ -594,6 +606,8 @@ def main():
                 stage_body(cfg)
             elif stage == "dress":
                 stage_dress(cfg)
+            elif stage == "refit":
+                stage_refit(cfg)
             elif stage == "render":
                 stage_render(cfg, args.samples)
             elif stage == "details":
