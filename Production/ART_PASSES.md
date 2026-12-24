@@ -40,4 +40,6 @@ Run every Blender gate and build script with Blender 5.2.2 LTS at `D:\Tools\Blen
 
 ## Anatomy source
 
+**New and rebuilt humans use MPFB 2 (MakeHuman, CC0)**; see [HUMAN_MODELS.md](HUMAN_MODELS.md). The source below applies only to the older models.
+
 The adult male foundation is **Body Male - Realistic** from **Human Base Meshes v1.4.1**, by Blender Studio and contributors, released under **CC0**. [Official Blender demo files](https://www.blender.org/download/demo-files/#assets) · [Official v1.4.1 ZIP](https://mirror.blender.org/demo/asset-bundles/human-base-meshes/human-base-meshes-bundle-v1.4.1.zip)

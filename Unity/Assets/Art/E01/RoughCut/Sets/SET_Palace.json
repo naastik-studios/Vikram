@@ -1,0 +1,3427 @@
+{
+ "schemaVersion": 1,
+ "set": "Palace",
+ "source": "Blender/Sets/SET_Palace.blend",
+ "fbx": "SET_Palace.fbx",
+ "coordinates": "Unity metres: x = Blender x (east), y = Blender z (up), z = Blender y (north). forward/up are Unity direction vectors; rotation is a Unity quaternion (x, y, z, w).",
+ "blenderUnits": "metres; +X east, +Y north, +Z up; world Z 0 = ghat quay",
+ "exportFrame": 2,
+ "skippedCollections": [
+  "PLACEHOLDER | Ghat, river & town (replace with sets 2-3)"
+ ],
+ "collections": [
+  {
+   "name": "SET_Palace",
+   "objects": 0
+  },
+  {
+   "name": "Palace | Plinth, bastions & walls",
+   "objects": 11
+  },
+  {
+   "name": "Palace | Roofs & pavilions",
+   "objects": 114
+  },
+  {
+   "name": "Palace | Darbar (open court)",
+   "objects": 195
+  },
+  {
+   "name": "Palace | Dressing",
+   "objects": 78
+  },
+  {
+   "name": "Palace | Courtyard & verandahs",
+   "objects": 48
+  },
+  {
+   "name": "Palace | Interrogation & waiting (पूछताछ)",
+   "objects": 28
+  },
+  {
+   "name": "Palace | Private chamber (निजी कक्ष)",
+   "objects": 18
+  },
+  {
+   "name": "Palace | Forecourt & public gate",
+   "objects": 21
+  }
+ ],
+ "triangles": 1986416,
+ "uniqueTriangles": 750404,
+ "objects": 513,
+ "marks": {
+  "reading": {
+   "object": "MARK | Chamber — Vikram reads statements (by the ghat window)",
+   "position": [
+    50.71021,
+    10.7,
+    -39.96908
+   ],
+   "blender": [
+    50.71021,
+    -39.96908,
+    10.7
+   ],
+   "forward": [
+    -0.58779,
+    0.0,
+    -0.80902
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ]
+  },
+  "guard_door": {
+   "object": "MARK | Chamber — guard speaks from the door",
+   "position": [
+    58.32245,
+    10.6,
+    -38.08329
+   ],
+   "blender": [
+    58.32245,
+    -38.08329,
+    10.6
+   ],
+   "forward": [
+    0.80902,
+    0.0,
+    -0.58779
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ]
+  },
+  "chalk": {
+   "object": "MARK | Interrogation — empty floor for the chalk map",
+   "position": [
+    83.09615,
+    10.612,
+    -62.50999
+   ],
+   "blender": [
+    83.09615,
+    -62.50999,
+    10.612
+   ],
+   "forward": [
+    -0.80902,
+    0.0,
+    0.58779
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ]
+  },
+  "clerk_iq": {
+   "object": "MARK | Interrogation — clerk writes (takht)",
+   "position": [
+    79.68732,
+    10.96,
+    -67.88237
+   ],
+   "blender": [
+    79.68732,
+    -67.88237,
+    10.96
+   ],
+   "forward": [
+    -0.58779,
+    0.0,
+    -0.80902
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ]
+  },
+  "vikram_iq": {
+   "object": "MARK | Interrogation — Vikram stands (guess)",
+   "position": [
+    83.07967,
+    10.6,
+    -58.78982
+   ],
+   "blender": [
+    83.07967,
+    -58.78982,
+    10.6
+   ],
+   "forward": [
+    0.96126,
+    0.0,
+    -0.27564
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ]
+  },
+  "witness_door": {
+   "object": "MARK | Interrogation — witness enters",
+   "position": [
+    84.72482,
+    10.6,
+    -55.16442
+   ],
+   "blender": [
+    84.72482,
+    -55.16442,
+    10.6
+   ],
+   "forward": [
+    0.80902,
+    0.0,
+    -0.58779
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ]
+  },
+  "next_witness": {
+   "object": "MARK | Waiting hall — next witness waits",
+   "position": [
+    93.97213,
+    11.05,
+    -51.62362
+   ],
+   "blender": [
+    93.97213,
+    -51.62362,
+    11.05
+   ],
+   "forward": [
+    0.80902,
+    0.0,
+    -0.58779
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ]
+  },
+  "throne": {
+   "object": "MARK | Darbar — Vikram on the throne",
+   "position": [
+    79.53996,
+    12.15,
+    -36.44098
+   ],
+   "blender": [
+    79.53996,
+    -36.44098,
+    12.15
+   ],
+   "forward": [
+    -0.80902,
+    0.0,
+    0.58779
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ]
+  },
+  "nandu": {
+   "object": "MARK | Darbar — Nandu stands (faces the throne)",
+   "position": [
+    85.30026,
+    10.6,
+    -28.51262
+   ],
+   "blender": [
+    85.30026,
+    -28.51262,
+    10.6
+   ],
+   "forward": [
+    0.80902,
+    0.0,
+    -0.58779
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ]
+  },
+  "nandu_hands": {
+   "object": "MARK | Darbar — Nandu's bound hands",
+   "position": [
+    85.50598,
+    11.65,
+    -28.22946
+   ],
+   "blender": [
+    85.50598,
+    -28.22946,
+    11.65
+   ],
+   "forward": [
+    -0.80902,
+    0.0,
+    0.58779
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ]
+  },
+  "daughter": {
+   "object": "MARK | Darbar — daughter enters (public steps)",
+   "position": [
+    101.78731,
+    10.6,
+    -5.13961
+   ],
+   "blender": [
+    101.78731,
+    -5.13961,
+    10.6
+   ],
+   "forward": [
+    0.80902,
+    0.0,
+    -0.58779
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ]
+  },
+  "clerk_darbar": {
+   "object": "MARK | Darbar — clerk writes beside the platform",
+   "position": [
+    89.00156,
+    10.6,
+    -35.15719
+   ],
+   "blender": [
+    89.00156,
+    -35.15719,
+    10.6
+   ],
+   "forward": [
+    -0.58779,
+    0.0,
+    -0.80902
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ]
+  },
+  "crowd": {
+   "object": "MARK | Darbar — crowd standing zone",
+   "position": [
+    94.64604,
+    11.5,
+    -15.64924
+   ],
+   "blender": [
+    94.64604,
+    -15.64924,
+    11.5
+   ],
+   "forward": [
+    -0.80902,
+    0.0,
+    0.58779
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ]
+  },
+  "sc04_origin": {
+   "object": "MARK | Interrogation — SC04 staging origin (approximate)",
+   "position": [
+    83.09615,
+    10.6,
+    -62.50999
+   ],
+   "blender": [
+    83.09615,
+    -62.50999,
+    10.6
+   ],
+   "forward": [
+    0.80902,
+    0.0,
+    -0.58779
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ]
+  },
+  "daughter_path": {
+   "object": "PATH | Darbar — daughter to Nandu",
+   "position": [
+    83.77202,
+    10.0,
+    -30.61606
+   ],
+   "blender": [
+    83.77202,
+    -30.61606,
+    10.0
+   ],
+   "forward": [
+    -0.80902,
+    0.0,
+    0.58779
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ]
+  },
+  "darbar": {
+   "object": "MARK | Darbar — crowd standing zone",
+   "position": [
+    94.64604,
+    11.5,
+    -15.64924
+   ],
+   "blender": [
+    94.64604,
+    -15.64924,
+    11.5
+   ],
+   "forward": [
+    -0.80902,
+    0.0,
+    0.58779
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "note": "Alias of 'crowd' (centre of the darbar crowd standing zone)."
+  },
+  "window": {
+   "object": null,
+   "position": [
+    51.19909,
+    10.0,
+    -39.89165
+   ],
+   "blender": [
+    51.19909,
+    -39.89165,
+    10.0
+   ],
+   "forward": [
+    0,
+    0,
+    1
+   ],
+   "up": [
+    0,
+    1,
+    0
+   ],
+   "note": "The ghat window: position of the fixed 'window' camera, for face targets."
+  }
+ },
+ "namedMarks": {
+  "MARK | Chamber — Vikram reads statements (by the ghat window)": {
+   "object": "MARK | Chamber — Vikram reads statements (by the ghat window)",
+   "position": [
+    50.71021,
+    10.7,
+    -39.96908
+   ],
+   "blender": [
+    50.71021,
+    -39.96908,
+    10.7
+   ],
+   "forward": [
+    -0.58779,
+    0.0,
+    -0.80902
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ]
+  },
+  "MARK | Chamber — guard speaks from the door": {
+   "object": "MARK | Chamber — guard speaks from the door",
+   "position": [
+    58.32245,
+    10.6,
+    -38.08329
+   ],
+   "blender": [
+    58.32245,
+    -38.08329,
+    10.6
+   ],
+   "forward": [
+    0.80902,
+    0.0,
+    -0.58779
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ]
+  },
+  "MARK | Interrogation — empty floor for the chalk map": {
+   "object": "MARK | Interrogation — empty floor for the chalk map",
+   "position": [
+    83.09615,
+    10.612,
+    -62.50999
+   ],
+   "blender": [
+    83.09615,
+    -62.50999,
+    10.612
+   ],
+   "forward": [
+    -0.80902,
+    0.0,
+    0.58779
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ]
+  },
+  "MARK | Interrogation — clerk writes (takht)": {
+   "object": "MARK | Interrogation — clerk writes (takht)",
+   "position": [
+    79.68732,
+    10.96,
+    -67.88237
+   ],
+   "blender": [
+    79.68732,
+    -67.88237,
+    10.96
+   ],
+   "forward": [
+    -0.58779,
+    0.0,
+    -0.80902
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ]
+  },
+  "MARK | Interrogation — Vikram stands (guess)": {
+   "object": "MARK | Interrogation — Vikram stands (guess)",
+   "position": [
+    83.07967,
+    10.6,
+    -58.78982
+   ],
+   "blender": [
+    83.07967,
+    -58.78982,
+    10.6
+   ],
+   "forward": [
+    0.96126,
+    0.0,
+    -0.27564
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ]
+  },
+  "MARK | Interrogation — witness enters": {
+   "object": "MARK | Interrogation — witness enters",
+   "position": [
+    84.72482,
+    10.6,
+    -55.16442
+   ],
+   "blender": [
+    84.72482,
+    -55.16442,
+    10.6
+   ],
+   "forward": [
+    0.80902,
+    0.0,
+    -0.58779
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ]
+  },
+  "MARK | Waiting hall — next witness waits": {
+   "object": "MARK | Waiting hall — next witness waits",
+   "position": [
+    93.97213,
+    11.05,
+    -51.62362
+   ],
+   "blender": [
+    93.97213,
+    -51.62362,
+    11.05
+   ],
+   "forward": [
+    0.80902,
+    0.0,
+    -0.58779
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ]
+  },
+  "MARK | Darbar — Vikram on the throne": {
+   "object": "MARK | Darbar — Vikram on the throne",
+   "position": [
+    79.53996,
+    12.15,
+    -36.44098
+   ],
+   "blender": [
+    79.53996,
+    -36.44098,
+    12.15
+   ],
+   "forward": [
+    -0.80902,
+    0.0,
+    0.58779
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ]
+  },
+  "MARK | Darbar — Nandu stands (faces the throne)": {
+   "object": "MARK | Darbar — Nandu stands (faces the throne)",
+   "position": [
+    85.30026,
+    10.6,
+    -28.51262
+   ],
+   "blender": [
+    85.30026,
+    -28.51262,
+    10.6
+   ],
+   "forward": [
+    0.80902,
+    0.0,
+    -0.58779
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ]
+  },
+  "MARK | Darbar — Nandu's bound hands": {
+   "object": "MARK | Darbar — Nandu's bound hands",
+   "position": [
+    85.50598,
+    11.65,
+    -28.22946
+   ],
+   "blender": [
+    85.50598,
+    -28.22946,
+    11.65
+   ],
+   "forward": [
+    -0.80902,
+    0.0,
+    0.58779
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ]
+  },
+  "MARK | Darbar — daughter enters (public steps)": {
+   "object": "MARK | Darbar — daughter enters (public steps)",
+   "position": [
+    101.78731,
+    10.6,
+    -5.13961
+   ],
+   "blender": [
+    101.78731,
+    -5.13961,
+    10.6
+   ],
+   "forward": [
+    0.80902,
+    0.0,
+    -0.58779
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ]
+  },
+  "MARK | Darbar — clerk writes beside the platform": {
+   "object": "MARK | Darbar — clerk writes beside the platform",
+   "position": [
+    89.00156,
+    10.6,
+    -35.15719
+   ],
+   "blender": [
+    89.00156,
+    -35.15719,
+    10.6
+   ],
+   "forward": [
+    -0.58779,
+    0.0,
+    -0.80902
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ]
+  },
+  "MARK | Darbar — crowd standing zone": {
+   "object": "MARK | Darbar — crowd standing zone",
+   "position": [
+    94.64604,
+    11.5,
+    -15.64924
+   ],
+   "blender": [
+    94.64604,
+    -15.64924,
+    11.5
+   ],
+   "forward": [
+    -0.80902,
+    0.0,
+    0.58779
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ]
+  },
+  "MARK | Interrogation — SC04 staging origin (approximate)": {
+   "object": "MARK | Interrogation — SC04 staging origin (approximate)",
+   "position": [
+    83.09615,
+    10.6,
+    -62.50999
+   ],
+   "blender": [
+    83.09615,
+    -62.50999,
+    10.6
+   ],
+   "forward": [
+    0.80902,
+    0.0,
+    -0.58779
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ]
+  },
+  "PATH | Darbar — daughter to Nandu": {
+   "object": "PATH | Darbar — daughter to Nandu",
+   "position": [
+    83.77202,
+    10.0,
+    -30.61606
+   ],
+   "blender": [
+    83.77202,
+    -30.61606,
+    10.0
+   ],
+   "forward": [
+    -0.80902,
+    0.0,
+    0.58779
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "path": [
+    [
+     101.78731,
+     10.62,
+     -5.13961
+    ],
+    [
+     100.10616,
+     10.62,
+     -10.34574
+    ],
+    [
+     94.5569,
+     10.62,
+     -13.73038
+    ],
+    [
+     92.64822,
+     10.62,
+     -19.76005
+    ],
+    [
+     87.74619,
+     10.62,
+     -23.61492
+    ],
+    [
+     85.64914,
+     10.62,
+     -27.77723
+    ]
+   ]
+  }
+ },
+ "cameras": [
+  {
+   "id": "window_tele",
+   "name": "CAM | Chamber window — ghat steps (close)",
+   "position": [
+    48.72811,
+    12.15,
+    -38.52901
+   ],
+   "blender": [
+    48.72811,
+    -38.52901,
+    12.15
+   ],
+   "forward": [
+    -0.78491,
+    -0.19893,
+    0.5868
+   ],
+   "up": [
+    -0.15933,
+    0.98001,
+    0.11912
+   ],
+   "rotation": [
+    0.08938,
+    -0.445658,
+    0.044776,
+    0.889604
+   ],
+   "lensMm": 105.0,
+   "sensorWidthMm": 36.0,
+   "sensorFit": "AUTO",
+   "aspect": 1.77778,
+   "verticalFov": 11.0158,
+   "orthographic": false,
+   "orthographicSize": 0,
+   "near": 0.05,
+   "far": 2000.0
+  },
+  {
+   "id": "window",
+   "name": "CAM | Chamber window — ghat steps (fixed)",
+   "position": [
+    51.19909,
+    12.5,
+    -39.89165
+   ],
+   "blender": [
+    51.19909,
+    -39.89165,
+    12.5
+   ],
+   "forward": [
+    -0.79946,
+    -0.11243,
+    0.59011
+   ],
+   "up": [
+    -0.09045,
+    0.99366,
+    0.06677
+   ],
+   "rotation": [
+    0.050262,
+    -0.449912,
+    0.025371,
+    0.891296
+   ],
+   "lensMm": 30.0,
+   "sensorWidthMm": 36.0,
+   "sensorFit": "AUTO",
+   "aspect": 1.77778,
+   "verticalFov": 37.2991,
+   "orthographic": false,
+   "orthographicSize": 0,
+   "near": 0.05,
+   "far": 2000.0
+  },
+  {
+   "id": "guard",
+   "name": "CAM | Chamber — guard at the door",
+   "position": [
+    49.75077,
+    11.85,
+    -40.01365
+   ],
+   "blender": [
+    49.75077,
+    -40.01365,
+    11.85
+   ],
+   "forward": [
+    0.97315,
+    0.03947,
+    0.22678
+   ],
+   "up": [
+    -0.03844,
+    0.99922,
+    -0.00896
+   ],
+   "rotation": [
+    -0.015459,
+    0.621586,
+    0.01227,
+    0.783097
+   ],
+   "lensMm": 30.0,
+   "sensorWidthMm": 36.0,
+   "sensorFit": "AUTO",
+   "aspect": 1.77778,
+   "verticalFov": 37.2991,
+   "orthographic": false,
+   "orthographicSize": 0,
+   "near": 0.05,
+   "far": 2000.0
+  },
+  {
+   "id": "chamber_wide",
+   "name": "CAM | Chamber — wide to the ghat window",
+   "position": [
+    59.65419,
+    12.6,
+    -40.16331
+   ],
+   "blender": [
+    59.65419,
+    -40.16331,
+    12.6
+   ],
+   "forward": [
+    -0.99745,
+    -0.03515,
+    0.06218
+   ],
+   "up": [
+    -0.03508,
+    0.99938,
+    0.00219
+   ],
+   "rotation": [
+    0.012809,
+    -0.684649,
+    0.012035,
+    0.728661
+   ],
+   "lensMm": 18.0,
+   "sensorWidthMm": 36.0,
+   "sensorFit": "AUTO",
+   "aspect": 1.77778,
+   "verticalFov": 58.7155,
+   "orthographic": false,
+   "orthographicSize": 0,
+   "near": 0.05,
+   "far": 2000.0
+  },
+  {
+   "id": "courtyard",
+   "name": "CAM | Courtyard — verandahs and throne jali",
+   "position": [
+    71.22897,
+    11.7,
+    -60.80997
+   ],
+   "blender": [
+    71.22897,
+    -60.80997,
+    11.7
+   ],
+   "forward": [
+    0.13625,
+    0.04004,
+    0.98986
+   ],
+   "up": [
+    -0.00546,
+    0.9992,
+    -0.03967
+   ],
+   "rotation": [
+    -0.019978,
+    0.068328,
+    0.001369,
+    0.997462
+   ],
+   "lensMm": 18.0,
+   "sensorWidthMm": 36.0,
+   "sensorFit": "AUTO",
+   "aspect": 1.77778,
+   "verticalFov": 58.7155,
+   "orthographic": false,
+   "orthographicSize": 0,
+   "near": 0.05,
+   "far": 2000.0
+  },
+  {
+   "id": "darbar_story",
+   "name": "CAM | Darbar — daughter's entrance to Nandu's hands",
+   "position": [
+    83.45795,
+    12.9,
+    -34.96133
+   ],
+   "blender": [
+    83.45795,
+    -34.96133,
+    12.9
+   ],
+   "forward": [
+    0.45795,
+    -0.06964,
+    0.88625
+   ],
+   "up": [
+    0.03197,
+    0.99757,
+    0.06187
+   ],
+   "rotation": [
+    0.033857,
+    0.236074,
+    -0.008231,
+    0.97111
+   ],
+   "lensMm": 28.0,
+   "sensorWidthMm": 36.0,
+   "sensorFit": "AUTO",
+   "aspect": 1.77778,
+   "verticalFov": 39.7607,
+   "orthographic": false,
+   "orthographicSize": 0,
+   "near": 0.05,
+   "far": 2000.0
+  },
+  {
+   "id": "darbar_low",
+   "name": "CAM | Darbar — daughter's eye line",
+   "position": [
+    95.57067,
+    11.55,
+    -11.99479
+   ],
+   "blender": [
+    95.57067,
+    -11.99479,
+    11.55
+   ],
+   "forward": [
+    -0.52801,
+    0.00771,
+    -0.8492
+   ],
+   "up": [
+    0.00407,
+    0.99997,
+    0.00655
+   ],
+   "rotation": [
+    -0.001059,
+    -0.961561,
+    -0.003708,
+    0.274565
+   ],
+   "lensMm": 32.0,
+   "sensorWidthMm": 36.0,
+   "sensorFit": "AUTO",
+   "aspect": 1.77778,
+   "verticalFov": 35.1154,
+   "orthographic": false,
+   "orthographicSize": 0,
+   "near": 0.05,
+   "far": 2000.0
+  },
+  {
+   "id": "darbar_aisle",
+   "name": "CAM | Darbar — from the side aisle",
+   "position": [
+    106.93985,
+    12.8,
+    -17.78284
+   ],
+   "blender": [
+    106.93985,
+    -17.78284,
+    12.8
+   ],
+   "forward": [
+    -0.89055,
+    -0.00743,
+    -0.45482
+   ],
+   "up": [
+    -0.00662,
+    0.99997,
+    -0.00338
+   ],
+   "rotation": [
+    0.001939,
+    -0.852882,
+    0.003168,
+    0.522091
+   ],
+   "lensMm": 24.0,
+   "sensorWidthMm": 36.0,
+   "sensorFit": "AUTO",
+   "aspect": 1.77778,
+   "verticalFov": 45.7473,
+   "orthographic": false,
+   "orthographicSize": 0,
+   "near": 0.05,
+   "far": 2000.0
+  },
+  {
+   "id": "darbar_wide",
+   "name": "CAM | Darbar — wide toward the throne",
+   "position": [
+    101.17046,
+    12.35,
+    -6.66916
+   ],
+   "blender": [
+    101.17046,
+    -6.66916,
+    12.35
+   ],
+   "forward": [
+    -0.5875,
+    0.03141,
+    -0.80862
+   ],
+   "up": [
+    0.01846,
+    0.99951,
+    0.02541
+   ],
+   "rotation": [
+    -0.004853,
+    -0.950939,
+    -0.014936,
+    0.308979
+   ],
+   "lensMm": 22.0,
+   "sensorWidthMm": 36.0,
+   "sensorFit": "AUTO",
+   "aspect": 1.77778,
+   "verticalFov": 49.4264,
+   "orthographic": false,
+   "orthographicSize": 0,
+   "near": 0.05,
+   "far": 2000.0
+  },
+  {
+   "id": "aerial",
+   "name": "CAM | Exterior — aerial map (palace, river bend, ghat)",
+   "position": [
+    -70.0,
+    82.0,
+    58.0
+   ],
+   "blender": [
+    -70.0,
+    58.0,
+    82.0
+   ],
+   "forward": [
+    0.71749,
+    -0.48643,
+    -0.49859
+   ],
+   "up": [
+    0.39945,
+    0.87372,
+    -0.27759
+   ],
+   "rotation": [
+    0.116424,
+    0.857754,
+    -0.22268,
+    0.448461
+   ],
+   "lensMm": 30.0,
+   "sensorWidthMm": 36.0,
+   "sensorFit": "AUTO",
+   "aspect": 1.77778,
+   "verticalFov": 37.2991,
+   "orthographic": false,
+   "orthographicSize": 0,
+   "near": 0.05,
+   "far": 2000.0
+  },
+  {
+   "id": "from_ghat",
+   "name": "CAM | Exterior — palace from the ghat bastion",
+   "position": [
+    18.4,
+    2.5,
+    -10.6
+   ],
+   "blender": [
+    18.4,
+    -10.6,
+    2.5
+   ],
+   "forward": [
+    0.87477,
+    0.2277,
+    -0.4277
+   ],
+   "up": [
+    -0.20456,
+    0.97373,
+    0.10001
+   ],
+   "rotation": [
+    -0.060684,
+    0.842716,
+    0.097219,
+    0.526019
+   ],
+   "lensMm": 28.0,
+   "sensorWidthMm": 36.0,
+   "sensorFit": "AUTO",
+   "aspect": 1.77778,
+   "verticalFov": 39.7607,
+   "orthographic": false,
+   "orthographicSize": 0,
+   "near": 0.05,
+   "far": 2000.0
+  },
+  {
+   "id": "from_river",
+   "name": "CAM | Exterior — palace from the river",
+   "position": [
+    6.0,
+    -0.8,
+    -30.0
+   ],
+   "blender": [
+    6.0,
+    -30.0,
+    -0.8
+   ],
+   "forward": [
+    0.96142,
+    0.26731,
+    -0.06492
+   ],
+   "up": [
+    -0.26671,
+    0.96361,
+    0.01801
+   ],
+   "rotation": [
+    -0.092113,
+    0.72386,
+    0.098542,
+    0.676632
+   ],
+   "lensMm": 24.0,
+   "sensorWidthMm": 36.0,
+   "sensorFit": "AUTO",
+   "aspect": 1.77778,
+   "verticalFov": 45.7473,
+   "orthographic": false,
+   "orthographicSize": 0,
+   "near": 0.05,
+   "far": 2000.0
+  },
+  {
+   "id": "gate",
+   "name": "CAM | Exterior — public gate and torana",
+   "position": [
+    135.35831,
+    9.7,
+    23.37335
+   ],
+   "blender": [
+    135.35831,
+    23.37335,
+    9.7
+   ],
+   "forward": [
+    -0.80011,
+    0.1804,
+    -0.57208
+   ],
+   "up": [
+    0.14675,
+    0.98359,
+    0.10493
+   ],
+   "rotation": [
+    -0.041426,
+    -0.885622,
+    -0.080545,
+    0.455489
+   ],
+   "lensMm": 24.0,
+   "sensorWidthMm": 36.0,
+   "sensorFit": "AUTO",
+   "aspect": 1.77778,
+   "verticalFov": 45.7473,
+   "orthographic": false,
+   "orthographicSize": 0,
+   "near": 0.05,
+   "far": 2000.0
+  },
+  {
+   "id": "iq_top",
+   "name": "CAM | Interrogation — overhead chalk floor",
+   "position": [
+    83.09615,
+    15.2,
+    -62.50999
+   ],
+   "blender": [
+    83.09615,
+    -62.50999,
+    15.2
+   ],
+   "forward": [
+    -0.0004,
+    -1.0,
+    0.00029
+   ],
+   "up": [
+    -0.80902,
+    0.00049,
+    0.58779
+   ],
+   "rotation": [
+    0.629883,
+    -0.321098,
+    0.320941,
+    0.630191
+   ],
+   "lensMm": 22.0,
+   "sensorWidthMm": 36.0,
+   "sensorFit": "AUTO",
+   "aspect": 1.77778,
+   "verticalFov": 49.4264,
+   "orthographic": false,
+   "orthographicSize": 0,
+   "near": 0.05,
+   "far": 2000.0
+  },
+  {
+   "id": "iq_wide",
+   "name": "CAM | Interrogation — wide over the chalk floor",
+   "position": [
+    83.27998,
+    14.0,
+    -54.85632
+   ],
+   "blender": [
+    83.27998,
+    -54.85632,
+    14.0
+   ],
+   "forward": [
+    -0.0365,
+    -0.33135,
+    -0.9428
+   ],
+   "up": [
+    -0.01282,
+    0.94351,
+    -0.3311
+   ],
+   "rotation": [
+    0.003251,
+    -0.985591,
+    0.168034,
+    0.01907
+   ],
+   "lensMm": 18.0,
+   "sensorWidthMm": 36.0,
+   "sensorFit": "AUTO",
+   "aspect": 1.77778,
+   "verticalFov": 58.7155,
+   "orthographic": false,
+   "orthographicSize": 0,
+   "near": 0.05,
+   "far": 2000.0
+  },
+  {
+   "id": "waiting",
+   "name": "CAM | Waiting hall — next witness outside",
+   "position": [
+    88.59596,
+    12.15,
+    -47.96482
+   ],
+   "blender": [
+    88.59596,
+    -47.96482,
+    12.15
+   ],
+   "forward": [
+    -0.02349,
+    -0.06639,
+    -0.99752
+   ],
+   "up": [
+    -0.00156,
+    0.99779,
+    -0.06637
+   ],
+   "rotation": [
+    0.000391,
+    -0.999379,
+    0.033211,
+    0.011763
+   ],
+   "lensMm": 20.0,
+   "sensorWidthMm": 36.0,
+   "sensorFit": "AUTO",
+   "aspect": 1.77778,
+   "verticalFov": 53.7016,
+   "orthographic": false,
+   "orthographicSize": 0,
+   "near": 0.05,
+   "far": 2000.0
+  }
+ ],
+ "timeOfDay": {
+  "morning": {
+   "frame": 1,
+   "lights": [
+    {
+     "name": "LIGHT | Sun (keyed: morning / evening)",
+     "type": "SUN",
+     "color": [
+      1.0,
+      0.88,
+      0.74
+     ],
+     "energy": 3.2,
+     "position": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "forward": [
+      -0.88641,
+      -0.40674,
+      0.22101
+     ],
+     "up": [
+      -0.39465,
+      0.91355,
+      0.0984
+     ],
+     "spotAngle": 0.0,
+     "radius": 0.0
+    },
+    {
+     "name": "LAMP | Chamber stand",
+     "type": "POINT",
+     "color": [
+      1.0,
+      0.55,
+      0.22
+     ],
+     "energy": 0.0,
+     "position": [
+      48.21114,
+      12.12,
+      -41.36718
+     ],
+     "forward": [
+      0.0,
+      -1.0,
+      0.0
+     ],
+     "up": [
+      -0.80902,
+      0.0,
+      0.58779
+     ],
+     "spotAngle": 0.0,
+     "radius": 0.05
+    },
+    {
+     "name": "LAMP | Chamber stand.001",
+     "type": "POINT",
+     "color": [
+      1.0,
+      0.55,
+      0.22
+     ],
+     "energy": 0.0,
+     "position": [
+      51.26763,
+      12.12,
+      -37.16029
+     ],
+     "forward": [
+      0.0,
+      -1.0,
+      0.0
+     ],
+     "up": [
+      -0.80902,
+      0.0,
+      0.58779
+     ],
+     "spotAngle": 0.0,
+     "radius": 0.05
+    },
+    {
+     "name": "LAMP | Chamber hanging",
+     "type": "POINT",
+     "color": [
+      1.0,
+      0.55,
+      0.22
+     ],
+     "energy": 0.0,
+     "position": [
+      53.22195,
+      13.3,
+      -42.04119
+     ],
+     "forward": [
+      0.0,
+      -1.0,
+      0.0
+     ],
+     "up": [
+      -0.80902,
+      0.0,
+      0.58779
+     ],
+     "spotAngle": 0.0,
+     "radius": 0.1
+    },
+    {
+     "name": "LAMP | Chamber niche diya",
+     "type": "POINT",
+     "color": [
+      1.0,
+      0.55,
+      0.22
+     ],
+     "energy": 0.0,
+     "position": [
+      52.07805,
+      12.32,
+      -48.37928
+     ],
+     "forward": [
+      0.0,
+      -1.0,
+      0.0
+     ],
+     "up": [
+      -0.80902,
+      0.0,
+      0.58779
+     ],
+     "spotAngle": 0.0,
+     "radius": 0.05
+    },
+    {
+     "name": "LAMP | Chamber niche diya.001",
+     "type": "POINT",
+     "color": [
+      1.0,
+      0.55,
+      0.22
+     ],
+     "energy": 0.0,
+     "position": [
+      47.06214,
+      12.32,
+      -44.73502
+     ],
+     "forward": [
+      0.0,
+      -1.0,
+      0.0
+     ],
+     "up": [
+      -0.80902,
+      0.0,
+      0.58779
+     ],
+     "spotAngle": 0.0,
+     "radius": 0.05
+    },
+    {
+     "name": "LAMP | Chamber niche diya.002",
+     "type": "POINT",
+     "color": [
+      1.0,
+      0.55,
+      0.22
+     ],
+     "energy": 0.0,
+     "position": [
+      56.86253,
+      12.32,
+      -44.68622
+     ],
+     "forward": [
+      0.0,
+      -1.0,
+      0.0
+     ],
+     "up": [
+      -0.80902,
+      0.0,
+      0.58779
+     ],
+     "spotAngle": 0.0,
+     "radius": 0.05
+    },
+    {
+     "name": "LAMP | Chamber niche diya.003",
+     "type": "POINT",
+     "color": [
+      1.0,
+      0.55,
+      0.22
+     ],
+     "energy": 0.0,
+     "position": [
+      54.30708,
+      12.32,
+      -35.78399
+     ],
+     "forward": [
+      0.0,
+      -1.0,
+      0.0
+     ],
+     "up": [
+      -0.80902,
+      0.0,
+      0.58779
+     ],
+     "spotAngle": 0.0,
+     "radius": 0.05
+    },
+    {
+     "name": "LAMP | Darbar platform stand",
+     "type": "POINT",
+     "color": [
+      1.0,
+      0.55,
+      0.22
+     ],
+     "energy": 0.0,
+     "position": [
+      85.53038,
+      12.32,
+      -33.12965
+     ],
+     "forward": [
+      0.0,
+      -1.0,
+      0.0
+     ],
+     "up": [
+      -0.80902,
+      0.0,
+      0.58779
+     ],
+     "spotAngle": 0.0,
+     "radius": 0.05
+    },
+    {
+     "name": "LAMP | Darbar platform stand.001",
+     "type": "POINT",
+     "color": [
+      1.0,
+      0.55,
+      0.22
+     ],
+     "energy": 0.0,
+     "position": [
+      80.83808,
+      12.32,
+      -29.7205
+     ],
+     "forward": [
+      0.0,
+      -1.0,
+      0.0
+     ],
+     "up": [
+      -0.80902,
+      0.0,
+      0.58779
+     ],
+     "spotAngle": 0.0,
+     "radius": 0.05
+    },
+    {
+     "name": "LAMP | Darbar hanging",
+     "type": "POINT",
+     "color": [
+      1.0,
+      0.55,
+      0.22
+     ],
+     "energy": 0.0,
+     "position": [
+      89.64987,
+      15.42,
+      -22.52589
+     ],
+     "forward": [
+      0.0,
+      -1.0,
+      0.0
+     ],
+     "up": [
+      -0.80902,
+      0.0,
+      0.58779
+     ],
+     "spotAngle": 0.0,
+     "radius": 0.12
+    },
+    {
+     "name": "LAMP | Darbar hanging.001",
+     "type": "POINT",
+     "color": [
+      1.0,
+      0.55,
+      0.22
+     ],
+     "energy": 0.0,
+     "position": [
+      93.17658,
+      15.42,
+      -17.67179
+     ],
+     "forward": [
+      0.0,
+      -1.0,
+      0.0
+     ],
+     "up": [
+      -0.80902,
+      0.0,
+      0.58779
+     ],
+     "spotAngle": 0.0,
+     "radius": 0.12
+    },
+    {
+     "name": "LAMP | Darbar hanging.002",
+     "type": "POINT",
+     "color": [
+      1.0,
+      0.55,
+      0.22
+     ],
+     "energy": 0.0,
+     "position": [
+      96.70329,
+      15.42,
+      -12.81768
+     ],
+     "forward": [
+      0.0,
+      -1.0,
+      0.0
+     ],
+     "up": [
+      -0.80902,
+      0.0,
+      0.58779
+     ],
+     "spotAngle": 0.0,
+     "radius": 0.12
+    },
+    {
+     "name": "LAMP | Darbar hanging.003",
+     "type": "POINT",
+     "color": [
+      1.0,
+      0.55,
+      0.22
+     ],
+     "energy": 0.0,
+     "position": [
+      100.23,
+      15.42,
+      -7.96358
+     ],
+     "forward": [
+      0.0,
+      -1.0,
+      0.0
+     ],
+     "up": [
+      -0.80902,
+      0.0,
+      0.58779
+     ],
+     "spotAngle": 0.0,
+     "radius": 0.12
+    },
+    {
+     "name": "LAMP | Interrogation stand",
+     "type": "POINT",
+     "color": [
+      1.0,
+      0.55,
+      0.22
+     ],
+     "energy": 0.0,
+     "position": [
+      84.5398,
+      12.12,
+      -68.00871
+     ],
+     "forward": [
+      0.0,
+      -1.0,
+      0.0
+     ],
+     "up": [
+      -0.80902,
+      0.0,
+      0.58779
+     ],
+     "spotAngle": 0.0,
+     "radius": 0.05
+    },
+    {
+     "name": "LAMP | Interrogation stand.001",
+     "type": "POINT",
+     "color": [
+      1.0,
+      0.55,
+      0.22
+     ],
+     "energy": 0.0,
+     "position": [
+      88.77186,
+      12.12,
+      -62.18379
+     ],
+     "forward": [
+      0.0,
+      -1.0,
+      0.0
+     ],
+     "up": [
+      -0.80902,
+      0.0,
+      0.58779
+     ],
+     "spotAngle": 0.0,
+     "radius": 0.05
+    },
+    {
+     "name": "FILL | Chamber bounce from the window",
+     "type": "AREA",
+     "color": [
+      1.0,
+      0.86,
+      0.7
+     ],
+     "energy": 120.0,
+     "position": [
+      49.29443,
+      13.2,
+      -38.94046
+     ],
+     "forward": [
+      0.74232,
+      -0.39761,
+      -0.53933
+     ],
+     "up": [
+      0.32167,
+      0.91756,
+      -0.23371
+     ],
+     "spotAngle": 0.0,
+     "radius": 0.0
+    },
+    {
+     "name": "FILL | Interrogation courtyard bounce",
+     "type": "AREA",
+     "color": [
+      1.0,
+      0.9,
+      0.78
+     ],
+     "energy": 220.0,
+     "position": [
+      79.78613,
+      13.8,
+      -59.23987
+     ],
+     "forward": [
+      0.60789,
+      -0.53534,
+      -0.58641
+     ],
+     "up": [
+      0.38529,
+      0.84463,
+      -0.37168
+     ],
+     "spotAngle": 0.0,
+     "radius": 0.0
+    },
+    {
+     "name": "FILL | Waiting hall bounce",
+     "type": "AREA",
+     "color": [
+      1.0,
+      0.88,
+      0.75
+     ],
+     "energy": 90.0,
+     "position": [
+      86.31054,
+      14.0,
+      -50.25978
+     ],
+     "forward": [
+      0.68462,
+      -0.53281,
+      -0.4974
+     ],
+     "up": [
+      0.43105,
+      0.84623,
+      -0.31318
+     ],
+     "spotAngle": 0.0,
+     "radius": 0.0
+    },
+    {
+     "name": "FILL | Darbar nave sky bounce",
+     "type": "AREA",
+     "color": [
+      0.95,
+      0.9,
+      0.82
+     ],
+     "energy": 900.0,
+     "position": [
+      92.00101,
+      19.82,
+      -19.28982
+     ],
+     "forward": [
+      0.0,
+      -1.0,
+      0.0
+     ],
+     "up": [
+      -0.80902,
+      0.0,
+      0.58779
+     ],
+     "spotAngle": 0.0,
+     "radius": 0.0
+    },
+    {
+     "name": "FILL | Darbar platform bounce",
+     "type": "AREA",
+     "color": [
+      1.0,
+      0.85,
+      0.7
+     ],
+     "energy": 260.0,
+     "position": [
+      83.18423,
+      14.96,
+      -31.42508
+     ],
+     "forward": [
+      -0.51466,
+      -0.48304,
+      -0.70837
+     ],
+     "up": [
+      -0.28392,
+      0.8756,
+      -0.39079
+     ],
+     "spotAngle": 0.0,
+     "radius": 0.0
+    }
+   ],
+   "worldColor": [
+    0.05,
+    0.05,
+    0.05
+   ],
+   "worldStrength": 0.16,
+   "exposure": -0.6
+  },
+  "evening": {
+   "frame": 2,
+   "lights": [
+    {
+     "name": "LIGHT | Sun (keyed: morning / evening)",
+     "type": "SUN",
+     "color": [
+      1.0,
+      0.5,
+      0.24
+     ],
+     "energy": 2.0,
+     "position": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "forward": [
+      0.92433,
+      -0.07846,
+      0.37345
+     ],
+     "up": [
+      0.07275,
+      0.99692,
+      0.02939
+     ],
+     "spotAngle": 0.0,
+     "radius": 0.0
+    },
+    {
+     "name": "LAMP | Chamber stand",
+     "type": "POINT",
+     "color": [
+      1.0,
+      0.55,
+      0.22
+     ],
+     "energy": 18.0,
+     "position": [
+      48.21114,
+      12.12,
+      -41.36718
+     ],
+     "forward": [
+      0.0,
+      -1.0,
+      0.0
+     ],
+     "up": [
+      -0.80902,
+      0.0,
+      0.58779
+     ],
+     "spotAngle": 0.0,
+     "radius": 0.05
+    },
+    {
+     "name": "LAMP | Chamber stand.001",
+     "type": "POINT",
+     "color": [
+      1.0,
+      0.55,
+      0.22
+     ],
+     "energy": 18.0,
+     "position": [
+      51.26763,
+      12.12,
+      -37.16029
+     ],
+     "forward": [
+      0.0,
+      -1.0,
+      0.0
+     ],
+     "up": [
+      -0.80902,
+      0.0,
+      0.58779
+     ],
+     "spotAngle": 0.0,
+     "radius": 0.05
+    },
+    {
+     "name": "LAMP | Chamber hanging",
+     "type": "POINT",
+     "color": [
+      1.0,
+      0.55,
+      0.22
+     ],
+     "energy": 30.0,
+     "position": [
+      53.22195,
+      13.3,
+      -42.04119
+     ],
+     "forward": [
+      0.0,
+      -1.0,
+      0.0
+     ],
+     "up": [
+      -0.80902,
+      0.0,
+      0.58779
+     ],
+     "spotAngle": 0.0,
+     "radius": 0.1
+    },
+    {
+     "name": "LAMP | Chamber niche diya",
+     "type": "POINT",
+     "color": [
+      1.0,
+      0.55,
+      0.22
+     ],
+     "energy": 3.0,
+     "position": [
+      52.07805,
+      12.32,
+      -48.37928
+     ],
+     "forward": [
+      0.0,
+      -1.0,
+      0.0
+     ],
+     "up": [
+      -0.80902,
+      0.0,
+      0.58779
+     ],
+     "spotAngle": 0.0,
+     "radius": 0.05
+    },
+    {
+     "name": "LAMP | Chamber niche diya.001",
+     "type": "POINT",
+     "color": [
+      1.0,
+      0.55,
+      0.22
+     ],
+     "energy": 3.0,
+     "position": [
+      47.06214,
+      12.32,
+      -44.73502
+     ],
+     "forward": [
+      0.0,
+      -1.0,
+      0.0
+     ],
+     "up": [
+      -0.80902,
+      0.0,
+      0.58779
+     ],
+     "spotAngle": 0.0,
+     "radius": 0.05
+    },
+    {
+     "name": "LAMP | Chamber niche diya.002",
+     "type": "POINT",
+     "color": [
+      1.0,
+      0.55,
+      0.22
+     ],
+     "energy": 3.0,
+     "position": [
+      56.86253,
+      12.32,
+      -44.68622
+     ],
+     "forward": [
+      0.0,
+      -1.0,
+      0.0
+     ],
+     "up": [
+      -0.80902,
+      0.0,
+      0.58779
+     ],
+     "spotAngle": 0.0,
+     "radius": 0.05
+    },
+    {
+     "name": "LAMP | Chamber niche diya.003",
+     "type": "POINT",
+     "color": [
+      1.0,
+      0.55,
+      0.22
+     ],
+     "energy": 3.0,
+     "position": [
+      54.30708,
+      12.32,
+      -35.78399
+     ],
+     "forward": [
+      0.0,
+      -1.0,
+      0.0
+     ],
+     "up": [
+      -0.80902,
+      0.0,
+      0.58779
+     ],
+     "spotAngle": 0.0,
+     "radius": 0.05
+    },
+    {
+     "name": "LAMP | Darbar platform stand",
+     "type": "POINT",
+     "color": [
+      1.0,
+      0.55,
+      0.22
+     ],
+     "energy": 30.0,
+     "position": [
+      85.53038,
+      12.32,
+      -33.12965
+     ],
+     "forward": [
+      0.0,
+      -1.0,
+      0.0
+     ],
+     "up": [
+      -0.80902,
+      0.0,
+      0.58779
+     ],
+     "spotAngle": 0.0,
+     "radius": 0.05
+    },
+    {
+     "name": "LAMP | Darbar platform stand.001",
+     "type": "POINT",
+     "color": [
+      1.0,
+      0.55,
+      0.22
+     ],
+     "energy": 30.0,
+     "position": [
+      80.83808,
+      12.32,
+      -29.7205
+     ],
+     "forward": [
+      0.0,
+      -1.0,
+      0.0
+     ],
+     "up": [
+      -0.80902,
+      0.0,
+      0.58779
+     ],
+     "spotAngle": 0.0,
+     "radius": 0.05
+    },
+    {
+     "name": "LAMP | Darbar hanging",
+     "type": "POINT",
+     "color": [
+      1.0,
+      0.55,
+      0.22
+     ],
+     "energy": 40.0,
+     "position": [
+      89.64987,
+      15.42,
+      -22.52589
+     ],
+     "forward": [
+      0.0,
+      -1.0,
+      0.0
+     ],
+     "up": [
+      -0.80902,
+      0.0,
+      0.58779
+     ],
+     "spotAngle": 0.0,
+     "radius": 0.12
+    },
+    {
+     "name": "LAMP | Darbar hanging.001",
+     "type": "POINT",
+     "color": [
+      1.0,
+      0.55,
+      0.22
+     ],
+     "energy": 40.0,
+     "position": [
+      93.17658,
+      15.42,
+      -17.67179
+     ],
+     "forward": [
+      0.0,
+      -1.0,
+      0.0
+     ],
+     "up": [
+      -0.80902,
+      0.0,
+      0.58779
+     ],
+     "spotAngle": 0.0,
+     "radius": 0.12
+    },
+    {
+     "name": "LAMP | Darbar hanging.002",
+     "type": "POINT",
+     "color": [
+      1.0,
+      0.55,
+      0.22
+     ],
+     "energy": 40.0,
+     "position": [
+      96.70329,
+      15.42,
+      -12.81768
+     ],
+     "forward": [
+      0.0,
+      -1.0,
+      0.0
+     ],
+     "up": [
+      -0.80902,
+      0.0,
+      0.58779
+     ],
+     "spotAngle": 0.0,
+     "radius": 0.12
+    },
+    {
+     "name": "LAMP | Darbar hanging.003",
+     "type": "POINT",
+     "color": [
+      1.0,
+      0.55,
+      0.22
+     ],
+     "energy": 40.0,
+     "position": [
+      100.23,
+      15.42,
+      -7.96358
+     ],
+     "forward": [
+      0.0,
+      -1.0,
+      0.0
+     ],
+     "up": [
+      -0.80902,
+      0.0,
+      0.58779
+     ],
+     "spotAngle": 0.0,
+     "radius": 0.12
+    },
+    {
+     "name": "LAMP | Interrogation stand",
+     "type": "POINT",
+     "color": [
+      1.0,
+      0.55,
+      0.22
+     ],
+     "energy": 20.0,
+     "position": [
+      84.5398,
+      12.12,
+      -68.00871
+     ],
+     "forward": [
+      0.0,
+      -1.0,
+      0.0
+     ],
+     "up": [
+      -0.80902,
+      0.0,
+      0.58779
+     ],
+     "spotAngle": 0.0,
+     "radius": 0.05
+    },
+    {
+     "name": "LAMP | Interrogation stand.001",
+     "type": "POINT",
+     "color": [
+      1.0,
+      0.55,
+      0.22
+     ],
+     "energy": 20.0,
+     "position": [
+      88.77186,
+      12.12,
+      -62.18379
+     ],
+     "forward": [
+      0.0,
+      -1.0,
+      0.0
+     ],
+     "up": [
+      -0.80902,
+      0.0,
+      0.58779
+     ],
+     "spotAngle": 0.0,
+     "radius": 0.05
+    },
+    {
+     "name": "FILL | Chamber bounce from the window",
+     "type": "AREA",
+     "color": [
+      1.0,
+      0.86,
+      0.7
+     ],
+     "energy": 30.0,
+     "position": [
+      49.29443,
+      13.2,
+      -38.94046
+     ],
+     "forward": [
+      0.74232,
+      -0.39761,
+      -0.53933
+     ],
+     "up": [
+      0.32167,
+      0.91756,
+      -0.23371
+     ],
+     "spotAngle": 0.0,
+     "radius": 0.0
+    },
+    {
+     "name": "FILL | Interrogation courtyard bounce",
+     "type": "AREA",
+     "color": [
+      1.0,
+      0.9,
+      0.78
+     ],
+     "energy": 66.0,
+     "position": [
+      79.78613,
+      13.8,
+      -59.23987
+     ],
+     "forward": [
+      0.60789,
+      -0.53534,
+      -0.58641
+     ],
+     "up": [
+      0.38529,
+      0.84463,
+      -0.37168
+     ],
+     "spotAngle": 0.0,
+     "radius": 0.0
+    },
+    {
+     "name": "FILL | Waiting hall bounce",
+     "type": "AREA",
+     "color": [
+      1.0,
+      0.88,
+      0.75
+     ],
+     "energy": 27.0,
+     "position": [
+      86.31054,
+      14.0,
+      -50.25978
+     ],
+     "forward": [
+      0.68462,
+      -0.53281,
+      -0.4974
+     ],
+     "up": [
+      0.43105,
+      0.84623,
+      -0.31318
+     ],
+     "spotAngle": 0.0,
+     "radius": 0.0
+    },
+    {
+     "name": "FILL | Darbar nave sky bounce",
+     "type": "AREA",
+     "color": [
+      0.95,
+      0.9,
+      0.82
+     ],
+     "energy": 315.0,
+     "position": [
+      92.00101,
+      19.82,
+      -19.28982
+     ],
+     "forward": [
+      0.0,
+      -1.0,
+      0.0
+     ],
+     "up": [
+      -0.80902,
+      0.0,
+      0.58779
+     ],
+     "spotAngle": 0.0,
+     "radius": 0.0
+    },
+    {
+     "name": "FILL | Darbar platform bounce",
+     "type": "AREA",
+     "color": [
+      1.0,
+      0.85,
+      0.7
+     ],
+     "energy": 104.0,
+     "position": [
+      83.18423,
+      14.96,
+      -31.42508
+     ],
+     "forward": [
+      -0.51466,
+      -0.48304,
+      -0.70837
+     ],
+     "up": [
+      -0.28392,
+      0.8756,
+      -0.39079
+     ],
+     "spotAngle": 0.0,
+     "radius": 0.0
+    }
+   ],
+   "worldColor": [
+    0.05,
+    0.05,
+    0.05
+   ],
+   "worldStrength": 0.12,
+   "exposure": -0.2
+  }
+ },
+ "materials": [
+  {
+   "name": "RC_Palace_Palace_basalt_inlay",
+   "sourceName": "Palace | basalt inlay",
+   "color": [
+    0.095,
+    0.092,
+    0.085,
+    1.0
+   ],
+   "viewportColor": [
+    0.095,
+    0.092,
+    0.085
+   ],
+   "roughness": 0.75,
+   "metallic": 0.0,
+   "smoothness": 0.25,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emissionStrength": 0.0,
+   "alphaClip": 0,
+   "transparent": false,
+   "twoSided": false,
+   "albedo": ""
+  },
+  {
+   "name": "RC_Palace_Palace_basin_water",
+   "sourceName": "Palace | basin water",
+   "color": [
+    0.12,
+    0.1,
+    0.07,
+    1.0
+   ],
+   "viewportColor": [
+    0.12,
+    0.1,
+    0.07
+   ],
+   "roughness": 0.04,
+   "metallic": 0.0,
+   "smoothness": 0.96,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emissionStrength": 0.0,
+   "alphaClip": 0,
+   "transparent": false,
+   "twoSided": false,
+   "albedo": ""
+  },
+  {
+   "name": "RC_Palace_Palace_brass",
+   "sourceName": "Palace | brass",
+   "color": [
+    0.8,
+    0.56,
+    0.24,
+    1.0
+   ],
+   "viewportColor": [
+    0.8,
+    0.56,
+    0.24
+   ],
+   "roughness": 0.75,
+   "metallic": 1.0,
+   "smoothness": 0.25,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emissionStrength": 0.0,
+   "alphaClip": 0,
+   "transparent": false,
+   "twoSided": false,
+   "albedo": ""
+  },
+  {
+   "name": "RC_Palace_Palace_carved_sandstone",
+   "sourceName": "Palace | carved sandstone",
+   "color": [
+    0.54,
+    0.4,
+    0.26,
+    1.0
+   ],
+   "viewportColor": [
+    0.54,
+    0.4,
+    0.26
+   ],
+   "roughness": 0.75,
+   "metallic": 0.0,
+   "smoothness": 0.25,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emissionStrength": 0.0,
+   "alphaClip": 0,
+   "transparent": false,
+   "twoSided": false,
+   "albedo": ""
+  },
+  {
+   "name": "RC_Palace_Palace_chamber_floor_slabs",
+   "sourceName": "Palace | chamber floor slabs",
+   "color": [
+    0.5,
+    0.36,
+    0.23,
+    1.0
+   ],
+   "viewportColor": [
+    0.5,
+    0.36,
+    0.23
+   ],
+   "roughness": 0.75,
+   "metallic": 0.0,
+   "smoothness": 0.25,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emissionStrength": 0.0,
+   "alphaClip": 0,
+   "transparent": false,
+   "twoSided": false,
+   "albedo": ""
+  },
+  {
+   "name": "RC_Palace_Palace_courtyard_paving",
+   "sourceName": "Palace | courtyard paving",
+   "color": [
+    0.5,
+    0.36,
+    0.23,
+    1.0
+   ],
+   "viewportColor": [
+    0.5,
+    0.36,
+    0.23
+   ],
+   "roughness": 0.75,
+   "metallic": 0.0,
+   "smoothness": 0.25,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emissionStrength": 0.0,
+   "alphaClip": 0,
+   "transparent": false,
+   "twoSided": false,
+   "albedo": ""
+  },
+  {
+   "name": "RC_Palace_Palace_darbar_floor_slabs",
+   "sourceName": "Palace | darbar floor slabs",
+   "color": [
+    0.54,
+    0.4,
+    0.26,
+    1.0
+   ],
+   "viewportColor": [
+    0.54,
+    0.4,
+    0.26
+   ],
+   "roughness": 0.75,
+   "metallic": 0.0,
+   "smoothness": 0.25,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emissionStrength": 0.0,
+   "alphaClip": 0,
+   "transparent": false,
+   "twoSided": false,
+   "albedo": ""
+  },
+  {
+   "name": "RC_Palace_Palace_deep_shadow_recess",
+   "sourceName": "Palace | deep shadow recess",
+   "color": [
+    0.025,
+    0.02,
+    0.016,
+    1.0
+   ],
+   "viewportColor": [
+    0.025,
+    0.02,
+    0.016
+   ],
+   "roughness": 0.95,
+   "metallic": 0.0,
+   "smoothness": 0.05,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emissionStrength": 0.0,
+   "alphaClip": 0,
+   "transparent": false,
+   "twoSided": false,
+   "albedo": ""
+  },
+  {
+   "name": "RC_Palace_Palace_dhurrie_indigo_madder",
+   "sourceName": "Palace | dhurrie indigo-madder",
+   "color": [
+    0.08,
+    0.09,
+    0.18,
+    1.0
+   ],
+   "viewportColor": [
+    0.08,
+    0.09,
+    0.18
+   ],
+   "roughness": 0.82,
+   "metallic": 0.0,
+   "smoothness": 0.18,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emissionStrength": 0.0,
+   "alphaClip": 0,
+   "transparent": false,
+   "twoSided": false,
+   "albedo": ""
+  },
+  {
+   "name": "RC_Palace_Palace_dhurrie_madder_ochre",
+   "sourceName": "Palace | dhurrie madder-ochre",
+   "color": [
+    0.36,
+    0.08,
+    0.05,
+    1.0
+   ],
+   "viewportColor": [
+    0.36,
+    0.08,
+    0.05
+   ],
+   "roughness": 0.82,
+   "metallic": 0.0,
+   "smoothness": 0.18,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emissionStrength": 0.0,
+   "alphaClip": 0,
+   "transparent": false,
+   "twoSided": false,
+   "albedo": ""
+  },
+  {
+   "name": "RC_Palace_Palace_garden_bark",
+   "sourceName": "Palace | garden bark",
+   "color": [
+    0.12,
+    0.08,
+    0.05,
+    1.0
+   ],
+   "viewportColor": [
+    0.12,
+    0.08,
+    0.05
+   ],
+   "roughness": 0.75,
+   "metallic": 0.0,
+   "smoothness": 0.25,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emissionStrength": 0.0,
+   "alphaClip": 0,
+   "transparent": false,
+   "twoSided": false,
+   "albedo": ""
+  },
+  {
+   "name": "RC_Palace_Palace_garden_leaves",
+   "sourceName": "Palace | garden leaves",
+   "color": [
+    0.05,
+    0.09,
+    0.03,
+    1.0
+   ],
+   "viewportColor": [
+    0.05,
+    0.09,
+    0.03
+   ],
+   "roughness": 0.62,
+   "metallic": 0.0,
+   "smoothness": 0.38,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emissionStrength": 0.0,
+   "alphaClip": 0,
+   "transparent": false,
+   "twoSided": true,
+   "albedo": ""
+  },
+  {
+   "name": "RC_Palace_Palace_indigo_silk",
+   "sourceName": "Palace | indigo silk",
+   "color": [
+    0.05,
+    0.07,
+    0.16,
+    1.0
+   ],
+   "viewportColor": [
+    0.05,
+    0.07,
+    0.16
+   ],
+   "roughness": 0.82,
+   "metallic": 0.0,
+   "smoothness": 0.18,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emissionStrength": 0.0,
+   "alphaClip": 0,
+   "transparent": false,
+   "twoSided": true,
+   "albedo": ""
+  },
+  {
+   "name": "RC_Palace_Palace_interrogation_basalt_floor",
+   "sourceName": "Palace | interrogation basalt floor",
+   "color": [
+    0.095,
+    0.092,
+    0.085,
+    1.0
+   ],
+   "viewportColor": [
+    0.095,
+    0.092,
+    0.085
+   ],
+   "roughness": 0.75,
+   "metallic": 0.0,
+   "smoothness": 0.25,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emissionStrength": 0.0,
+   "alphaClip": 0,
+   "transparent": false,
+   "twoSided": false,
+   "albedo": ""
+  },
+  {
+   "name": "RC_Palace_Palace_lamp_flame",
+   "sourceName": "Palace | lamp flame",
+   "color": [
+    1.0,
+    0.46,
+    0.12,
+    1.0
+   ],
+   "viewportColor": [
+    1.0,
+    0.5,
+    0.1
+   ],
+   "roughness": 0.4,
+   "metallic": 0.0,
+   "smoothness": 0.6,
+   "emission": [
+    1.0,
+    0.46,
+    0.12
+   ],
+   "emissionStrength": 22.0,
+   "alphaClip": 0,
+   "transparent": true,
+   "twoSided": false,
+   "albedo": ""
+  },
+  {
+   "name": "RC_Palace_Palace_madder_cotton",
+   "sourceName": "Palace | madder cotton",
+   "color": [
+    0.34,
+    0.06,
+    0.04,
+    1.0
+   ],
+   "viewportColor": [
+    0.34,
+    0.06,
+    0.04
+   ],
+   "roughness": 0.82,
+   "metallic": 0.0,
+   "smoothness": 0.18,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emissionStrength": 0.0,
+   "alphaClip": 0,
+   "transparent": false,
+   "twoSided": true,
+   "albedo": ""
+  },
+  {
+   "name": "RC_Palace_Palace_nave_processional_slabs",
+   "sourceName": "Palace | nave processional slabs",
+   "color": [
+    0.42,
+    0.23,
+    0.16,
+    1.0
+   ],
+   "viewportColor": [
+    0.42,
+    0.23,
+    0.16
+   ],
+   "roughness": 0.75,
+   "metallic": 0.0,
+   "smoothness": 0.25,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emissionStrength": 0.0,
+   "alphaClip": 0,
+   "transparent": false,
+   "twoSided": false,
+   "albedo": ""
+  },
+  {
+   "name": "RC_Palace_Palace_ochre_brocade",
+   "sourceName": "Palace | ochre brocade",
+   "color": [
+    0.52,
+    0.34,
+    0.1,
+    1.0
+   ],
+   "viewportColor": [
+    0.52,
+    0.34,
+    0.1
+   ],
+   "roughness": 0.82,
+   "metallic": 0.0,
+   "smoothness": 0.18,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emissionStrength": 0.0,
+   "alphaClip": 0,
+   "transparent": false,
+   "twoSided": false,
+   "albedo": ""
+  },
+  {
+   "name": "RC_Palace_Palace_painted_lime_plaster_courtyard",
+   "sourceName": "Palace | painted lime plaster (courtyard)",
+   "color": [
+    0.7,
+    0.58,
+    0.42,
+    1.0
+   ],
+   "viewportColor": [
+    0.7,
+    0.58,
+    0.42
+   ],
+   "roughness": 0.9,
+   "metallic": 0.0,
+   "smoothness": 0.1,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emissionStrength": 0.0,
+   "alphaClip": 0,
+   "transparent": false,
+   "twoSided": false,
+   "albedo": ""
+  },
+  {
+   "name": "RC_Palace_Palace_painted_lime_plaster_darbar",
+   "sourceName": "Palace | painted lime plaster (darbar)",
+   "color": [
+    0.74,
+    0.64,
+    0.48,
+    1.0
+   ],
+   "viewportColor": [
+    0.74,
+    0.64,
+    0.48
+   ],
+   "roughness": 0.9,
+   "metallic": 0.0,
+   "smoothness": 0.1,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emissionStrength": 0.0,
+   "alphaClip": 0,
+   "transparent": false,
+   "twoSided": false,
+   "albedo": ""
+  },
+  {
+   "name": "RC_Palace_Palace_painted_lime_plaster_rooms",
+   "sourceName": "Palace | painted lime plaster (rooms)",
+   "color": [
+    0.72,
+    0.62,
+    0.47,
+    1.0
+   ],
+   "viewportColor": [
+    0.72,
+    0.62,
+    0.47
+   ],
+   "roughness": 0.9,
+   "metallic": 0.0,
+   "smoothness": 0.1,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emissionStrength": 0.0,
+   "alphaClip": 0,
+   "transparent": false,
+   "twoSided": false,
+   "albedo": ""
+  },
+  {
+   "name": "RC_Palace_Palace_red_sandstone_accents",
+   "sourceName": "Palace | red sandstone accents",
+   "color": [
+    0.42,
+    0.23,
+    0.16,
+    1.0
+   ],
+   "viewportColor": [
+    0.42,
+    0.23,
+    0.16
+   ],
+   "roughness": 0.75,
+   "metallic": 0.0,
+   "smoothness": 0.25,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emissionStrength": 0.0,
+   "alphaClip": 0,
+   "transparent": false,
+   "twoSided": false,
+   "albedo": ""
+  },
+  {
+   "name": "RC_Palace_Palace_saffron_flag_cloth",
+   "sourceName": "Palace | saffron flag cloth",
+   "color": [
+    0.78,
+    0.36,
+    0.06,
+    1.0
+   ],
+   "viewportColor": [
+    0.78,
+    0.36,
+    0.06
+   ],
+   "roughness": 0.82,
+   "metallic": 0.0,
+   "smoothness": 0.18,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emissionStrength": 0.0,
+   "alphaClip": 0,
+   "transparent": false,
+   "twoSided": true,
+   "albedo": ""
+  },
+  {
+   "name": "RC_Palace_Palace_smoked_teak_ceiling",
+   "sourceName": "Palace | smoked teak ceiling",
+   "color": [
+    0.11,
+    0.055,
+    0.028,
+    1.0
+   ],
+   "viewportColor": [
+    0.11,
+    0.055,
+    0.028
+   ],
+   "roughness": 0.75,
+   "metallic": 0.0,
+   "smoothness": 0.25,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emissionStrength": 0.0,
+   "alphaClip": 0,
+   "transparent": false,
+   "twoSided": false,
+   "albedo": ""
+  },
+  {
+   "name": "RC_Palace_Palace_teak",
+   "sourceName": "Palace | teak",
+   "color": [
+    0.2,
+    0.1,
+    0.045,
+    1.0
+   ],
+   "viewportColor": [
+    0.2,
+    0.1,
+    0.045
+   ],
+   "roughness": 0.75,
+   "metallic": 0.0,
+   "smoothness": 0.25,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emissionStrength": 0.0,
+   "alphaClip": 0,
+   "transparent": false,
+   "twoSided": false,
+   "albedo": ""
+  },
+  {
+   "name": "RC_Palace_Palace_terracotta",
+   "sourceName": "Palace | terracotta",
+   "color": [
+    0.42,
+    0.2,
+    0.1,
+    1.0
+   ],
+   "viewportColor": [
+    0.42,
+    0.2,
+    0.1
+   ],
+   "roughness": 0.88,
+   "metallic": 0.0,
+   "smoothness": 0.12,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emissionStrength": 0.0,
+   "alphaClip": 0,
+   "transparent": false,
+   "twoSided": false,
+   "albedo": ""
+  },
+  {
+   "name": "RC_Palace_Palace_tulsi_leaves",
+   "sourceName": "Palace | tulsi leaves",
+   "color": [
+    0.04,
+    0.085,
+    0.025,
+    1.0
+   ],
+   "viewportColor": [
+    0.04,
+    0.085,
+    0.025
+   ],
+   "roughness": 0.62,
+   "metallic": 0.0,
+   "smoothness": 0.38,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emissionStrength": 0.0,
+   "alphaClip": 0,
+   "transparent": false,
+   "twoSided": true,
+   "albedo": ""
+  },
+  {
+   "name": "RC_Palace_Palace_unbleached_cotton",
+   "sourceName": "Palace | unbleached cotton",
+   "color": [
+    0.62,
+    0.55,
+    0.42,
+    1.0
+   ],
+   "viewportColor": [
+    0.62,
+    0.55,
+    0.42
+   ],
+   "roughness": 0.82,
+   "metallic": 0.0,
+   "smoothness": 0.18,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emissionStrength": 0.0,
+   "alphaClip": 0,
+   "transparent": false,
+   "twoSided": true,
+   "albedo": ""
+  },
+  {
+   "name": "RC_Palace_Palace_weathered_sandstone",
+   "sourceName": "Palace | weathered sandstone",
+   "color": [
+    0.5,
+    0.36,
+    0.23,
+    1.0
+   ],
+   "viewportColor": [
+    0.5,
+    0.36,
+    0.23
+   ],
+   "roughness": 0.75,
+   "metallic": 0.0,
+   "smoothness": 0.25,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emissionStrength": 0.0,
+   "alphaClip": 0,
+   "transparent": false,
+   "twoSided": false,
+   "albedo": ""
+  }
+ ]
+}

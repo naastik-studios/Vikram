@@ -1,0 +1,34 @@
+{
+  "series_intro": {
+    "label": "Series intro signature theme",
+    "caption": "Cinematic main title theme for a dark Indian folk mystery series. It opens low and quiet with a soft cello and double bass ostinato and a slow swell of warm low strings, then lands on a confident full downbeat with deep low tom and soft frame drum hits. A soulful sarangi melody rises over legato cello and viola, answered by a breathy low bansuri. Moonlit, mysterious and confident. Warm, rich, premium orchestral film score with acoustic Indian colour, wide stereo and a polished mix.",
+    "bpm": 88,
+    "duration": 20,
+    "target_seconds": 15.0,
+    "keyscale": "D minor",
+    "timesignature": "4",
+    "seed": 1500,
+    "picture_beats": {
+      "0.0-4.0": "Naastik logo builds out of black: red ring draws, red bar slams in at 1.6 s, glyph at 2.2 s",
+      "4.2": "whoosh to a moonlit cremation ground with a banyan tree",
+      "5.5": "main title reveal, the big musical downbeat",
+      "11.0": "chapter card",
+      "14.2-15.0": "fade to black"
+    }
+  },
+  "series_end_credits": {
+    "label": "Series end credits",
+    "caption": "Warm, reflective instrumental end credits theme for a thoughtful Indian folk mystery series. Gentle piano and a warm legato cello carry a hopeful, contemplative melody, answered by long singing phrases on esraj and a soft breathy bansuri over warm low strings. A soft frame drum keeps an unhurried pulse. Sincere, calm and intelligent, with a gentle rise and a clean, resolved ending. Rich acoustic and orchestral textures with a polished, warm mix.",
+    "bpm": 70,
+    "duration": 36,
+    "target_seconds": 32.0,
+    "keyscale": "F major",
+    "timesignature": "4",
+    "seed": 3200
+  },
+  "_notes": {
+    "avoid": "bells, ghanta, ghungroo, temple bells, gongs, santoor, chimes, tanpura drone, sustained pure tones, pakhawaj",
+    "why_not_in_captions": "The DiT has no negative prompt, and naming an instrument in the caption, even to exclude it, pulls the text conditioning towards it. The avoid list is enforced by leaving those words out and by the drone/bell measurement in Production/tools/music_post.py.",
+    "durations": "duration is the generation length in seconds, a little longer than target_seconds so the take can be edited."
+  }
+}

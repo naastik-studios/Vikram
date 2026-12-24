@@ -1,0 +1,159 @@
+{
+  "_about": "IndicF5 reference clips for Chapter 1. Character -> emotion -> list of {wav, transcript}. Paths are relative to this file. A .txt file next to a .wav replaces the transcript written here, so fix the .txt if the reader changed any words. Only record or use the voices of people who have agreed. See REFERENCE_RECORDING.md.",
+  "Vikram": {
+    "_voice": "Raja Vikram, late 30s. Calm, low-middle voice, unhurried authority, a little dry humour.",
+    "neutral": [
+      {"wav": "References/Vikram/neutral_1.wav", "transcript": "आज सुबह से तीन अर्ज़ियाँ आई हैं। पहले कुम्हारों की बात सुनेंगे, फिर अनाज के व्यापारियों की, और दोपहर के बाद बाक़ी लोगों की।"},
+      {"wav": "References/Vikram/neutral_2.wav", "transcript": "नदी का पानी अब धीरे-धीरे उतर रहा है। कल तक निचली गलियाँ सूख जाएँगी, तब हम टूटे घरों की मरम्मत का हिसाब लगाएँगे।"},
+      {"wav": "References/Vikram/neutral_3.wav", "transcript": "मंत्री जी, पिछले साल की फ़सल का पूरा ब्योरा मेरे कमरे में भिजवा दीजिए। रात को मैं उसे आराम से पढ़ लूँगा।"}
+    ],
+    "firm": [
+      {"wav": "References/Vikram/firm_1.wav", "transcript": "तुम उस वक़्त कहाँ खड़े थे, और वहाँ से तुम्हें कितनी दूर तक दिखाई देता था? जो देखा, बस उतना ही बताओ।"},
+      {"wav": "References/Vikram/firm_2.wav", "transcript": "यह बात तुमने ख़ुद देखी थी, या किसी और से सुनी थी? दोनों में बड़ा फ़र्क़ है, इसलिए सोचकर जवाब देना।"},
+      {"wav": "References/Vikram/firm_3.wav", "transcript": "पहले घंटी बजी थी या पहले शोर हुआ था? जल्दी मत करो। एक-एक बात उसी क्रम में बताओ, जैसे हुई थी।"}
+    ],
+    "commanding": [
+      {"wav": "References/Vikram/commanding_1.wav", "transcript": "दरवाज़े बंद करो और किसी को भीतर मत आने दो। जब तक मैं न कहूँ, यह कमरा ख़ाली रहेगा।"},
+      {"wav": "References/Vikram/commanding_2.wav", "transcript": "सिपाहियों से कहो कि पुल पर पहरा दुगना कर दें। आज रात कोई भी नाव बिना इजाज़त किनारे से नहीं हटेगी।"},
+      {"wav": "References/Vikram/commanding_3.wav", "transcript": "रुक जाओ! वहीं खड़े रहो। अपने दोनों हाथ ऐसे रखो कि मुझे साफ़ दिखते रहें, और कोई जल्दबाज़ी मत करना।"}
+    ],
+    "reflective": [
+      {"wav": "References/Vikram/reflective_1.wav", "transcript": "शायद मैंने बहुत जल्दी फ़ैसला कर लिया था। जो बात मुझे पक्की लग रही थी, वह असल में किसी और का अंदाज़ा थी।"},
+      {"wav": "References/Vikram/reflective_2.wav", "transcript": "मैं सोच रहा हूँ कि अगर उस दिन एक सवाल और पूछ लेता, तो आज यह उलझन इतनी बड़ी न होती।"},
+      {"wav": "References/Vikram/reflective_3.wav", "transcript": "हर आदमी सच बोल रहा हो, फिर भी सबकी बात एक ही जगह से निकली हो, ऐसा हो सकता है। यह मुझे पहले समझना चाहिए था।"}
+    ],
+    "warm": [
+      {"wav": "References/Vikram/warm_1.wav", "transcript": "डरो मत, यहाँ बैठ जाओ। पहले पानी पी लो, फिर आराम से बताना। यहाँ कोई तुम्हें जल्दी करने को नहीं कहेगा।"},
+      {"wav": "References/Vikram/warm_2.wav", "transcript": "तुमने आज बहुत मेहनत की है। घर जाकर कुछ खा लो, और कल सुबह धूप निकले तो घाट पर आकर मिलना।"},
+      {"wav": "References/Vikram/warm_3.wav", "transcript": "चिंता मत करो, तुम्हारी बात ध्यान से सुनी जाएगी। जो भी याद है, धीरे-धीरे बताओ, बीच में कोई तुम्हें नहीं टोकेगा।"}
+    ]
+  },
+  "Betal": {
+    "_voice": "Betal is Shyam Munshi, the dismissed palace clerk. Middle-aged, quick and dry, teasing; his right ankle is swollen.",
+    "neutral": [
+      {"wav": "References/Betal/neutral_1.wav", "transcript": "यह पुरानी बही है, इसके आधे पन्ने सीलन से चिपक गए हैं। फिर भी हिसाब पढ़ा जा सकता है, अगर कोई धीरज रखे।"},
+      {"wav": "References/Betal/neutral_2.wav", "transcript": "रात को यहाँ कोई नहीं आता, इसलिए मैं दीया जलाकर देर तक लिखता रहता हूँ। हवा तेज़ हो, तो पेड़ की ओट में बैठ जाता हूँ।"},
+      {"wav": "References/Betal/neutral_3.wav", "transcript": "कल बाज़ार में नमक का भाव फिर बढ़ गया। दफ़्तर वाले लिखेंगे कि सब ठीक है, पर दुकानदार जानते हैं कि क्या चल रहा है।"}
+    ],
+    "wry": [
+      {"wav": "References/Betal/wry_1.wav", "transcript": "अरे वाह, राजा साहब ख़ुद पेड़ पर चढ़ने आए हैं! मुझे लगा था, आज कोई सिपाही भेजेंगे और मैं आराम से सोता रहूँगा।"},
+      {"wav": "References/Betal/wry_2.wav", "transcript": "तुम्हारा हिसाब बिल्कुल सही है, बस एक छोटी-सी बात रह गई। जिस अंक से तुमने शुरू किया था, वही ग़लत था।"},
+      {"wav": "References/Betal/wry_3.wav", "transcript": "दफ़्तर वालों ने मुझे निकाल दिया, अच्छा ही किया। अब मैं बिना तनख़्वाह के सवाल पूछता हूँ, और मुझसे कोई जवाब नहीं माँगता।"}
+    ],
+    "pained": [
+      {"wav": "References/Betal/pained_1.wav", "transcript": "आह, धीरे! पैर ज़मीन से मत लगने दो। कल से यह टखना ऐसे सूजा है, जैसे किसी ने इसमें पत्थर भर दिए हों।"},
+      {"wav": "References/Betal/pained_2.wav", "transcript": "बस थोड़ी देर रुको, साँस ले लूँ। सुबह यह दर्द कुछ कम लगता था, पर अब हर क़दम पर पूरी टाँग खिंचती है।"},
+      {"wav": "References/Betal/pained_3.wav", "transcript": "कोई बात नहीं, मैं सह लूँगा। बस मुझे उस पत्थर पर बैठा दो, और मेरा थैला ज़रा पास रख देना।"}
+    ],
+    "probing": [
+      {"wav": "References/Betal/probing_1.wav", "transcript": "अच्छा, तो बताओ, अगर वही आदमी ग़लत निकला, तो तुम्हारे बाक़ी गवाहों का क्या होगा? क्या वे भी अपने आप ग़लत हो जाएँगे?"},
+      {"wav": "References/Betal/probing_2.wav", "transcript": "तुमने गोदाम के बोरे गिन लिए, यह मान लिया। पर उनमें अनाज कितना है, क्या वह भी तौला? या बस बोरे गिनकर ख़ुश हो गए?"},
+      {"wav": "References/Betal/probing_3.wav", "transcript": "मान लो कल कोई नया आदमी आकर कुछ और कह दे। तब तुम किसकी बात मानोगे, पहले वाले की या बाद वाले की? और क्यों?"}
+    ],
+    "serious": [
+      {"wav": "References/Betal/serious_1.wav", "transcript": "यह मज़ाक की बात नहीं है। जिस आदमी को आज काम से निकाला गया, उसके घर में आज रात चूल्हा नहीं जलेगा।"},
+      {"wav": "References/Betal/serious_2.wav", "transcript": "मैं तुमसे बस इतना कहूँगा, जो बात तुमने अभी मुझसे कही, वही सबके सामने भी कहना। अकेले में कही बात किसी के काम नहीं आती।"},
+      {"wav": "References/Betal/serious_3.wav", "transcript": "मेरे पास बस यही पन्ने बचे हैं। इन्हें सँभालकर रखना, क्योंकि इन पर लिखे नाम अब किसी और काग़ज़ पर नहीं मिलेंगे।"}
+    ]
+  },
+  "Gopal": {
+    "_voice": "Gopal, the boatman and last witness. Plain, honest working voice; he pictures what he saw and loses certainty as he is questioned.",
+    "neutral": [
+      {"wav": "References/Gopal/neutral_1.wav", "transcript": "मैं रोज़ सुबह नाव लेकर उस पार जाता हूँ। लौटते-लौटते दोपहर हो जाती है, फिर जाल सुखाकर घर चला जाता हूँ।"},
+      {"wav": "References/Gopal/neutral_2.wav", "transcript": "इस मौसम में नदी शांत रहती है, पर बारिश के बाद उसका रंग बदल जाता है। तब हम किनारे के पास ही नाव चलाते हैं।"},
+      {"wav": "References/Gopal/neutral_3.wav", "transcript": "मेरी नाव पुरानी है, पर मज़बूत है। हर साल गर्मियों में उस पर नया तेल लगाता हूँ, ताकि लकड़ी पानी न पिए।"}
+    ],
+    "recall": [
+      {"wav": "References/Gopal/recall_1.wav", "transcript": "उस शाम आसमान में बादल थे। मैंने किनारे की ओर देखा, तो सीढ़ियों पर दो-तीन लोग बैठे थे, और एक बच्चा पत्थर फेंक रहा था।"},
+      {"wav": "References/Gopal/recall_2.wav", "transcript": "पहले हवा तेज़ हुई, फिर पानी की आवाज़ बदल गई। मुझे याद है, मैंने रस्सी कसकर पकड़ी और नाव को मोड़ने लगा।"},
+      {"wav": "References/Gopal/recall_3.wav", "transcript": "मंदिर की घंटी के कुछ देर बाद मैंने एक मशाल देखी। वह थोड़ी देर हिलती रही, फिर पेड़ों के पीछे कहीं ओझल हो गई।"}
+    ],
+    "hesitant": [
+      {"wav": "References/Gopal/hesitant_1.wav", "transcript": "मुझे ठीक से याद नहीं... शायद वह दाईं ओर था, या शायद थोड़ा आगे। अँधेरे में सब कुछ एक जैसा लग रहा था।"},
+      {"wav": "References/Gopal/hesitant_2.wav", "transcript": "मैंने सोचा कि वह मेरा पड़ोसी है, पर अब पक्का नहीं कह सकता। उसकी चाल कुछ अलग-सी थी, पता नहीं क्यों।"},
+      {"wav": "References/Gopal/hesitant_3.wav", "transcript": "हाँ, मैंने देखा था... मतलब, मुझे ऐसा ही याद है। अब आप बार-बार पूछ रहे हैं, तो मन में शक होने लगा है।"}
+    ],
+    "tender": [
+      {"wav": "References/Gopal/tender_1.wav", "transcript": "मेरी माँ हर शाम घाट पर एक दीया रख देती थी। कहती थी, जो नाव देर से लौटे, उसे भी रास्ता मिल जाए।"},
+      {"wav": "References/Gopal/tender_2.wav", "transcript": "छोटी ने पहली बार पतवार पकड़ी, तो हँसने लगी। उसके हाथ इतने छोटे थे कि लकड़ी पूरी पकड़ में भी नहीं आती थी।"},
+      {"wav": "References/Gopal/tender_3.wav", "transcript": "कभी-कभी रात को मैं नदी किनारे बैठकर बस पानी की आवाज़ सुनता हूँ। लगता है, जैसे कोई पुराना दोस्त धीरे से बात कर रहा हो।"}
+    ]
+  },
+  "Nandu": {
+    "_voice": "Nandu, keeper of the river gate and a father. Worried and quiet in court, warm with his daughter.",
+    "neutral": [
+      {"wav": "References/Nandu/neutral_1.wav", "transcript": "फाटक की चाबी हमेशा मेरे पास रहती है। सुबह मैं उसे खोलता हूँ, और सूरज ढलते ही रस्सी कसकर बाँध देता हूँ।"},
+      {"wav": "References/Nandu/neutral_2.wav", "transcript": "बरसात से पहले हम लकड़ी के तख़्ते बदलते हैं। पुराने तख़्ते फूल जाते हैं, तो दरवाज़ा ठीक से बंद नहीं होता।"}
+    ],
+    "worried": [
+      {"wav": "References/Nandu/worried_1.wav", "transcript": "मेरे घर में कोई और कमाने वाला नहीं है। अगर मुझे यहाँ रोक लिया गया, तो घर का चूल्हा कौन जलाएगा?"},
+      {"wav": "References/Nandu/worried_2.wav", "transcript": "मैंने कुछ ग़लत नहीं किया, फिर भी सब मुझे ऐसे देख रहे हैं, जैसे मैं ही दोषी हूँ। मैं किसे समझाऊँ, कैसे समझाऊँ?"}
+    ],
+    "warm": [
+      {"wav": "References/Nandu/warm_1.wav", "transcript": "चल, घर चलते हैं। माँ ने तेरे लिए खिचड़ी बनाई होगी। रास्ते में तुझे मेले वाली दुकान से गुड़ भी दिला दूँगा।"},
+      {"wav": "References/Nandu/warm_2.wav", "transcript": "डर गई थी न? अब सब ठीक है। देख, मैं यहीं हूँ, कहीं नहीं जा रहा। चल, घर पहुँचकर तुझे कहानी सुनाऊँगा।"}
+    ]
+  },
+  "Halwai": {
+    "_voice": "The halwai (sweet-maker), rooftop witness. Talkative, warm, gets carried away by a good story.",
+    "neutral": [
+      {"wav": "References/Halwai/neutral_1.wav", "transcript": "सुबह सबसे पहले दूध उबालता हूँ, फिर जलेबी का घोल तैयार करता हूँ। दिन चढ़ते-चढ़ते दुकान पर भीड़ लग जाती है।"},
+      {"wav": "References/Halwai/neutral_2.wav", "transcript": "मेरी दुकान मंडी के ठीक सामने है। वहाँ से आने-जाने वाला हर आदमी मुझे दिखता है, और मुझे सबके नाम याद रहते हैं।"}
+    ],
+    "recall": [
+      {"wav": "References/Halwai/recall_1.wav", "transcript": "मैं छत पर कपड़े उठा रहा था, तभी नीचे से बर्तनों के गिरने की आवाज़ आई। झाँककर देखा, तो गली में पानी भरने लगा था।"},
+      {"wav": "References/Halwai/recall_2.wav", "transcript": "पहले मुझे लगा कि किसी की भैंस खुल गई है। फिर लोग भागने लगे, और मैं भी सीढ़ियाँ उतरकर नीचे आ गया।"}
+    ],
+    "excited": [
+      {"wav": "References/Halwai/excited_1.wav", "transcript": "अरे, क्या बताऊँ! ऐसी बात कही उसने कि सब चुप हो गए। मैंने तो तभी सोच लिया, यह आदमी जो भी बोले, सीधा दिल में उतरता है।"},
+      {"wav": "References/Halwai/excited_2.wav", "transcript": "आप एक बार मेरी नई मिठाई चखकर देखिए! केसर, इलायची और थोड़ा-सा गुड़, ऐसा स्वाद पूरे शहर में कहीं नहीं मिलेगा।"}
+    ]
+  },
+  "Padosan": {
+    "_voice": "The halwai's neighbour, who cut her cow loose. Practical, quick, flustered when things go wrong.",
+    "neutral": [
+      {"wav": "References/Padosan/neutral_1.wav", "transcript": "मेरी गाय रोज़ सुबह नीम के नीचे बँधी रहती है। दोपहर को मैं उसे पानी पिलाने नदी की ओर ले जाती हूँ।"},
+      {"wav": "References/Padosan/neutral_2.wav", "transcript": "हमारे आँगन में दो बकरियाँ भी हैं। बच्चे उनके नाम रख देते हैं, और हर हफ़्ते नए नाम सोच लेते हैं।"}
+    ],
+    "worried": [
+      {"wav": "References/Padosan/worried_1.wav", "transcript": "अरे, कोई सुन रहा है? चूल्हे पर दूध छोड़ आई थी, और अब रसोई से धुआँ निकल रहा है! कोई दरवाज़ा तो खोलो!"},
+      {"wav": "References/Padosan/worried_2.wav", "transcript": "अरे, मेरे बच्चे कहाँ गए? अभी तो यहीं खेल रहे थे। किसी ने उन्हें ऊपर वाली गली की तरफ़ जाते देखा क्या?"}
+    ]
+  },
+  "Mausi": {
+    "_voice": "The aunt who sat beside Gopal on the refuge slope. Older woman, kind, repeats what she has heard.",
+    "neutral": [
+      {"wav": "References/Mausi/neutral_1.wav", "transcript": "बरसात में मेरे घुटनों का दर्द बढ़ जाता है, बेटा। फिर भी मैं सुबह-सुबह मंदिर तक पैदल चली जाती हूँ।"},
+      {"wav": "References/Mausi/neutral_2.wav", "transcript": "मैं आँगन में बैठी सबके लिए रोटियाँ सेंक रही थी। जो आता, उसे पहले पानी देती, फिर पूछती कि कहाँ से आया है।"}
+    ],
+    "recall": [
+      {"wav": "References/Mausi/recall_1.wav", "transcript": "मेरी बहन ने मुझे बताया था कि मेले में कोई जादूगर आया है। मैंने वही बात सबको सुना दी, ख़ुद तो मैं गई ही नहीं थी।"},
+      {"wav": "References/Mausi/recall_2.wav", "transcript": "पुजारी जी कह रहे थे कि इस बार आम की फ़सल अच्छी होगी। उन्होंने किसी माली से सुना था, और मैंने उन्हीं से सुना।"}
+    ]
+  },
+  "Ghanti_Ladka": {
+    "_voice": "The boy who heard the bell. A child: record only with a parent's or guardian's agreement.",
+    "neutral": [
+      {"wav": "References/Ghanti_Ladka/neutral_1.wav", "transcript": "मैं रोज़ शाम को मंदिर की घंटी बजाने जाता हूँ। पुजारी जी कहते हैं कि मेरी घंटी सबसे साफ़ बजती है।"},
+      {"wav": "References/Ghanti_Ladka/neutral_2.wav", "transcript": "मेरे पास एक लकड़ी का लट्टू है। मैं उसे इतनी देर घुमा सकता हूँ कि मेरे दोस्त गिनती ही भूल जाते हैं।"}
+    ],
+    "shout": [
+      {"wav": "References/Ghanti_Ladka/shout_1.wav", "transcript": "रामू भैया! ओ रामू भैया! तुम्हारी पतंग हमारी छत पर अटक गई है! आकर ले जाओ, नहीं तो मैं रख लूँगा!"},
+      {"wav": "References/Ghanti_Ladka/shout_2.wav", "transcript": "अम्मा! अम्मा, जल्दी छत पर आओ! देखो, आसमान में कितने सारे तोते उड़ रहे हैं, पूरा झुंड हमारी तरफ़ आ रहा है!"}
+    ]
+  },
+  "Pahredar": {
+    "_voice": "The palace guard who reports the search of Shyam Munshi's house. Respectful, clipped report to the king.",
+    "formal": [
+      {"wav": "References/Pahredar/formal_1.wav", "transcript": "महाराज, पूरब वाले फाटक पर पहरा बदल दिया गया है। रात की टोली आ गई है, और सब हथियार गिनकर रख दिए गए हैं।"},
+      {"wav": "References/Pahredar/formal_2.wav", "transcript": "हुज़ूर, बाहर एक बूढ़ा किसान आपसे मिलना चाहता है। कह रहा है कि बात ज़रूरी है, पर अपना नाम बताने से डरता है।"}
+    ]
+  },
+  "Darbari_Munshi": {
+    "_voice": "The court clerk who writes the testimony. No spoken line in the Chapter 1 text; record only if a scene gives him one.",
+    "formal": [
+      {"wav": "References/Darbari_Munshi/formal_1.wav", "transcript": "जी, महाराज, लिख लिया। गवाह का नाम, उसका गाँव, और जिस समय उसने यह देखा, सब इसी पन्ने पर दर्ज है।"},
+      {"wav": "References/Darbari_Munshi/formal_2.wav", "transcript": "महाराज, पिछले हफ़्ते की तीन अर्ज़ियाँ अभी बाक़ी हैं। आज्ञा हो, तो मैं उन्हें पढ़कर सुना दूँ?"}
+    ]
+  }
+}

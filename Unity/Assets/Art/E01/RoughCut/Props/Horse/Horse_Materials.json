@@ -1,0 +1,315 @@
+{
+ "character": "Horse",
+ "fbx": "Horse.fbx",
+ "materials": [
+  {
+   "name": "Horse_Horse_Bay_coat",
+   "sourceName": "Horse • Bay coat",
+   "color": [
+    0.3,
+    0.15,
+    0.075,
+    1.0
+   ],
+   "viewportColor": [
+    0.3,
+    0.15,
+    0.075
+   ],
+   "roughness": 0.62,
+   "metallic": 0.0,
+   "smoothness": 0.38,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emissionStrength": 0.0,
+   "alphaClip": 0,
+   "transparent": false,
+   "twoSided": false,
+   "albedo": ""
+  },
+  {
+   "name": "Horse_Horse_Black_points",
+   "sourceName": "Horse • Black points",
+   "color": [
+    0.045,
+    0.035,
+    0.03,
+    1.0
+   ],
+   "viewportColor": [
+    0.045,
+    0.035,
+    0.03
+   ],
+   "roughness": 0.7,
+   "metallic": 0.0,
+   "smoothness": 0.3,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emissionStrength": 0.0,
+   "alphaClip": 0,
+   "transparent": false,
+   "twoSided": false,
+   "albedo": ""
+  },
+  {
+   "name": "Horse_Horse_Eye",
+   "sourceName": "Horse • Eye",
+   "color": [
+    0.018,
+    0.01,
+    0.006,
+    1.0
+   ],
+   "viewportColor": [
+    0.018,
+    0.01,
+    0.006
+   ],
+   "roughness": 0.08,
+   "metallic": 0.0,
+   "smoothness": 0.92,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emissionStrength": 0.0,
+   "alphaClip": 0,
+   "transparent": false,
+   "twoSided": false,
+   "albedo": ""
+  },
+  {
+   "name": "Horse_Horse_Hoof_horn",
+   "sourceName": "Horse • Hoof horn",
+   "color": [
+    0.085,
+    0.07,
+    0.06,
+    1.0
+   ],
+   "viewportColor": [
+    0.085,
+    0.07,
+    0.06
+   ],
+   "roughness": 0.45,
+   "metallic": 0.0,
+   "smoothness": 0.55,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emissionStrength": 0.0,
+   "alphaClip": 0,
+   "transparent": false,
+   "twoSided": false,
+   "albedo": ""
+  },
+  {
+   "name": "Horse_Horse_Muzzle_skin",
+   "sourceName": "Horse • Muzzle skin",
+   "color": [
+    0.11,
+    0.075,
+    0.065,
+    1.0
+   ],
+   "viewportColor": [
+    0.11,
+    0.075,
+    0.065
+   ],
+   "roughness": 0.5,
+   "metallic": 0.0,
+   "smoothness": 0.5,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emissionStrength": 0.0,
+   "alphaClip": 0,
+   "transparent": false,
+   "twoSided": false,
+   "albedo": ""
+  },
+  {
+   "name": "Horse_Tack_Dark_strap_leather",
+   "sourceName": "Tack • Dark strap leather",
+   "color": [
+    0.07,
+    0.035,
+    0.02,
+    1.0
+   ],
+   "viewportColor": [
+    0.07,
+    0.035,
+    0.02
+   ],
+   "roughness": 0.6,
+   "metallic": 0.0,
+   "smoothness": 0.4,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emissionStrength": 0.0,
+   "alphaClip": 0,
+   "transparent": false,
+   "twoSided": false,
+   "albedo": ""
+  },
+  {
+   "name": "Horse_Tack_Forged_iron",
+   "sourceName": "Tack • Forged iron",
+   "color": [
+    0.13,
+    0.12,
+    0.115,
+    1.0
+   ],
+   "viewportColor": [
+    0.13,
+    0.12,
+    0.115
+   ],
+   "roughness": 0.5,
+   "metallic": 1.0,
+   "smoothness": 0.5,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emissionStrength": 0.0,
+   "alphaClip": 0,
+   "transparent": false,
+   "twoSided": false,
+   "albedo": ""
+  },
+  {
+   "name": "Horse_Tack_Jute_rope",
+   "sourceName": "Tack • Jute rope",
+   "color": [
+    0.4,
+    0.3,
+    0.15,
+    1.0
+   ],
+   "viewportColor": [
+    0.4,
+    0.3,
+    0.15
+   ],
+   "roughness": 0.95,
+   "metallic": 0.0,
+   "smoothness": 0.05,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emissionStrength": 0.0,
+   "alphaClip": 0,
+   "transparent": false,
+   "twoSided": false,
+   "albedo": ""
+  },
+  {
+   "name": "Horse_Tack_Oiled_leather",
+   "sourceName": "Tack • Oiled leather",
+   "color": [
+    0.17,
+    0.085,
+    0.04,
+    1.0
+   ],
+   "viewportColor": [
+    0.17,
+    0.085,
+    0.04
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "smoothness": 0.45,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emissionStrength": 0.0,
+   "alphaClip": 0,
+   "transparent": false,
+   "twoSided": false,
+   "albedo": ""
+  },
+  {
+   "name": "Horse_Tack_Saddle_cloth",
+   "sourceName": "Tack • Saddle cloth",
+   "color": [
+    0.46,
+    0.12,
+    0.07,
+    1.0
+   ],
+   "viewportColor": [
+    0.46,
+    0.12,
+    0.07
+   ],
+   "roughness": 0.92,
+   "metallic": 0.0,
+   "smoothness": 0.08,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emissionStrength": 0.0,
+   "alphaClip": 0,
+   "transparent": false,
+   "twoSided": true,
+   "albedo": ""
+  },
+  {
+   "name": "Horse_Tack_Worn_brass",
+   "sourceName": "Tack • Worn brass",
+   "color": [
+    0.62,
+    0.44,
+    0.16,
+    1.0
+   ],
+   "viewportColor": [
+    0.62,
+    0.44,
+    0.16
+   ],
+   "roughness": 0.38,
+   "metallic": 1.0,
+   "smoothness": 0.62,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emissionStrength": 0.0,
+   "alphaClip": 0,
+   "transparent": false,
+   "twoSided": false,
+   "albedo": ""
+  }
+ ],
+ "hidden": []
+}

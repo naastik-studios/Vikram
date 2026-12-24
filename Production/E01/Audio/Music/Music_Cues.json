@@ -25,5 +25,68 @@
     "keyscale": "G major",
     "timesignature": "4",
     "seed": 4518
+  },
+  "sc04_court": {
+    "label": "SC04 court hearing (series style)",
+    "caption": "Hushed, tense cinematic underscore for a royal interrogation at night in a dark Indian folk mystery. Low legato cello and viola chords move slowly over a soft pizzicato double bass pulse and a muffled low frame drum. A quiet, soulful sarangi phrase rises and falls, answered by a single low clarinet line. Intimate, restrained and suspenseful, with space for dialogue. Warm, rich, premium orchestral film score with acoustic Indian colour, wide stereo and a polished mix, with a clean ending.",
+    "bpm": 72,
+    "duration": 20,
+    "keyscale": "D minor",
+    "timesignature": "4",
+    "seed": 4601
+  },
+  "sc04_river": {
+    "label": "SC04 river memory at night (series style)",
+    "caption": "Uneasy, moonlit underscore for a memory of a flooded river at night in a dark Indian folk mystery. A slow, dark cello melody moves over soft pizzicato double bass and gentle low hand-drum taps like water against a boat, with short breathy bansuri phrases that rise and fall and never hold a note. Sparse low piano notes add unease. Mysterious and fragile, building a little and then fading. Warm, rich, premium orchestral film score with acoustic Indian colour, wide stereo and a polished mix, with a clean ending.",
+    "bpm": 66,
+    "duration": 20,
+    "keyscale": "A minor",
+    "timesignature": "4",
+    "seed": 4621
+  },
+  "sc01_chamber": {
+    "label": "SC01 palace chamber, evening reading",
+    "caption": "Calm, thoughtful underscore for a king reading statements by lamplight in a palace chamber in the evening, in a dark Indian folk mystery. Soft low piano notes and slow, quiet low cello and viola chords that keep moving, over an occasional plucked double bass note. Now and then a short, gentle sarangi phrase that rises, falls and never holds a note. Very quiet, soft dynamics and lots of space for dialogue, with no big rise. Warm, intimate acoustic film underscore with Indian colour, a soft polished mix and a clean ending.",
+    "bpm": 64,
+    "duration": 30,
+    "keyscale": "D minor",
+    "timesignature": "4",
+    "seed": 5101
+  },
+  "sc02_smashan": {
+    "label": "SC02 cremation ground at night",
+    "caption": "Dry, wry night underscore for a cremation ground in a dark Indian folk mystery, eerie but playful rather than frightening. Sparse plucked double bass and dry pizzicato low strings in a sly, stalking figure, light muted taps on a soft hand drum, and short breathy low bansuri phrases that slide and stop and never hold a note. A few low piano notes add unease. Very quiet, soft dynamics and lots of space for dialogue, with no big rise. Warm, intimate acoustic film underscore with Indian colour, a soft polished mix and a clean ending.",
+    "bpm": 76,
+    "duration": 30,
+    "keyscale": "E minor",
+    "timesignature": "4",
+    "seed": 5201
+  },
+  "sc03_reasoning": {
+    "label": "SC03 reasoning by lamplight",
+    "caption": "Quiet, curious underscore for reasoning by lamplight at night in a dark Indian folk mystery, with a slow realisation. A patient low piano figure and soft pizzicato double bass move step by step, low cello and viola chords shift slowly and warm a little near the end, and a short sarangi phrase answers once, never holding a note. Very quiet, soft dynamics and lots of space for dialogue, with no big rise. Warm, intimate acoustic film underscore with Indian colour, a soft polished mix and a clean ending.",
+    "bpm": 68,
+    "duration": 30,
+    "keyscale": "A minor",
+    "timesignature": "4",
+    "seed": 5301
+  },
+  "sc05_darbar": {
+    "label": "SC05 open court, tension to release",
+    "caption": "Restrained underscore for a public royal court in a dark Indian folk mystery, moving from quiet tension to release and warmth. It begins with soft low cello and viola chords over a muted pizzicato double bass pulse and light soft hand-drum taps, then the harmony opens gently into a warm major chord, with a short tender sarangi phrase that never holds a note. Very quiet, soft dynamics and lots of space for dialogue, with no big rise. Warm, intimate acoustic film underscore with Indian colour, a soft polished mix and a clean ending.",
+    "bpm": 72,
+    "duration": 30,
+    "keyscale": "D minor",
+    "timesignature": "4",
+    "seed": 5501
+  },
+  "sc06_dusk": {
+    "label": "SC06 cremation ground at dusk",
+    "caption": "Calm, reflective underscore for dusk at a cremation ground in a dark Indian folk mystery, ending on an unsettling hook. Gentle low piano and soft legato low cello move slowly over an occasional plucked double bass note, with short breathy low bansuri phrases that never hold a note. Near the end the harmony turns to an unresolved minor chord and a single low pizzicato figure leaves a question. Very quiet, soft dynamics and lots of space for dialogue, with no big rise. Warm, intimate acoustic film underscore with Indian colour, a soft polished mix and a clean ending.",
+    "bpm": 62,
+    "duration": 30,
+    "keyscale": "G minor",
+    "timesignature": "4",
+    "seed": 5601
   }
 }

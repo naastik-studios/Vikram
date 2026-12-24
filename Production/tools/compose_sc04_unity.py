@@ -11,8 +11,8 @@ import wave
 
 ROOT = Path(__file__).resolve().parents[2]
 EPISODE = ROOT / 'Production/E01'
-MUSIC = EPISODE / 'Audio/Music/Review/E01_river_mystery_15s_4516.wav'
-COURT_MUSIC = EPISODE / 'Audio/Music/Review/E01_royal_court_18s_4517.wav'
+MUSIC = EPISODE / 'Audio/Music/Review/E01_sc04_river_20s_4623.wav'  # SFT take, passes the drone/bell gate
+COURT_MUSIC = EPISODE / 'Audio/Music/Review/E01_sc04_court_20s_4602.wav'  # SFT take, passes the drone/bell gate
 FOLEY = EPISODE / 'Audio/E01_SC04_Ambience_Foley.wav'
 RENDER = ROOT / 'Renders/Unity/E01_SC04'
 VOICE = ROOT / 'Renders/E01_SC04_Dialogue'
@@ -25,7 +25,7 @@ def ass_time(frame, fps):
     return f'{hours}:{minutes:02}:{seconds:02}.{fraction:02}'
 
 
-def subtitle_script(timeline, font):
+def subtitle_script(timeline, font, titles=True):
     fps = timeline['fps']
     headers = f'''[Script Info]
 ScriptType: v4.00+
@@ -51,7 +51,7 @@ Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
     ]
     title_end = min(round(fps * 3.35), timeline['shots'][0]['end_frame_exclusive'])
     rows = [f'Dialogue: 0,0:00:00.00,{ass_time(title_end, fps)},{style},,0,0,0,,{caption}'
-            for style, caption in title]
+            for style, caption in title] if titles else []
     for cue in timeline['cues']:
         text = cue['dialogue_hi'].replace('{', '｛').replace('}', '｝').replace('\n', r'\N')
         start = ass_time(cue['start_frame'], fps)
@@ -66,11 +66,13 @@ def score_filter(timeline, court_duration):
     duration = timeline['total_frames'] / fps
     stereo = 'aformat=sample_fmts=fltp:sample_rates=48000:channel_layouts=stereo'
     # Court motif brackets the recollection, with two short river excerpts under the night inserts.
+    # The score is a quiet bed, about 10-12 dB under the voices before ducking (court take about -14.6 LUFS,
+    # river about -11.5 LUFS before these gains), with slow fades so it never arrives as an event.
     placements = [
-        ('courtintro', 'intro', 0., 0., min(shots['SH03'] + .28, 9.0), .42, .90, .55),
-        ('courtoutro', 'outro', 0., max(shots['SH11'] - .18, duration - court_duration), duration, .52, 1.85, .52),
-        ('riverfirst', 'water1', .36, shots['SH03'] - .14, shots['SH05'] + .36, .58, 1.05, .82),
-        ('riversecond', 'water2', 1.28, shots['SH08'] - .18, shots['SH10'] + .34, .65, 1.10, .73),
+        ('courtintro', 'intro', 0., 0., min(shots['SH03'] + .28, 9.0), 1.2, 1.4, .24),
+        ('courtoutro', 'outro', 0., max(shots['SH11'] - .18, duration - court_duration), duration, 1.6, 2.4, .22),
+        ('riverfirst', 'water1', .36, shots['SH03'] - .14, shots['SH05'] + .36, 1.1, 1.5, .12),
+        ('riversecond', 'water2', 1.28, shots['SH08'] - .18, shots['SH10'] + .34, 1.1, 1.5, .11),
     ]
     filters = [f'[2:a]{stereo},asplit=2[riverfirst][riversecond]',
                f'[3:a]{stereo},asplit=2[courtintro][courtoutro]']
@@ -80,10 +82,16 @@ def score_filter(timeline, court_duration):
                        f'afade=t=in:d={fade_in},afade=t=out:st={cue_length-fade_out:.6f}:d={fade_out},'
                        f'volume={level},adelay={round(start * 48000)}S:all=1[{tag}]')
     filters.extend([
-        f'[intro][outro][water1][water2]amix=inputs=4:duration=longest:normalize=0,{stereo},apad[score]',
-        f'[0:a]{stereo},highpass=f=65,acompressor=threshold=.13:ratio=2:attack=5:release=90:makeup=1.12,'
+        # Soften the score: roll off the bright top and the lowest rumble so it sits behind the voices.
+        f'[intro][outro][water1][water2]amix=inputs=4:duration=longest:normalize=0,{stereo},'
+        'highpass=f=55,lowpass=f=6500,equalizer=f=2800:t=q:w=1.2:g=-3,apad[score]',
+        # Voices: low cut, a gentle dip in the 3-4 kHz harshness and the synthetic top end, light levelling,
+        # then a very short, quiet room so they sit in the chamber instead of on top of the picture.
+        f'[0:a]{stereo},highpass=f=75,equalizer=f=3600:t=q:w=1.4:g=-2,highshelf=f=9000:g=-2.5,'
+        'acompressor=threshold=.13:ratio=2:attack=6:release=120:makeup=1.12,'
+        'aecho=in_gain=1:out_gain=1:delays=23|37|61:decays=.07|.05|.03,'
         f'{stereo},asplit=2[dialogue][duck]',
-        '[score][duck]sidechaincompress=threshold=.045:ratio=4.5:attack=18:release=380[ducked]',
+        '[score][duck]sidechaincompress=threshold=.02:ratio=6:attack=25:release=600[ducked]',
         f'[1:a]{stereo},volume=1.45[foley]',
         '[dialogue][ducked][foley]amix=inputs=3:duration=first:normalize=0,volume=1.42,'
         f'alimiter=limit=.92:attack=5:release=50:level=disabled,apad,atrim=duration={duration:.8f}[master]',
@@ -125,7 +133,7 @@ def encode(args, timeline):
     output.parent.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory(prefix='unity-master-', dir=output.parent) as work:
         work = Path(work)
-        (work / 'captions.ass').write_text(subtitle_script(timeline, args.font), encoding='utf-8')
+        (work / 'captions.ass').write_text(subtitle_script(timeline, args.font, not args.no_titles), encoding='utf-8')
         soundtrack = args.use_soundtrack.resolve() if args.use_soundtrack else work / 'soundtrack.wav'
         if args.use_soundtrack:
             validate_soundtrack(soundtrack, timeline)
@@ -164,6 +172,8 @@ def main():
     parser.add_argument('--ffmpeg', default='ffmpeg')
     parser.add_argument('--ffprobe', default='ffprobe')
     parser.add_argument('--output', type=Path)
+    parser.add_argument('--no-titles', action='store_true',
+                        help='Leave out the series, chapter and scene title captions (for the chapter cut)')
     args = parser.parse_args()
     try:
         timeline = json.loads(args.timeline.read_text(encoding='utf-8'))

@@ -1,12 +1,47 @@
 # Vikram-Betal in Unity
 
-Open this `Unity` directory as a Unity **6000.3.25f1** project. The opening scene is [E01_GhatSightlines.unity](Assets/Scenes/E01_GhatSightlines.unity). Enter Play Mode to review the camera cuts, changing waterline and boat turn at the chapter’s 24 fps timebase.
+Open this `Unity` directory as a Unity **6000.3.25f1** project.
+
+## Rendering baseline (URP)
+
+The project renders with the **Universal Render Pipeline 17.3** in **Linear** colour: HDR with ACES tonemapping, MSAA 4× plus SMAA, 4096 px soft shadows with four cascades, SSAO, and depth and opaque textures for soft particles and fog. Timeline, Cinemachine, Recorder, Shader Graph and VFX Graph are installed from the copies bundled with the editor. `Assets/Settings/Render/VB_URP.asset` holds the pipeline settings. **Tools ▸ Vikram ▸ Series ▸ Apply Production Render Settings** (`Vikram.Editor.Series.ProjectSetup.Run`) reapplies them.
+
+Shared production shaders live in `Assets/Shaders/Series`:
+
+| Shader | Use |
+| --- | --- |
+| `Vikram/Series/Triplanar Lit` | World-space PBR for sets and props without reliable UVs, with macro colour variation, contact grime and cavity emission |
+| `Vikram/Series/Fog Card` | Drifting mist and smoke cards, softened against scene depth |
+| `Vikram/Series/Glow` | Additive halos for flames, lamps and flares, with flicker |
+| `Vikram/Series/Particle Additive` | Soft embers, sparks and dust |
+| `Vikram/Series/Night Sky` | Moon, halo, cloud bands and stars |
+| `Vikram/Series/Text Reveal` | Ember-edged reveals for Hindi titles, captions and credits |
+
+
+The ghat sightline scene below was generated for the Built-in pipeline. Its builder uses the `Standard` shader and built-in custom shaders, so in URP it renders without its materials until it is rebuilt ([production plan](../Production/PRODUCTION_PLAN.md)). The Gopal testimony is rebuilt for URP.
+
+## Ghat sightlines (Built-in pipeline)
+
+The original opening scene is [E01_GhatSightlines.unity](Assets/Scenes/E01_GhatSightlines.unity). Enter Play Mode to review the camera cuts, changing waterline and boat turn at the chapter’s 24 fps timebase.
 
 ## Gopal’s testimony
 
-Open [E01_SC04_Performance.unity](Assets/Scenes/E01_SC04_Performance.unity) and press Play to see the 11-shot testimony. The scene plays the synchronized soundtrack with the baked body, camera, prop and costume motion. The live mouth controller applies Kokoro’s Hindi phoneme timings to the cast’s imported blend shapes. The soundtrack includes two Hindi voices, foley and the ACE-Step river and court cues. The [film export](../Production/E01/Unity_Review/E01_Gopal_Testimony_Unity.mp4) adds a Devanagari title and timed dialogue captions.
+Open [E01_SC04_Performance.unity](Assets/Scenes/E01_SC04_Performance.unity) and press Play to see the 11-shot testimony. The scene plays the synchronized soundtrack with the baked body, camera, prop and costume motion. The soundtrack includes two Hindi voices, foley and the ACE-Step river and court cues. The voices come from AI4Bharat Indic Parler-TTS ([voice_parler.py](../Production/tools/voice_parler.py)), with a described delivery per line at a natural conversational pace. The takes are picked by ear ([voice workflow](../Production/E01/Audio/Voice/SC04_VOICE_WORKFLOW.md)). The score uses SFT takes ([music notes](../Production/E01/Audio/Music/README.md#sc04-score-current)). The [film export](../Production/E01/Unity_Review/E01_Gopal_Testimony_Unity.mp4) adds a Devanagari title and timed dialogue captions.
 
-The cut covers Gopal’s testimony in Chapter 1. The Blender performance scene remains the source of the acting and camera work. The witness by the diya has a shaped nape, ears and a mesh hair groom on the original animated rig. His turned head preserves the limits of what Gopal saw. Unity uses its own real-time lights and materials, and the batch capture evaluates the skinned poses and lip shapes for every exported frame.
+**Cast.** Gopal and Vikram are the MPFB production cast (`Assets/Art/Characters`), playing the Blender performance's acting:
+- Their old FBXs (`SC04_Gopal.fbx`, `SC04_Vikram.fbx`) stay in the scene, hidden, as generic motion sources.
+- An avatar built from an explicit bone map (`SC04_*_SourceAvatar.asset`) lets `PerformanceFilm` copy each source's human pose (body position, rotation and muscles) onto the new actor every frame. This works in Play mode and in batch renders.
+- The mouths play the Hindi visemes and idle blinks ([HindiVisemes.cs](Assets/Scripts/HindiVisemes.cs)).
+- The clerk and the witness by the diya are still the Blender cast's figures.
+- To compare placement against the old figures, build with `-vikramKeepOldCast yes`. To build the old cast instead, use `-vikramOldCast yes`.
+
+**Look.** The court and river materials are URP Lit, built from the Blender palette:
+- Cloth is matte and two-sided.
+- The river is dark and glossy, so the lamp reflects in it.
+- Point and spot lights are scaled for URP's inverse-square falloff (`-vikramLightGain`, default 6).
+- A film-look volume (ACES, split toning, bloom, vignette, grain; `-vikramExposure`, default 0.85) grades every shot.
+
+The Blender performance scene remains the source of the acting and camera work. Batch renders bake each frame's skinned poses and blend shapes into proxy meshes (`Assets/Editor/Series/BakedSkinning.cs`), so every exported frame shows the sampled pose.
 
 To replace the readings, generate a new set and viseme track with the [dialogue instructions](../Production/E01/ANIMATIC_README.md) and the [lip-sync instructions](../Production/E01/PERFORMANCE_README.md). Place that `Unity_Visemes.json` in `Unity/Assets/Art/E01/SC04`. Rebuild the soundtrack and scene against the same 1,484-frame edit.
 

@@ -1,0 +1,35 @@
+{
+ "character": "order",
+ "fbx": "order.fbx",
+ "materials": [
+  {
+   "name": "order_Doc_order_original",
+   "sourceName": "Doc • order_original",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "viewportColor": [
+    0.8,
+    0.8,
+    0.8
+   ],
+   "roughness": 0.85,
+   "metallic": 0.0,
+   "smoothness": 0.15,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emissionStrength": 0.0,
+   "alphaClip": 0,
+   "transparent": false,
+   "twoSided": true,
+   "albedo": "order_original.png"
+  }
+ ],
+ "hidden": []
+}

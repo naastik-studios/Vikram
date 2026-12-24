@@ -1,0 +1,2801 @@
+{
+ "episode": "E01",
+ "fps": 24,
+ "source": "Production/E01/RoughCut/E01_RoughCut.json",
+ "scenes": [
+  {
+   "id": "SC01",
+   "title": "बरगद की आवाज़",
+   "set": "Smashan",
+   "time": "night",
+   "music": "bk_sc01_ghost",
+   "mood": "spooky-funny cold open: two men on a dare, a voice from the banyan",
+   "shots": [
+    {
+     "id": "SC01_SH01",
+     "camera": {
+      "set_camera": "CAM | Entrance and horse"
+     },
+     "actors": [
+      {
+       "id": "Halwai",
+       "pose": "stand",
+       "mark": "horse",
+       "face": "trunk",
+       "prop": "jalebi_dona"
+      },
+      {
+       "id": "Guard",
+       "pose": "stand",
+       "mark": "horse",
+       "offset": [
+        0.7,
+        0.3,
+        0
+       ],
+       "face": "Halwai"
+      }
+     ],
+     "lines": [
+      {
+       "speaker": "Halwai",
+       "text": "मैं डर नहीं रहा।",
+       "delivery": "nervous, trying to sound brave",
+       "line_id": "SC01_SH01_L1",
+       "start_frame": 12,
+       "seconds": 1.091,
+       "end_frame_exclusive": 39,
+       "audio": null
+      },
+      {
+       "speaker": "Halwai",
+       "text": "बस मेरी जलेबियाँ ठंडी हो रही हैं।",
+       "delivery": "nervous, a weak joke",
+       "pause_after_s": 0.4,
+       "line_id": "SC01_SH01_L2",
+       "start_frame": 47,
+       "seconds": 2.364,
+       "end_frame_exclusive": 104,
+       "audio": null
+      },
+      {
+       "speaker": "Guard",
+       "text": "तो लौट जाओ।",
+       "delivery": "flat, teasing",
+       "line_id": "SC01_SH01_L3",
+       "start_frame": 121,
+       "seconds": 1.0,
+       "end_frame_exclusive": 145,
+       "audio": null
+      },
+      {
+       "speaker": "Halwai",
+       "text": "शर्त हार जाऊँगा।",
+       "delivery": "small, stubborn",
+       "line_id": "SC01_SH01_L4",
+       "start_frame": 154,
+       "seconds": 1.182,
+       "end_frame_exclusive": 183,
+       "audio": null
+      }
+     ],
+     "sfx": [
+      "night_wind",
+      "crickets"
+     ],
+     "action": "The Halwai grips the guard's elbow at the smashan entrance.",
+     "start_frame": 0,
+     "end_frame_exclusive": 199
+    },
+    {
+     "id": "SC01_SH02",
+     "camera": {
+      "set_camera": "CAM | Cloth and heels from the path"
+     },
+     "actors": [],
+     "lines": [],
+     "hold_s": 2.5,
+     "sfx": [
+      "wind_gust",
+      "cloth_flap"
+     ],
+     "action": "The white cloth on the banyan stirs. A pale green glow wakes in the hollow.",
+     "start_frame": 199,
+     "end_frame_exclusive": 259
+    },
+    {
+     "id": "SC01_SH03",
+     "camera": {
+      "set_camera": "CAM | Banyan, branch and chabutra"
+     },
+     "actors": [
+      {
+       "id": "Halwai",
+       "pose": "stand",
+       "mark": "trunk",
+       "offset": [
+        0,
+        -4,
+        0
+       ],
+       "face": "trunk"
+      },
+      {
+       "id": "Guard",
+       "pose": "stand",
+       "mark": "trunk",
+       "offset": [
+        0.8,
+        -4.3,
+        0
+       ],
+       "face": "trunk"
+      }
+     ],
+     "lines": [
+      {
+       "speaker": "Ojha",
+       "text": "अमावस से पहले... घाट वाले घर की नाव... डूबेगी नहीं...",
+       "delivery": "as the ghost from the tree hollow: slow, hollow, booming and drawn-out",
+       "pause_after_s": 0.6,
+       "line_id": "SC01_SH03_L1",
+       "start_frame": 271,
+       "seconds": 3.182,
+       "end_frame_exclusive": 348,
+       "audio": null
+      },
+      {
+       "speaker": "Ojha",
+       "text": "डूब चुकी है।",
+       "delivery": "as the ghost from the tree hollow: slow, hollow, booming and drawn-out",
+       "pause_after_s": 0.5,
+       "line_id": "SC01_SH03_L2",
+       "start_frame": 370,
+       "seconds": 1.0,
+       "end_frame_exclusive": 394,
+       "audio": null
+      }
+     ],
+     "sfx": [
+      "ghost_hum"
+     ],
+     "action": "Green glow in the hollow. The two men freeze.",
+     "start_frame": 259,
+     "end_frame_exclusive": 423
+    },
+    {
+     "id": "SC01_SH04",
+     "camera": {
+      "set_camera": "CAM | Entrance and horse"
+     },
+     "actors": [
+      {
+       "id": "Guard",
+       "pose": "walk",
+       "mark": "horse",
+       "move_to": {
+        "mark": "horse",
+        "fraction": 1
+       }
+      },
+      {
+       "id": "Halwai",
+       "pose": "walk",
+       "mark": "horse",
+       "offset": [
+        0.5,
+        0.5,
+        0
+       ]
+      }
+     ],
+     "lines": [],
+     "hold_s": 2.0,
+     "sfx": [
+      "running_feet",
+      "dona_drop"
+     ],
+     "action": "They run. The guard first, the Halwai overtakes him. The jalebi dona drops.",
+     "start_frame": 423,
+     "end_frame_exclusive": 471
+    },
+    {
+     "id": "SC01_SH05",
+     "camera": {
+      "set_camera": "CAM | Heels close"
+     },
+     "actors": [],
+     "lines": [
+      {
+       "speaker": "Betal",
+       "text": "फिर आधी बात।",
+       "delivery": "a dry, annoyed whisper to himself",
+       "pause_after_s": 0.4,
+       "line_id": "SC01_SH05_L1",
+       "start_frame": 483,
+       "seconds": 1.0,
+       "end_frame_exclusive": 507,
+       "audio": null
+      }
+     ],
+     "hold_s": 3.0,
+     "sfx": [
+      "rope_creak"
+     ],
+     "action": "Behind the cloth, someone hoists the dona of jalebis up on a string.",
+     "start_frame": 471,
+     "end_frame_exclusive": 543
+    }
+   ],
+   "total_frames": 543
+  },
+  {
+   "id": "SC02",
+   "title": "ओझा का दरबार",
+   "set": "Palace",
+   "time": "morning",
+   "music": "bk_sc02_darbar",
+   "mood": "a frightened court, a confident ojha, a family about to lose its home",
+   "shots": [
+    {
+     "id": "SC02_SH01",
+     "camera": {
+      "set_camera": "darbar_wide"
+     },
+     "actors": [
+      {
+       "id": "Vikram",
+       "pose": "sit",
+       "mark": "throne"
+      },
+      {
+       "id": "Ojha",
+       "pose": "gesture",
+       "mark": "nandu",
+       "face": "throne"
+      },
+      {
+       "id": "Chela",
+       "pose": "stand",
+       "mark": "nandu",
+       "offset": [
+        -1.2,
+        0.6,
+        0
+       ],
+       "face": "Ojha"
+      },
+      {
+       "id": "Clerk",
+       "pose": "write",
+       "mark": "clerk_darbar"
+      },
+      {
+       "id": "Crowd",
+       "pose": "stand",
+       "mark": "darbar"
+      }
+     ],
+     "lines": [
+      {
+       "speaker": "Narrator",
+       "text": "उज्जयिनी के दरबार में उस सुबह डर भरा था।",
+       "delivery": "calm, slightly ominous storyteller",
+       "line_id": "SC02_SH01_L1",
+       "start_frame": 12,
+       "seconds": 2.818,
+       "end_frame_exclusive": 80,
+       "audio": null
+      },
+      {
+       "speaker": "Ojha",
+       "text": "एक महीना हुआ, महाराज।",
+       "delivery": "rich, confident, a preacher who knows the room",
+       "line_id": "SC02_SH01_L2",
+       "start_frame": 88,
+       "seconds": 1.455,
+       "end_frame_exclusive": 123,
+       "audio": null
+      },
+      {
+       "speaker": "Ojha",
+       "text": "बरगद का भूत तीन बातें बोल चुका है, और तीनों सच निकलीं।",
+       "delivery": "grand, building, savouring it",
+       "line_id": "SC02_SH01_L3",
+       "start_frame": 131,
+       "seconds": 3.727,
+       "end_frame_exclusive": 221,
+       "audio": null
+      }
+     ],
+     "sfx": [
+      "crowd_murmur"
+     ],
+     "start_frame": 0,
+     "end_frame_exclusive": 238
+    },
+    {
+     "id": "SC02_SH02",
+     "camera": {
+      "near": "Ojha",
+      "framing": "medium",
+      "from": "front-right"
+     },
+     "actors": [
+      {
+       "id": "Ojha",
+       "pose": "point",
+       "mark": "nandu",
+       "face": "throne"
+      }
+     ],
+     "lines": [
+      {
+       "speaker": "Ojha",
+       "text": "बूढ़ी धन्नो गई। घाट पर मछुआरा रघु गया।",
+       "delivery": "counting on fingers, solemn",
+       "line_id": "SC02_SH02_L1",
+       "start_frame": 250,
+       "seconds": 2.636,
+       "end_frame_exclusive": 314,
+       "audio": null
+      },
+      {
+       "speaker": "Ojha",
+       "text": "और कल रात गोपाल नाविक की नाव डूब गई।",
+       "delivery": "a dramatic drop, letting it land",
+       "pause_after_s": 0.6,
+       "line_id": "SC02_SH02_L2",
+       "start_frame": 322,
+       "seconds": 2.455,
+       "end_frame_exclusive": 381,
+       "audio": null
+      }
+     ],
+     "sfx": [
+      "crowd_gasp"
+     ],
+     "start_frame": 238,
+     "end_frame_exclusive": 412
+    },
+    {
+     "id": "SC02_SH03",
+     "camera": {
+      "near": "Ojha",
+      "framing": "medium close",
+      "from": "front"
+     },
+     "actors": [
+      {
+       "id": "Ojha",
+       "pose": "gesture",
+       "mark": "nandu",
+       "face": "throne"
+      }
+     ],
+     "lines": [
+      {
+       "speaker": "Ojha",
+       "text": "भूत की नज़र घाट वाले घर पर है।",
+       "delivery": "low, certain, menacing",
+       "line_id": "SC02_SH03_L1",
+       "start_frame": 424,
+       "seconds": 2.0,
+       "end_frame_exclusive": 472,
+       "audio": null
+      },
+      {
+       "speaker": "Ojha",
+       "text": "अमावस से पहले वह घर ख़ाली होना चाहिए।",
+       "delivery": "firm, a verdict",
+       "line_id": "SC02_SH03_L2",
+       "start_frame": 480,
+       "seconds": 2.636,
+       "end_frame_exclusive": 544,
+       "audio": null
+      },
+      {
+       "speaker": "Ojha",
+       "text": "और हर घर शांति-यज्ञ के लिए एक सिक्का दे।",
+       "delivery": "smooth, almost kind, selling it",
+       "line_id": "SC02_SH03_L3",
+       "start_frame": 552,
+       "seconds": 2.727,
+       "end_frame_exclusive": 618,
+       "audio": null
+      }
+     ],
+     "start_frame": 412,
+     "end_frame_exclusive": 635
+    },
+    {
+     "id": "SC02_SH04",
+     "camera": {
+      "set_camera": "darbar_story"
+     },
+     "actors": [
+      {
+       "id": "Gopal",
+       "pose": "stand",
+       "mark": "nandu_hands",
+       "face": "throne"
+      },
+      {
+       "id": "Daughter",
+       "pose": "stand",
+       "mark": "daughter",
+       "face": "Gopal"
+      }
+     ],
+     "lines": [
+      {
+       "speaker": "Gopal",
+       "text": "महाराज, नाव मेरी रोटी है।",
+       "delivery": "pleading, holding back fear",
+       "line_id": "SC02_SH04_L1",
+       "start_frame": 647,
+       "seconds": 1.727,
+       "end_frame_exclusive": 689,
+       "audio": null
+      },
+      {
+       "speaker": "Gopal",
+       "text": "घाट मेरा घर है।",
+       "delivery": "quiet, breaking a little",
+       "line_id": "SC02_SH04_L2",
+       "start_frame": 697,
+       "seconds": 1.0,
+       "end_frame_exclusive": 721,
+       "audio": null
+      }
+     ],
+     "action": "Gopal steps forward. His niece Chunni (stand-in: Daughter) holds the corner of his kurta.",
+     "start_frame": 635,
+     "end_frame_exclusive": 738
+    },
+    {
+     "id": "SC02_SH05",
+     "camera": {
+      "near": "Clerk",
+      "framing": "medium",
+      "from": "front-left"
+     },
+     "actors": [
+      {
+       "id": "Clerk",
+       "pose": "stand",
+       "mark": "clerk_darbar",
+       "face": "throne"
+      }
+     ],
+     "lines": [
+      {
+       "speaker": "Clerk",
+       "text": "महाराज, लोग डरे हैं।",
+       "delivery": "a practical whisper",
+       "line_id": "SC02_SH05_L1",
+       "start_frame": 750,
+       "seconds": 1.364,
+       "end_frame_exclusive": 783,
+       "audio": null
+      },
+      {
+       "speaker": "Clerk",
+       "text": "एक परिवार चला जाए, तो सौ घर चैन से सोएँगे।",
+       "delivery": "reasonable, persuasive whisper",
+       "line_id": "SC02_SH05_L2",
+       "start_frame": 791,
+       "seconds": 2.818,
+       "end_frame_exclusive": 859,
+       "audio": null
+      }
+     ],
+     "start_frame": 738,
+     "end_frame_exclusive": 876
+    },
+    {
+     "id": "SC02_SH06",
+     "camera": {
+      "near": "Vikram",
+      "framing": "medium close",
+      "from": "front"
+     },
+     "actors": [
+      {
+       "id": "Vikram",
+       "pose": "read",
+       "mark": "throne",
+       "prop": "page_seal"
+      }
+     ],
+     "lines": [
+      {
+       "speaker": "Narrator",
+       "text": "एक पल को विक्रम को यह सस्ता सौदा लगा।",
+       "delivery": "quiet, honest",
+       "pause_after_s": 0.5,
+       "line_id": "SC02_SH06_L1",
+       "start_frame": 888,
+       "seconds": 2.545,
+       "end_frame_exclusive": 950,
+       "audio": null
+      },
+      {
+       "speaker": "Vikram",
+       "text": "तीन में से तीन... सुनने में बड़ी बात है।",
+       "delivery": "thoughtful, half convinced",
+       "line_id": "SC02_SH06_L2",
+       "start_frame": 969,
+       "seconds": 2.545,
+       "end_frame_exclusive": 1031,
+       "audio": null
+      },
+      {
+       "speaker": "Vikram",
+       "text": "पर मुहर लगाने से पहले मैं भूत से ख़ुद मिलूँगा।",
+       "delivery": "decisive, calm authority",
+       "line_id": "SC02_SH06_L3",
+       "start_frame": 1039,
+       "seconds": 3.273,
+       "end_frame_exclusive": 1118,
+       "audio": null
+      }
+     ],
+     "action": "Vikram sets the seal down.",
+     "start_frame": 876,
+     "end_frame_exclusive": 1135
+    },
+    {
+     "id": "SC02_SH07",
+     "camera": {
+      "near": "Ojha",
+      "framing": "medium close",
+      "from": "front-left"
+     },
+     "actors": [
+      {
+       "id": "Ojha",
+       "pose": "stand",
+       "mark": "nandu",
+       "face": "throne"
+      }
+     ],
+     "lines": [
+      {
+       "speaker": "Ojha",
+       "text": "भूत राजा से मिले, यह तो उसका सौभाग्य है, महाराज।",
+       "delivery": "a slow, confident smile in the voice",
+       "line_id": "SC02_SH07_L1",
+       "start_frame": 1147,
+       "seconds": 3.273,
+       "end_frame_exclusive": 1226,
+       "audio": null
+      },
+      {
+       "speaker": "Ojha",
+       "text": "बस लौटकर बताइएगा, उसने क्या कहा।",
+       "delivery": "silky, a little mocking",
+       "line_id": "SC02_SH07_L2",
+       "start_frame": 1234,
+       "seconds": 2.273,
+       "end_frame_exclusive": 1289,
+       "audio": null
+      }
+     ],
+     "start_frame": 1135,
+     "end_frame_exclusive": 1306
+    }
+   ],
+   "total_frames": 1306
+  },
+  {
+   "id": "SC03",
+   "title": "भूत नहीं, बेरोज़गार",
+   "set": "Smashan",
+   "time": "night",
+   "music": "bk_sc03_betal",
+   "mood": "the king meets the 'ghost': banter, a riddle, the first mistake and the ledger",
+   "shots": [
+    {
+     "id": "SC03_SH01",
+     "camera": {
+      "set_camera": "CAM | Cloth and heels from the path"
+     },
+     "actors": [
+      {
+       "id": "Vikram",
+       "pose": "stand",
+       "mark": "cloth",
+       "face": "trunk"
+      }
+     ],
+     "lines": [
+      {
+       "speaker": "Vikram",
+       "text": "नीचे उतरो।",
+       "delivery": "firm, unafraid",
+       "line_id": "SC03_SH01_L1",
+       "start_frame": 12,
+       "seconds": 1.0,
+       "end_frame_exclusive": 36,
+       "audio": null
+      },
+      {
+       "speaker": "Betal",
+       "text": "उतर तो जाऊँ...",
+       "delivery": "lazy, amused, from above",
+       "pause_after_s": 0.3,
+       "line_id": "SC03_SH01_L2",
+       "start_frame": 44,
+       "seconds": 1.0,
+       "end_frame_exclusive": 68,
+       "audio": null
+      },
+      {
+       "speaker": "Betal",
+       "text": "पर दायाँ टखना कहता है, आज वह छुट्टी पर है।",
+       "delivery": "deadpan joke",
+       "line_id": "SC03_SH01_L3",
+       "start_frame": 84,
+       "seconds": 2.818,
+       "end_frame_exclusive": 152,
+       "audio": null
+      }
+     ],
+     "sfx": [
+      "night_wind"
+     ],
+     "start_frame": 0,
+     "end_frame_exclusive": 169
+    },
+    {
+     "id": "SC03_SH02",
+     "camera": {
+      "set_camera": "CAM | Banyan, branch and chabutra"
+     },
+     "actors": [
+      {
+       "id": "Vikram",
+       "pose": "climb",
+       "mark": "heels"
+      },
+      {
+       "id": "Betal",
+       "pose": "sit",
+       "mark": "heels",
+       "state": "ankle_swollen",
+       "prop": "potli",
+       "face": "Vikram"
+      }
+     ],
+     "lines": [
+      {
+       "speaker": "Vikram",
+       "text": "श्याम मुंशी?",
+       "delivery": "surprised, recognising him",
+       "line_id": "SC03_SH02_L1",
+       "start_frame": 181,
+       "seconds": 1.0,
+       "end_frame_exclusive": 205,
+       "audio": null
+      },
+      {
+       "speaker": "Betal",
+       "text": "अब लोग बेताल कहते हैं।",
+       "delivery": "dry, unbothered",
+       "line_id": "SC03_SH02_L2",
+       "start_frame": 213,
+       "seconds": 1.545,
+       "end_frame_exclusive": 251,
+       "audio": null
+      },
+      {
+       "speaker": "Betal",
+       "text": "आपने ही तीन महीने पहले दफ़्तर से निकाला था।",
+       "delivery": "pointed, a little cheeky",
+       "line_id": "SC03_SH02_L3",
+       "start_frame": 259,
+       "seconds": 3.091,
+       "end_frame_exclusive": 334,
+       "audio": null
+      },
+      {
+       "speaker": "Betal",
+       "text": "यहाँ कोई उधार माँगने नहीं आता।",
+       "delivery": "satisfied, a punchline",
+       "line_id": "SC03_SH02_L4",
+       "start_frame": 341,
+       "seconds": 2.182,
+       "end_frame_exclusive": 394,
+       "audio": null
+      }
+     ],
+     "start_frame": 169,
+     "end_frame_exclusive": 411
+    },
+    {
+     "id": "SC03_SH03",
+     "camera": {
+      "near": "Betal",
+      "framing": "medium close",
+      "from": "front"
+     },
+     "actors": [
+      {
+       "id": "Betal",
+       "pose": "sit",
+       "mark": "heels",
+       "state": "ankle_swollen",
+       "face": "camera"
+      }
+     ],
+     "lines": [
+      {
+       "speaker": "Vikram",
+       "text": "तो भूत की आवाज़ तुम्हारी है?",
+       "delivery": "suspicious, testing",
+       "line_id": "SC03_SH03_L1",
+       "start_frame": 423,
+       "seconds": 2.0,
+       "end_frame_exclusive": 471,
+       "audio": null
+      },
+      {
+       "speaker": "Betal",
+       "text": "मेरी आवाज़ इतनी डरावनी होती, महाराज...",
+       "delivery": "mock-offended",
+       "pause_after_s": 0.2,
+       "line_id": "SC03_SH03_L2",
+       "start_frame": 479,
+       "seconds": 2.636,
+       "end_frame_exclusive": 543,
+       "audio": null
+      },
+      {
+       "speaker": "Betal",
+       "text": "तो दफ़्तर में कोई मुझसे हिसाब न माँगता।",
+       "delivery": "dry punchline",
+       "line_id": "SC03_SH03_L3",
+       "start_frame": 556,
+       "seconds": 2.818,
+       "end_frame_exclusive": 624,
+       "audio": null
+      },
+      {
+       "speaker": "Betal",
+       "text": "आवाज़ नीचे खोखल से आती है। मैं ऊपर से सुनता हूँ।",
+       "delivery": "matter-of-fact, pointing down",
+       "line_id": "SC03_SH03_L4",
+       "start_frame": 632,
+       "seconds": 3.273,
+       "end_frame_exclusive": 711,
+       "audio": null
+      }
+     ],
+     "start_frame": 411,
+     "end_frame_exclusive": 728
+    },
+    {
+     "id": "SC03_SH04",
+     "camera": {
+      "near": "Betal",
+      "framing": "medium",
+      "from": "front-right"
+     },
+     "actors": [
+      {
+       "id": "Betal",
+       "pose": "offer_page",
+       "mark": "heels",
+       "state": "ankle_swollen",
+       "face": "Vikram"
+      }
+     ],
+     "lines": [
+      {
+       "speaker": "Vikram",
+       "text": "किसकी है?",
+       "delivery": "quick, eager",
+       "line_id": "SC03_SH04_L1",
+       "start_frame": 740,
+       "seconds": 1.0,
+       "end_frame_exclusive": 764,
+       "audio": null
+      },
+      {
+       "speaker": "Betal",
+       "text": "यह मैं बता दूँ, तो आप मानेंगे या जाँचेंगे?",
+       "delivery": "sly, a teacher's trap",
+       "line_id": "SC03_SH04_L2",
+       "start_frame": 772,
+       "seconds": 2.909,
+       "end_frame_exclusive": 842,
+       "audio": null
+      },
+      {
+       "speaker": "Betal",
+       "text": "एक सौदा करते हैं।",
+       "delivery": "playful, leaning in",
+       "line_id": "SC03_SH04_L3",
+       "start_frame": 851,
+       "seconds": 1.182,
+       "end_frame_exclusive": 880,
+       "audio": null
+      },
+      {
+       "speaker": "Betal",
+       "text": "मुझे पीठ पर उठाइए। घोड़े तक मैं एक सवाल पूछूँगा।",
+       "delivery": "setting the rules, enjoying it",
+       "line_id": "SC03_SH04_L4",
+       "start_frame": 887,
+       "seconds": 3.364,
+       "end_frame_exclusive": 968,
+       "audio": null
+      },
+      {
+       "speaker": "Betal",
+       "text": "जवाब डरे हुए आदमी जैसा हुआ, तो मैं वापस पेड़ पर।",
+       "delivery": "light warning",
+       "line_id": "SC03_SH04_L5",
+       "start_frame": 977,
+       "seconds": 3.273,
+       "end_frame_exclusive": 1056,
+       "audio": null
+      },
+      {
+       "speaker": "Betal",
+       "text": "जाँचने वाले जैसा हुआ, तो मैं आपके दरबार चलूँगा।",
+       "delivery": "a promise, with a smile",
+       "line_id": "SC03_SH04_L6",
+       "start_frame": 1063,
+       "seconds": 3.364,
+       "end_frame_exclusive": 1144,
+       "audio": null
+      }
+     ],
+     "start_frame": 728,
+     "end_frame_exclusive": 1161
+    },
+    {
+     "id": "SC03_SH05",
+     "camera": {
+      "near": "Vikram",
+      "framing": "medium close",
+      "from": "front-left"
+     },
+     "actors": [
+      {
+       "id": "Vikram",
+       "pose": "stand_listen",
+       "mark": "heels",
+       "face": "Betal"
+      }
+     ],
+     "lines": [
+      {
+       "speaker": "Vikram",
+       "text": "और अगर मैं जानकर भी चुप रहूँ?",
+       "delivery": "half joking, curious",
+       "line_id": "SC03_SH05_L1",
+       "start_frame": 1173,
+       "seconds": 2.0,
+       "end_frame_exclusive": 1221,
+       "audio": null
+      },
+      {
+       "speaker": "Betal",
+       "text": "तो सिर के टुकड़े नहीं होंगे, राजा।",
+       "delivery": "slow, serious for once",
+       "pause_after_s": 0.3,
+       "line_id": "SC03_SH05_L2",
+       "start_frame": 1229,
+       "seconds": 2.364,
+       "end_frame_exclusive": 1286,
+       "audio": null
+      },
+      {
+       "speaker": "Betal",
+       "text": "किसी और के घर के होंगे।",
+       "delivery": "quiet, it lands",
+       "line_id": "SC03_SH05_L3",
+       "start_frame": 1302,
+       "seconds": 1.545,
+       "end_frame_exclusive": 1340,
+       "audio": null
+      }
+     ],
+     "start_frame": 1161,
+     "end_frame_exclusive": 1356
+    },
+    {
+     "id": "SC03_SH06",
+     "camera": {
+      "near": "Vikram",
+      "framing": "medium wide",
+      "from": "front",
+      "follow": true
+     },
+     "actors": [
+      {
+       "id": "Vikram",
+       "pose": "carry",
+       "mark": "carry",
+       "face": "horse",
+       "move_to": {
+        "mark": "horse",
+        "fraction": 0.2
+       }
+      },
+      {
+       "id": "Betal",
+       "pose": "carried",
+       "attach": "Vikram",
+       "state": "ankle_swollen"
+      }
+     ],
+     "lines": [
+      {
+       "speaker": "Betal",
+       "text": "ओझा ने तीन मौतें बताईं, और तीनों हुईं।",
+       "delivery": "a riddle, measured, inviting",
+       "line_id": "SC03_SH06_L1",
+       "start_frame": 1368,
+       "seconds": 2.636,
+       "end_frame_exclusive": 1432,
+       "audio": null
+      },
+      {
+       "speaker": "Betal",
+       "text": "क्या यह साबित करता है कि भूत भविष्य जानता है?",
+       "delivery": "a riddle, the question hanging",
+       "line_id": "SC03_SH06_L2",
+       "start_frame": 1440,
+       "seconds": 3.182,
+       "end_frame_exclusive": 1517,
+       "audio": null
+      },
+      {
+       "speaker": "Vikram",
+       "text": "तीन में से तीन... यह संयोग नहीं हो सकता।",
+       "delivery": "too quick, confident",
+       "line_id": "SC03_SH06_L3",
+       "start_frame": 1524,
+       "seconds": 2.545,
+       "end_frame_exclusive": 1586,
+       "audio": null
+      }
+     ],
+     "sfx": [
+      "footsteps_gravel"
+     ],
+     "start_frame": 1356,
+     "end_frame_exclusive": 1603
+    },
+    {
+     "id": "SC03_SH07",
+     "camera": {
+      "set_camera": "CAM | Banyan, branch and chabutra"
+     },
+     "actors": [
+      {
+       "id": "Vikram",
+       "pose": "stand",
+       "mark": "carry",
+       "face": "Betal"
+      },
+      {
+       "id": "Betal",
+       "pose": "walk",
+       "mark": "carry",
+       "state": "ankle_swollen",
+       "move_to": {
+        "mark": "trunk",
+        "fraction": 0.6
+       }
+      }
+     ],
+     "lines": [
+      {
+       "speaker": "Betal",
+       "text": "ग़लत सवाल का सही जवाब, महाराज!",
+       "delivery": "gleeful, sing-song, hopping away",
+       "pause_after_s": 0.5,
+       "line_id": "SC03_SH07_L1",
+       "start_frame": 1615,
+       "seconds": 2.091,
+       "end_frame_exclusive": 1666,
+       "audio": null
+      }
+     ],
+     "hold_s": 3.0,
+     "sfx": [
+      "hop_steps"
+     ],
+     "action": "Betal slides off and hops on one foot back towards the banyan.",
+     "start_frame": 1603,
+     "end_frame_exclusive": 1694
+    },
+    {
+     "id": "SC03_SH08",
+     "camera": {
+      "near": "Vikram",
+      "framing": "medium close",
+      "from": "front"
+     },
+     "actors": [
+      {
+       "id": "Vikram",
+       "pose": "stand_listen",
+       "mark": "trunk",
+       "face": "Betal"
+      }
+     ],
+     "lines": [
+      {
+       "speaker": "Vikram",
+       "text": "तीन में से तीन...",
+       "delivery": "slowly, to himself",
+       "pause_after_s": 0.4,
+       "line_id": "SC03_SH08_L1",
+       "start_frame": 1706,
+       "seconds": 1.0,
+       "end_frame_exclusive": 1730,
+       "audio": null
+      },
+      {
+       "speaker": "Vikram",
+       "text": "तीन किसमें से?",
+       "delivery": "realising, sharper",
+       "line_id": "SC03_SH08_L2",
+       "start_frame": 1748,
+       "seconds": 1.0,
+       "end_frame_exclusive": 1772,
+       "audio": null
+      },
+      {
+       "speaker": "Vikram",
+       "text": "मैंने बस वे तीन सुनीं, जो सच निकलीं।",
+       "delivery": "working it out aloud",
+       "line_id": "SC03_SH08_L3",
+       "start_frame": 1780,
+       "seconds": 2.455,
+       "end_frame_exclusive": 1839,
+       "audio": null
+      },
+      {
+       "speaker": "Vikram",
+       "text": "जो ग़लत निकलीं, उन्हें किसी ने गिना ही नहीं।",
+       "delivery": "a small discovery, energised",
+       "line_id": "SC03_SH08_L4",
+       "start_frame": 1848,
+       "seconds": 3.091,
+       "end_frame_exclusive": 1923,
+       "audio": null
+      }
+     ],
+     "start_frame": 1694,
+     "end_frame_exclusive": 1939
+    },
+    {
+     "id": "SC03_SH09",
+     "camera": {
+      "near": "Betal",
+      "framing": "medium",
+      "from": "front-right"
+     },
+     "actors": [
+      {
+       "id": "Betal",
+       "pose": "offer_page",
+       "mark": "chabutra",
+       "state": "ankle_swollen",
+       "prop": "ledger",
+       "face": "Vikram"
+      }
+     ],
+     "lines": [
+      {
+       "speaker": "Betal",
+       "text": "पुरानी आदत है, महाराज।",
+       "delivery": "pleased, modest-proud",
+       "line_id": "SC03_SH09_L1",
+       "start_frame": 1951,
+       "seconds": 1.545,
+       "end_frame_exclusive": 1989,
+       "audio": null
+      },
+      {
+       "speaker": "Betal",
+       "text": "मुंशी को निकाल दो, गिनती नहीं निकलती।",
+       "delivery": "punchline, dry",
+       "line_id": "SC03_SH09_L2",
+       "start_frame": 1996,
+       "seconds": 2.636,
+       "end_frame_exclusive": 2060,
+       "audio": null
+      },
+      {
+       "speaker": "Betal",
+       "text": "खोखल से जितनी बातें बोली गईं, सब यहाँ लिखी हैं।",
+       "delivery": "proud of his ledger",
+       "line_id": "SC03_SH09_L3",
+       "start_frame": 2068,
+       "seconds": 3.273,
+       "end_frame_exclusive": 2147,
+       "audio": null
+      },
+      {
+       "speaker": "Vikram",
+       "text": "कितनी?",
+       "delivery": "eager",
+       "line_id": "SC03_SH09_L4",
+       "start_frame": 2155,
+       "seconds": 1.0,
+       "end_frame_exclusive": 2179,
+       "audio": null
+      },
+      {
+       "speaker": "Betal",
+       "text": "इकतालीस।",
+       "delivery": "a beat, then the number, enjoying it",
+       "pause_after_s": 0.5,
+       "line_id": "SC03_SH09_L5",
+       "start_frame": 2188,
+       "seconds": 1.0,
+       "end_frame_exclusive": 2212,
+       "audio": null
+      },
+      {
+       "speaker": "Vikram",
+       "text": "तो इकतालीस में से तीन।",
+       "delivery": "slow, it clicks",
+       "line_id": "SC03_SH09_L6",
+       "start_frame": 2232,
+       "seconds": 1.545,
+       "end_frame_exclusive": 2270,
+       "audio": null
+      }
+     ],
+     "start_frame": 1939,
+     "end_frame_exclusive": 2286
+    },
+    {
+     "id": "SC03_SH10",
+     "camera": {
+      "near": "Betal",
+      "framing": "medium close",
+      "from": "front"
+     },
+     "actors": [
+      {
+       "id": "Betal",
+       "pose": "sit",
+       "mark": "chabutra",
+       "state": "ankle_swollen",
+       "prop": "ledger",
+       "face": "Vikram"
+      }
+     ],
+     "lines": [
+      {
+       "speaker": "Betal",
+       "text": "और एक बात, राजा।",
+       "delivery": "a teacher adding the real lesson",
+       "line_id": "SC03_SH10_L1",
+       "start_frame": 2298,
+       "seconds": 1.0,
+       "end_frame_exclusive": 2322,
+       "audio": null
+      },
+      {
+       "speaker": "Betal",
+       "text": "जो बात पहले लिखी गई हो, वही भविष्यवाणी है।",
+       "delivery": "clear, deliberate",
+       "line_id": "SC03_SH10_L2",
+       "start_frame": 2330,
+       "seconds": 2.909,
+       "end_frame_exclusive": 2400,
+       "audio": null
+      },
+      {
+       "speaker": "Betal",
+       "text": "जो बाद में सुनाई जाए, वह कहानी है।",
+       "delivery": "light, a neat ending",
+       "line_id": "SC03_SH10_L3",
+       "start_frame": 2409,
+       "seconds": 2.273,
+       "end_frame_exclusive": 2464,
+       "audio": null
+      },
+      {
+       "speaker": "Betal",
+       "text": "नाव वाली बात याद है? डूबेगी नहीं, डूब चुकी है।",
+       "delivery": "sly, quoting the ghost",
+       "line_id": "SC03_SH10_L4",
+       "start_frame": 2472,
+       "seconds": 3.091,
+       "end_frame_exclusive": 2547,
+       "audio": null
+      },
+      {
+       "speaker": "Betal",
+       "text": "भूत भविष्य बताता है, या ख़बर?",
+       "delivery": "a pointed tease",
+       "line_id": "SC03_SH10_L5",
+       "start_frame": 2554,
+       "seconds": 2.0,
+       "end_frame_exclusive": 2602,
+       "audio": null
+      }
+     ],
+     "start_frame": 2286,
+     "end_frame_exclusive": 2619
+    },
+    {
+     "id": "SC03_SH11",
+     "camera": {
+      "set_camera": "CAM | Heels close"
+     },
+     "actors": [
+      {
+       "id": "Vikram",
+       "pose": "reach_up",
+       "mark": "trunk",
+       "face": "trunk"
+      }
+     ],
+     "lines": [
+      {
+       "speaker": "Narrator",
+       "text": "खोखल के मुँह पर सरसों के तेल की ताज़ा चिकनाई थी।",
+       "delivery": "quiet, noticing, a clue",
+       "line_id": "SC03_SH11_L1",
+       "start_frame": 2631,
+       "seconds": 3.364,
+       "end_frame_exclusive": 2712,
+       "audio": null
+      },
+      {
+       "speaker": "Narrator",
+       "text": "और छाल में लाल धागे का एक टूटा टुकड़ा अटका था।",
+       "delivery": "quiet, a clue, slow",
+       "line_id": "SC03_SH11_L2",
+       "start_frame": 2720,
+       "seconds": 3.182,
+       "end_frame_exclusive": 2797,
+       "audio": null
+      }
+     ],
+     "hold_s": 2.5,
+     "action": "Close on the hollow: oil sheen, a broken red thread caught in the bark.",
+     "start_frame": 2619,
+     "end_frame_exclusive": 2814
+    },
+    {
+     "id": "SC03_SH12",
+     "camera": {
+      "near": "Vikram",
+      "framing": "close",
+      "from": "front"
+     },
+     "actors": [
+      {
+       "id": "Vikram",
+       "pose": "stand_listen",
+       "mark": "trunk",
+       "face": "camera"
+      }
+     ],
+     "lines": [
+      {
+       "speaker": "Narrator",
+       "text": "रुकिए — आप क्या कहेंगे?",
+       "delivery": "rukiye: a direct, quiet question to the audience, unhurried",
+       "pause_after_s": 0.6,
+       "line_id": "SC03_SH12_L1",
+       "start_frame": 2826,
+       "seconds": 1.545,
+       "end_frame_exclusive": 2864,
+       "audio": null
+      },
+      {
+       "speaker": "Narrator",
+       "text": "इकतालीस में से तीन सच निकलें, तो भूत जानता है या नहीं?",
+       "delivery": "rukiye: a direct, quiet question to the audience, unhurried",
+       "pause_after_s": 2.5,
+       "line_id": "SC03_SH12_L2",
+       "start_frame": 2886,
+       "seconds": 3.727,
+       "end_frame_exclusive": 2976,
+       "audio": null
+      }
+     ],
+     "hold_s": 4.0,
+     "action": "Audience challenge: a held beat before the investigation.",
+     "start_frame": 2814,
+     "end_frame_exclusive": 3053
+    }
+   ],
+   "total_frames": 3053
+  },
+  {
+   "id": "SC04",
+   "title": "चूकों की गिनती",
+   "set": "Town",
+   "time": "day",
+   "music": "bk_sc04_count",
+   "mood": "brisk comic investigation montage, then a hard clue at the ghat",
+   "shots": [
+    {
+     "id": "SC04_SH01",
+     "camera": {
+      "set_camera": "CAM | Cattle place"
+     },
+     "actors": [
+      {
+       "id": "Vikram",
+       "pose": "stand",
+       "mark": "cattle_place",
+       "offset": [
+        1.2,
+        -1.0,
+        0
+       ],
+       "face": "Halwai"
+      },
+      {
+       "id": "Clerk",
+       "pose": "write",
+       "mark": "cattle_place",
+       "offset": [
+        2.0,
+        -1.4,
+        0
+       ]
+      },
+      {
+       "id": "Betal",
+       "pose": "sit",
+       "mark": "cattle_place",
+       "offset": [
+        0.4,
+        -1.8,
+        0
+       ],
+       "state": "ankle_wrapped",
+       "prop": "ledger"
+      },
+      {
+       "id": "Halwai",
+       "pose": "stand",
+       "mark": "cattle_place",
+       "face": "Betal"
+      }
+     ],
+     "lines": [
+      {
+       "speaker": "Narrator",
+       "text": "अगले दिन राजा पैदल चला। बेताल राजा के घोड़े पर।",
+       "delivery": "amused storyteller, a light joke",
+       "line_id": "SC04_SH01_L1",
+       "start_frame": 12,
+       "seconds": 3.273,
+       "end_frame_exclusive": 91,
+       "audio": null
+      },
+      {
+       "speaker": "Betal",
+       "text": "हलवाई की भैंस लक्ष्मी तीसरे दिन मर जाएगी।",
+       "delivery": "reading aloud from the ledger, official tone",
+       "line_id": "SC04_SH01_L2",
+       "start_frame": 99,
+       "seconds": 3.0,
+       "end_frame_exclusive": 171,
+       "audio": null
+      },
+      {
+       "speaker": "Halwai",
+       "text": "महाराज, लक्ष्मी तो मेरी जलेबियाँ खा रही है।",
+       "delivery": "indignant, comic",
+       "pause_after_s": 0.3,
+       "line_id": "SC04_SH01_L3",
+       "start_frame": 179,
+       "seconds": 3.091,
+       "end_frame_exclusive": 254,
+       "audio": null
+      },
+      {
+       "speaker": "Clerk",
+       "text": "ग़लत।",
+       "delivery": "dry, writing it down",
+       "line_id": "SC04_SH01_L4",
+       "start_frame": 269,
+       "seconds": 1.0,
+       "end_frame_exclusive": 293,
+       "audio": null
+      }
+     ],
+     "sfx": [
+      "buffalo_moo"
+     ],
+     "action": "The buffalo (offscreen in blockout) munches jalebis.",
+     "start_frame": 0,
+     "end_frame_exclusive": 310
+    },
+    {
+     "id": "SC04_SH02",
+     "camera": {
+      "set_camera": "CAM | Lane A looking west"
+     },
+     "actors": [
+      {
+       "id": "Vikram",
+       "pose": "stand",
+       "mark": "refuge_floor",
+       "face": "Clerk"
+      },
+      {
+       "id": "Clerk",
+       "pose": "write",
+       "mark": "refuge_floor",
+       "offset": [
+        0.8,
+        0.2,
+        0
+       ]
+      },
+      {
+       "id": "Betal",
+       "pose": "sit",
+       "mark": "refuge_floor",
+       "offset": [
+        -0.9,
+        0.4,
+        0
+       ],
+       "state": "ankle_wrapped",
+       "prop": "ledger"
+      }
+     ],
+     "lines": [
+      {
+       "speaker": "Betal",
+       "text": "पंसारी के घर बिना बादल बारिश होगी।",
+       "delivery": "reading, deadpan",
+       "line_id": "SC04_SH02_L1",
+       "start_frame": 322,
+       "seconds": 2.455,
+       "end_frame_exclusive": 381,
+       "audio": null
+      },
+      {
+       "speaker": "Clerk",
+       "text": "आँगन सूखा है, महाराज। ग़लत।",
+       "delivery": "dry",
+       "line_id": "SC04_SH02_L2",
+       "start_frame": 389,
+       "seconds": 1.818,
+       "end_frame_exclusive": 433,
+       "audio": null
+      },
+      {
+       "speaker": "Betal",
+       "text": "मंडी में आग लगेगी।",
+       "delivery": "reading, deadpan",
+       "line_id": "SC04_SH02_L3",
+       "start_frame": 441,
+       "seconds": 1.273,
+       "end_frame_exclusive": 472,
+       "audio": null
+      },
+      {
+       "speaker": "Clerk",
+       "text": "कोई आग नहीं लगी। ग़लत।",
+       "delivery": "dry, a little bored now",
+       "line_id": "SC04_SH02_L4",
+       "start_frame": 480,
+       "seconds": 1.455,
+       "end_frame_exclusive": 515,
+       "audio": null
+      }
+     ],
+     "action": "Montage: door to door through the lower town.",
+     "start_frame": 310,
+     "end_frame_exclusive": 532
+    },
+    {
+     "id": "SC04_SH03",
+     "camera": {
+      "near": "Clerk",
+      "framing": "medium",
+      "from": "front-right"
+     },
+     "actors": [
+      {
+       "id": "Clerk",
+       "pose": "read",
+       "mark": "refuge_floor",
+       "prop": "ledger",
+       "face": "Vikram"
+      }
+     ],
+     "lines": [
+      {
+       "speaker": "Clerk",
+       "text": "इकतालीस में से अड़तीस ग़लत, महाराज।",
+       "delivery": "summing up, surprised himself",
+       "line_id": "SC04_SH03_L1",
+       "start_frame": 544,
+       "seconds": 2.545,
+       "end_frame_exclusive": 606,
+       "audio": null
+      },
+      {
+       "speaker": "Clerk",
+       "text": "तीन सही।",
+       "delivery": "plain",
+       "line_id": "SC04_SH03_L2",
+       "start_frame": 613,
+       "seconds": 1.0,
+       "end_frame_exclusive": 637,
+       "audio": null
+      }
+     ],
+     "start_frame": 532,
+     "end_frame_exclusive": 655
+    },
+    {
+     "id": "SC04_SH04",
+     "camera": {
+      "near": "Vikram",
+      "framing": "medium close",
+      "from": "front-left"
+     },
+     "actors": [
+      {
+       "id": "Vikram",
+       "pose": "stand_listen",
+       "mark": "refuge_floor",
+       "face": "Clerk"
+      }
+     ],
+     "lines": [
+      {
+       "speaker": "Vikram",
+       "text": "अब दूसरा सवाल।",
+       "delivery": "focused, methodical",
+       "line_id": "SC04_SH04_L1",
+       "start_frame": 667,
+       "seconds": 1.0,
+       "end_frame_exclusive": 691,
+       "audio": null
+      },
+      {
+       "speaker": "Vikram",
+       "text": "कोई भूत कुछ न कहता, तो एक महीने में बस्ती में आम तौर पर कितने लोग मरते हैं?",
+       "delivery": "careful, precise question",
+       "line_id": "SC04_SH04_L2",
+       "start_frame": 699,
+       "seconds": 5.091,
+       "end_frame_exclusive": 822,
+       "audio": null
+      },
+      {
+       "speaker": "Clerk",
+       "text": "पाँच-छह, महाराज। बरसात में घाट पर एक-दो ज़्यादा।",
+       "delivery": "reading from the register",
+       "line_id": "SC04_SH04_L3",
+       "start_frame": 830,
+       "seconds": 3.273,
+       "end_frame_exclusive": 909,
+       "audio": null
+      },
+      {
+       "speaker": "Vikram",
+       "text": "धन्नो कितने बरस की थी?",
+       "delivery": "quick follow-up",
+       "line_id": "SC04_SH04_L4",
+       "start_frame": 917,
+       "seconds": 1.545,
+       "end_frame_exclusive": 955,
+       "audio": null
+      },
+      {
+       "speaker": "Clerk",
+       "text": "नब्बे की। छह महीने से खाट पर थी।",
+       "delivery": "plain fact",
+       "line_id": "SC04_SH04_L5",
+       "start_frame": 962,
+       "seconds": 2.091,
+       "end_frame_exclusive": 1013,
+       "audio": null
+      },
+      {
+       "speaker": "Vikram",
+       "text": "और रघु बाढ़ के दिनों में नदी पर था।",
+       "delivery": "connecting it",
+       "line_id": "SC04_SH04_L6",
+       "start_frame": 1021,
+       "seconds": 2.364,
+       "end_frame_exclusive": 1078,
+       "audio": null
+      },
+      {
+       "speaker": "Vikram",
+       "text": "जो बात होनी ही थी, उसे पहले से कह देना भविष्य जानना नहीं है।",
+       "delivery": "calm conclusion, a small smile",
+       "line_id": "SC04_SH04_L7",
+       "start_frame": 1086,
+       "seconds": 4.091,
+       "end_frame_exclusive": 1185,
+       "audio": null
+      }
+     ],
+     "start_frame": 655,
+     "end_frame_exclusive": 1202
+    },
+    {
+     "id": "SC04_SH05",
+     "camera": {
+      "set_camera": "CAM | Halwai roof eye to the ghat"
+     },
+     "actors": [
+      {
+       "id": "Vikram",
+       "pose": "stand",
+       "mark": "ghat_top",
+       "face": "Gopal"
+      },
+      {
+       "id": "Gopal",
+       "pose": "kneel",
+       "mark": "ghat_top",
+       "offset": [
+        1.0,
+        -0.8,
+        0
+       ]
+      },
+      {
+       "id": "Daughter",
+       "pose": "sit_ground",
+       "mark": "ghat_top",
+       "offset": [
+        1.8,
+        -1.0,
+        0
+       ]
+      },
+      {
+       "id": "Betal",
+       "pose": "sit",
+       "mark": "ghat_top",
+       "offset": [
+        -1.0,
+        0.5,
+        0
+       ],
+       "state": "ankle_wrapped"
+      }
+     ],
+     "lines": [
+      {
+       "speaker": "Betal",
+       "text": "और तीसरी?",
+       "delivery": "pointed, curious",
+       "line_id": "SC04_SH05_L1",
+       "start_frame": 1214,
+       "seconds": 1.0,
+       "end_frame_exclusive": 1238,
+       "audio": null
+      }
+     ],
+     "hold_s": 3.0,
+     "sfx": [
+      "river_lap"
+     ],
+     "action": "Gopal's boat lies half in the water; Chunni scoops water out with her hand.",
+     "start_frame": 1202,
+     "end_frame_exclusive": 1274
+    },
+    {
+     "id": "SC04_SH06",
+     "camera": {
+      "near": "Gopal",
+      "framing": "medium",
+      "from": "front"
+     },
+     "actors": [
+      {
+       "id": "Gopal",
+       "pose": "kneel",
+       "mark": "ghat_top",
+       "prop": "cut_plank",
+       "face": "Vikram"
+      }
+     ],
+     "lines": [
+      {
+       "speaker": "Gopal",
+       "text": "सड़न टेढ़ी चलती है, महाराज।",
+       "delivery": "slow, a craftsman's certainty",
+       "line_id": "SC04_SH06_L1",
+       "start_frame": 1286,
+       "seconds": 1.909,
+       "end_frame_exclusive": 1332,
+       "audio": null
+      },
+      {
+       "speaker": "Gopal",
+       "text": "यह आरी से कटा है।",
+       "delivery": "low, angry",
+       "line_id": "SC04_SH06_L2",
+       "start_frame": 1340,
+       "seconds": 1.091,
+       "end_frame_exclusive": 1367,
+       "audio": null
+      }
+     ],
+     "action": "The upturned hull: a long, straight cut with clean edges.",
+     "start_frame": 1274,
+     "end_frame_exclusive": 1384
+    },
+    {
+     "id": "SC04_SH07",
+     "camera": {
+      "near": "Vikram",
+      "framing": "medium close",
+      "from": "front"
+     },
+     "actors": [
+      {
+       "id": "Vikram",
+       "pose": "stand_listen",
+       "mark": "ghat_top",
+       "face": "Gopal"
+      }
+     ],
+     "lines": [
+      {
+       "speaker": "Vikram",
+       "text": "अगर भूत सच में भविष्य जानता...",
+       "delivery": "slow, piecing it together",
+       "pause_after_s": 0.3,
+       "line_id": "SC04_SH07_L1",
+       "start_frame": 1396,
+       "seconds": 2.0,
+       "end_frame_exclusive": 1444,
+       "audio": null
+      },
+      {
+       "speaker": "Vikram",
+       "text": "तो उसे नाव काटनी नहीं पड़ती।",
+       "delivery": "quiet, cold certainty",
+       "line_id": "SC04_SH07_L2",
+       "start_frame": 1460,
+       "seconds": 2.0,
+       "end_frame_exclusive": 1508,
+       "audio": null
+      },
+      {
+       "speaker": "Betal",
+       "text": "और घाट वाला घर ख़ाली हुआ, तो घाट की उतराई किसकी होगी?",
+       "delivery": "sly, following the money",
+       "line_id": "SC04_SH07_L3",
+       "start_frame": 1516,
+       "seconds": 3.636,
+       "end_frame_exclusive": 1604,
+       "audio": null
+      },
+      {
+       "speaker": "Clerk",
+       "text": "ओझा का साला इसी घाट पर दूसरी नाव चलाता है, महाराज।",
+       "delivery": "matter-of-fact, then realising",
+       "line_id": "SC04_SH07_L4",
+       "start_frame": 1612,
+       "seconds": 3.455,
+       "end_frame_exclusive": 1695,
+       "audio": null
+      }
+     ],
+     "start_frame": 1384,
+     "end_frame_exclusive": 1712
+    }
+   ],
+   "total_frames": 1712
+  },
+  {
+   "id": "SC05",
+   "title": "परीक्षा",
+   "set": "Palace",
+   "time": "evening",
+   "music": "bk_sc05_test",
+   "mood": "public test; tension breaks into laughter; justice",
+   "shots": [
+    {
+     "id": "SC05_SH01",
+     "camera": {
+      "set_camera": "darbar_wide"
+     },
+     "actors": [
+      {
+       "id": "Vikram",
+       "pose": "sit",
+       "mark": "throne"
+      },
+      {
+       "id": "Ojha",
+       "pose": "gesture",
+       "mark": "nandu",
+       "face": "throne"
+      },
+      {
+       "id": "Chela",
+       "pose": "stand",
+       "mark": "nandu",
+       "offset": [
+        -1.2,
+        0.6,
+        0
+       ],
+       "face": "Ojha"
+      },
+      {
+       "id": "Gopal",
+       "pose": "stand",
+       "mark": "daughter",
+       "offset": [
+        1.0,
+        0,
+        0
+       ],
+       "face": "throne"
+      },
+      {
+       "id": "Daughter",
+       "pose": "stand",
+       "mark": "daughter",
+       "face": "Gopal"
+      },
+      {
+       "id": "Clerk",
+       "pose": "write",
+       "mark": "clerk_darbar"
+      },
+      {
+       "id": "Crowd",
+       "pose": "stand",
+       "mark": "darbar"
+      }
+     ],
+     "lines": [
+      {
+       "speaker": "Narrator",
+       "text": "अमावस की शाम, दरबार में यज्ञ की वेदी सजी थी।",
+       "delivery": "steady, building tension",
+       "line_id": "SC05_SH01_L1",
+       "start_frame": 12,
+       "seconds": 3.0,
+       "end_frame_exclusive": 84,
+       "audio": null
+      },
+      {
+       "speaker": "Ojha",
+       "text": "महाराज भूत से मिल आए।",
+       "delivery": "loud, triumphant, playing to the crowd",
+       "line_id": "SC05_SH01_L2",
+       "start_frame": 92,
+       "seconds": 1.455,
+       "end_frame_exclusive": 127,
+       "audio": null
+      },
+      {
+       "speaker": "Ojha",
+       "text": "अब वे भी मानेंगे।",
+       "delivery": "certain, grand",
+       "line_id": "SC05_SH01_L3",
+       "start_frame": 136,
+       "seconds": 1.182,
+       "end_frame_exclusive": 165,
+       "audio": null
+      }
+     ],
+     "sfx": [
+      "fire_crackle",
+      "crowd_murmur"
+     ],
+     "action": "Gopal's family waits by the door with bundles.",
+     "start_frame": 0,
+     "end_frame_exclusive": 181
+    },
+    {
+     "id": "SC05_SH02",
+     "camera": {
+      "near": "Vikram",
+      "framing": "medium",
+      "from": "front"
+     },
+     "actors": [
+      {
+       "id": "Vikram",
+       "pose": "gesture",
+       "mark": "throne"
+      }
+     ],
+     "lines": [
+      {
+       "speaker": "Vikram",
+       "text": "मिल आया। और मैं एक छोटी-सी बात माँगता हूँ।",
+       "delivery": "calm, polite, a trap",
+       "line_id": "SC05_SH02_L1",
+       "start_frame": 193,
+       "seconds": 2.818,
+       "end_frame_exclusive": 261,
+       "audio": null
+      },
+      {
+       "speaker": "Vikram",
+       "text": "भूत आज एक बात बताए, जो कल सुबह होनी है।",
+       "delivery": "clear, measured",
+       "line_id": "SC05_SH02_L2",
+       "start_frame": 269,
+       "seconds": 2.545,
+       "end_frame_exclusive": 331,
+       "audio": null
+      },
+      {
+       "speaker": "Vikram",
+       "text": "मुंशीजी उसे अभी लिखेंगे। मैं उस पर मुहर लगाऊँगा।",
+       "delivery": "precise, firm",
+       "line_id": "SC05_SH02_L3",
+       "start_frame": 339,
+       "seconds": 3.455,
+       "end_frame_exclusive": 422,
+       "audio": null
+      },
+      {
+       "speaker": "Vikram",
+       "text": "बात सच निकली, तो मैं ख़ुद गोपाल को विदा करूँगा।",
+       "delivery": "fair, honest, high stakes",
+       "line_id": "SC05_SH02_L4",
+       "start_frame": 430,
+       "seconds": 3.273,
+       "end_frame_exclusive": 509,
+       "audio": null
+      }
+     ],
+     "start_frame": 181,
+     "end_frame_exclusive": 526
+    },
+    {
+     "id": "SC05_SH03",
+     "camera": {
+      "near": "Ojha",
+      "framing": "medium close",
+      "from": "front-right"
+     },
+     "actors": [
+      {
+       "id": "Ojha",
+       "pose": "stand",
+       "mark": "nandu",
+       "face": "throne"
+      }
+     ],
+     "lines": [
+      {
+       "speaker": "Ojha",
+       "text": "भूत परीक्षा नहीं देता, महाराज।",
+       "delivery": "a flicker of unease covered with pride",
+       "line_id": "SC05_SH03_L1",
+       "start_frame": 538,
+       "seconds": 2.182,
+       "end_frame_exclusive": 591,
+       "audio": null
+      },
+      {
+       "speaker": "Vikram",
+       "text": "तो गवाही भी नहीं देता।",
+       "delivery": "quiet, final",
+       "pause_after_s": 0.8,
+       "line_id": "SC05_SH03_L2",
+       "start_frame": 599,
+       "seconds": 1.545,
+       "end_frame_exclusive": 637,
+       "audio": null
+      }
+     ],
+     "sfx": [
+      "crowd_whisper"
+     ],
+     "start_frame": 526,
+     "end_frame_exclusive": 672
+    },
+    {
+     "id": "SC05_SH04",
+     "camera": {
+      "set_camera": "darbar_story"
+     },
+     "actors": [
+      {
+       "id": "Guard",
+       "pose": "carry",
+       "mark": "nandu_hands",
+       "face": "throne"
+      },
+      {
+       "id": "Betal",
+       "pose": "carried",
+       "attach": "Guard",
+       "state": "ankle_wrapped",
+       "prop": "ledger"
+      }
+     ],
+     "lines": [
+      {
+       "speaker": "Betal",
+       "text": "मैं भूत की ओर से हिसाब लाया हूँ।",
+       "delivery": "grand, theatrical, enjoying the entrance",
+       "line_id": "SC05_SH04_L1",
+       "start_frame": 684,
+       "seconds": 2.182,
+       "end_frame_exclusive": 737,
+       "audio": null
+      },
+      {
+       "speaker": "Betal",
+       "text": "पहले सही बातें। तीन।",
+       "delivery": "brisk, like an auditor",
+       "pause_after_s": 0.5,
+       "line_id": "SC05_SH04_L2",
+       "start_frame": 745,
+       "seconds": 1.364,
+       "end_frame_exclusive": 778,
+       "audio": null
+      },
+      {
+       "speaker": "Betal",
+       "text": "अब ग़लत।",
+       "delivery": "relishing it",
+       "line_id": "SC05_SH04_L3",
+       "start_frame": 798,
+       "seconds": 1.0,
+       "end_frame_exclusive": 822,
+       "audio": null
+      }
+     ],
+     "action": "The guard enters carrying Betal on his back, ledger in hand.",
+     "start_frame": 672,
+     "end_frame_exclusive": 839
+    },
+    {
+     "id": "SC05_SH05",
+     "camera": {
+      "set_camera": "darbar_aisle"
+     },
+     "actors": [
+      {
+       "id": "Halwai",
+       "pose": "stand",
+       "mark": "darbar",
+       "face": "throne"
+      },
+      {
+       "id": "Crowd",
+       "pose": "stand",
+       "mark": "darbar"
+      },
+      {
+       "id": "Betal",
+       "pose": "read",
+       "mark": "nandu_hands",
+       "state": "ankle_wrapped",
+       "prop": "ledger"
+      }
+     ],
+     "lines": [
+      {
+       "speaker": "Betal",
+       "text": "हलवाई की भैंस मर जाएगी।",
+       "delivery": "reading aloud, mock-solemn",
+       "pause_after_s": 0.8,
+       "line_id": "SC05_SH05_L1",
+       "start_frame": 851,
+       "seconds": 1.636,
+       "end_frame_exclusive": 891,
+       "audio": null
+      },
+      {
+       "speaker": "Halwai",
+       "text": "लक्ष्मी यहीं है, महाराज!",
+       "delivery": "delighted, proud",
+       "line_id": "SC05_SH05_L2",
+       "start_frame": 918,
+       "seconds": 1.727,
+       "end_frame_exclusive": 960,
+       "audio": null
+      },
+      {
+       "speaker": "Narrator",
+       "text": "बेताल पढ़ता गया, अड़तीस बार। हर ग़लत बात पर हँसी बढ़ी और डर घटा।",
+       "delivery": "warm, amused, a turning point",
+       "line_id": "SC05_SH05_L3",
+       "start_frame": 968,
+       "seconds": 4.364,
+       "end_frame_exclusive": 1073,
+       "audio": null
+      }
+     ],
+     "sfx": [
+      "buffalo_moo",
+      "crowd_laugh"
+     ],
+     "action": "The buffalo moos on cue; the court laughs.",
+     "start_frame": 839,
+     "end_frame_exclusive": 1090
+    },
+    {
+     "id": "SC05_SH06",
+     "camera": {
+      "near": "Chela",
+      "framing": "medium close",
+      "from": "front"
+     },
+     "actors": [
+      {
+       "id": "Chela",
+       "pose": "stand",
+       "mark": "nandu",
+       "face": "Vikram"
+      }
+     ],
+     "lines": [
+      {
+       "speaker": "Vikram",
+       "text": "बरगद की छाल में इस धागे का दूसरा हिस्सा है।",
+       "delivery": "calm, precise, laying evidence",
+       "line_id": "SC05_SH06_L1",
+       "start_frame": 1102,
+       "seconds": 3.0,
+       "end_frame_exclusive": 1174,
+       "audio": null
+      },
+      {
+       "speaker": "Vikram",
+       "text": "और खोखल में सरसों का तेल।",
+       "delivery": "calm, building",
+       "line_id": "SC05_SH06_L2",
+       "start_frame": 1182,
+       "seconds": 1.727,
+       "end_frame_exclusive": 1224,
+       "audio": null
+      },
+      {
+       "speaker": "Chela",
+       "text": "मैं बस दीया जलाता था।",
+       "delivery": "scared, blurting",
+       "line_id": "SC05_SH06_L3",
+       "start_frame": 1232,
+       "seconds": 1.455,
+       "end_frame_exclusive": 1267,
+       "audio": null
+      },
+      {
+       "speaker": "Chela",
+       "text": "बोलते तो गुरुजी थे।",
+       "delivery": "scared, ashamed",
+       "line_id": "SC05_SH06_L4",
+       "start_frame": 1276,
+       "seconds": 1.364,
+       "end_frame_exclusive": 1309,
+       "audio": null
+      },
+      {
+       "speaker": "Chela",
+       "text": "नाव का कहा था कि बस थोड़ा-सा पानी भरे।",
+       "delivery": "small, guilty",
+       "line_id": "SC05_SH06_L5",
+       "start_frame": 1317,
+       "seconds": 2.545,
+       "end_frame_exclusive": 1379,
+       "audio": null
+      }
+     ],
+     "action": "The cut plank lies before the fire. A broken red thread on the apprentice's wrist.",
+     "start_frame": 1090,
+     "end_frame_exclusive": 1395
+    },
+    {
+     "id": "SC05_SH07",
+     "camera": {
+      "near": "Vikram",
+      "framing": "medium close",
+      "from": "front"
+     },
+     "actors": [
+      {
+       "id": "Vikram",
+       "pose": "read",
+       "mark": "throne",
+       "prop": "order"
+      }
+     ],
+     "lines": [
+      {
+       "speaker": "Vikram",
+       "text": "गोपाल का परिवार घाट पर रहेगा।",
+       "delivery": "a clear verdict",
+       "line_id": "SC05_SH07_L1",
+       "start_frame": 1407,
+       "seconds": 2.091,
+       "end_frame_exclusive": 1458,
+       "audio": null
+      },
+      {
+       "speaker": "Vikram",
+       "text": "यज्ञ के नाम पर लिया हर सिक्का भैरवनाथ लौटाएगा। नाव की मरम्मत भी वही देगा।",
+       "delivery": "firm, fair",
+       "line_id": "SC05_SH07_L2",
+       "start_frame": 1466,
+       "seconds": 5.182,
+       "end_frame_exclusive": 1591,
+       "audio": null
+      },
+      {
+       "speaker": "Vikram",
+       "text": "आज से कोई पैसे लेकर भविष्य नहीं बताएगा।",
+       "delivery": "firm",
+       "line_id": "SC05_SH07_L3",
+       "start_frame": 1598,
+       "seconds": 2.818,
+       "end_frame_exclusive": 1666,
+       "audio": null
+      },
+      {
+       "speaker": "Vikram",
+       "text": "और जो बताना चाहे, वह पहले लिखकर मुहर लगवाए।",
+       "delivery": "a dry smile in it",
+       "line_id": "SC05_SH07_L4",
+       "start_frame": 1674,
+       "seconds": 3.0,
+       "end_frame_exclusive": 1746,
+       "audio": null
+      }
+     ],
+     "start_frame": 1395,
+     "end_frame_exclusive": 1764
+    },
+    {
+     "id": "SC05_SH08",
+     "camera": {
+      "near": "Vikram",
+      "framing": "medium",
+      "from": "front-left"
+     },
+     "actors": [
+      {
+       "id": "Vikram",
+       "pose": "stand_listen",
+       "mark": "throne",
+       "face": "Crowd"
+      }
+     ],
+     "lines": [
+      {
+       "speaker": "Vikram",
+       "text": "परसों मैं भी मुहर लगाने वाला था।",
+       "delivery": "honest, quieter",
+       "line_id": "SC05_SH08_L1",
+       "start_frame": 1776,
+       "seconds": 2.273,
+       "end_frame_exclusive": 1831,
+       "audio": null
+      },
+      {
+       "speaker": "Vikram",
+       "text": "तीन बातें सुनकर डर मुझसे भी हाँ कहलवा रहा था।",
+       "delivery": "humble, sincere",
+       "line_id": "SC05_SH08_L2",
+       "start_frame": 1839,
+       "seconds": 3.182,
+       "end_frame_exclusive": 1916,
+       "audio": null
+      }
+     ],
+     "start_frame": 1764,
+     "end_frame_exclusive": 1933
+    },
+    {
+     "id": "SC05_SH09",
+     "camera": {
+      "set_camera": "darbar_story"
+     },
+     "actors": [
+      {
+       "id": "Gopal",
+       "pose": "stand",
+       "mark": "nandu_hands",
+       "face": "throne"
+      },
+      {
+       "id": "Daughter",
+       "pose": "stand",
+       "mark": "daughter",
+       "face": "Gopal"
+      }
+     ],
+     "lines": [],
+     "hold_s": 3.0,
+     "action": "Chunni lets go of Gopal's kurta and puts the bundle down.",
+     "start_frame": 1933,
+     "end_frame_exclusive": 2005
+    }
+   ],
+   "total_frames": 2005
+  },
+  {
+   "id": "SC06",
+   "title": "बेताल का सवाल",
+   "set": "Smashan",
+   "time": "dusk",
+   "music": "bk_sc06_question",
+   "mood": "warm banter, the last riddle, the audience pause, the sting",
+   "shots": [
+    {
+     "id": "SC06_SH01",
+     "camera": {
+      "set_camera": "CAM | Root seat"
+     },
+     "actors": [
+      {
+       "id": "Betal",
+       "pose": "tie_ankle",
+       "mark": "root_seat",
+       "state": "ankle_wrapped"
+      },
+      {
+       "id": "Vikram",
+       "pose": "stand",
+       "mark": "root_seat",
+       "offset": [
+        1.4,
+        -0.6,
+        0
+       ],
+       "face": "Betal"
+      }
+     ],
+     "lines": [
+      {
+       "speaker": "Vikram",
+       "text": "दफ़्तर में तुम्हारी जगह ख़ाली है।",
+       "delivery": "a sincere offer",
+       "line_id": "SC06_SH01_L1",
+       "start_frame": 12,
+       "seconds": 2.455,
+       "end_frame_exclusive": 71,
+       "audio": null
+      },
+      {
+       "speaker": "Betal",
+       "text": "आपके दफ़्तर से अच्छा मेरा बरगद है, महाराज।",
+       "delivery": "warm, teasing",
+       "line_id": "SC06_SH01_L2",
+       "start_frame": 79,
+       "seconds": 3.0,
+       "end_frame_exclusive": 151,
+       "audio": null
+      },
+      {
+       "speaker": "Betal",
+       "text": "यहाँ कोई ग़लत गिनती पर मुहर नहीं लगवाता।",
+       "delivery": "a sly dig",
+       "line_id": "SC06_SH01_L3",
+       "start_frame": 160,
+       "seconds": 2.909,
+       "end_frame_exclusive": 230,
+       "audio": null
+      }
+     ],
+     "start_frame": 0,
+     "end_frame_exclusive": 247
+    },
+    {
+     "id": "SC06_SH02",
+     "camera": {
+      "near": "Betal",
+      "framing": "medium close",
+      "from": "front-right"
+     },
+     "actors": [
+      {
+       "id": "Betal",
+       "pose": "sit",
+       "mark": "root_seat",
+       "state": "ankle_wrapped",
+       "face": "Vikram"
+      }
+     ],
+     "lines": [
+      {
+       "speaker": "Betal",
+       "text": "पर जाने से पहले आख़िरी सवाल।",
+       "delivery": "playful, the riddle voice",
+       "line_id": "SC06_SH02_L1",
+       "start_frame": 259,
+       "seconds": 2.0,
+       "end_frame_exclusive": 307,
+       "audio": null
+      },
+      {
+       "speaker": "Betal",
+       "text": "अगर ओझा एक भी भविष्यवाणी न करता...",
+       "delivery": "slow, the riddle",
+       "pause_after_s": 0.3,
+       "line_id": "SC06_SH02_L2",
+       "start_frame": 315,
+       "seconds": 2.273,
+       "end_frame_exclusive": 370,
+       "audio": null
+      },
+      {
+       "speaker": "Betal",
+       "text": "तो इस महीने बस्ती में कितने लोग मरते?",
+       "delivery": "the riddle, hanging",
+       "line_id": "SC06_SH02_L3",
+       "start_frame": 386,
+       "seconds": 2.636,
+       "end_frame_exclusive": 450,
+       "audio": null
+      }
+     ],
+     "start_frame": 247,
+     "end_frame_exclusive": 466
+    },
+    {
+     "id": "SC06_SH03",
+     "camera": {
+      "near": "Vikram",
+      "framing": "close",
+      "from": "front"
+     },
+     "actors": [
+      {
+       "id": "Vikram",
+       "pose": "stand_listen",
+       "mark": "root_seat",
+       "face": "camera"
+      }
+     ],
+     "lines": [
+      {
+       "speaker": "Narrator",
+       "text": "रुकिए — आप क्या कहेंगे?",
+       "delivery": "rukiye: a direct, quiet question to the audience, unhurried",
+       "pause_after_s": 2.5,
+       "line_id": "SC06_SH03_L1",
+       "start_frame": 478,
+       "seconds": 1.545,
+       "end_frame_exclusive": 516,
+       "audio": null
+      }
+     ],
+     "hold_s": 3.5,
+     "start_frame": 466,
+     "end_frame_exclusive": 592
+    },
+    {
+     "id": "SC06_SH04",
+     "camera": {
+      "near": "Vikram",
+      "framing": "medium close",
+      "from": "front-left"
+     },
+     "actors": [
+      {
+       "id": "Vikram",
+       "pose": "stand_listen",
+       "mark": "root_seat",
+       "face": "Betal"
+      }
+     ],
+     "lines": [
+      {
+       "speaker": "Vikram",
+       "text": "उतने ही। पाँच-छह।",
+       "delivery": "calm, sure",
+       "line_id": "SC06_SH04_L1",
+       "start_frame": 604,
+       "seconds": 1.091,
+       "end_frame_exclusive": 631,
+       "audio": null
+      },
+      {
+       "speaker": "Betal",
+       "text": "तो उसने किसे मारा?",
+       "delivery": "quiet, pressing",
+       "line_id": "SC06_SH04_L2",
+       "start_frame": 639,
+       "seconds": 1.273,
+       "end_frame_exclusive": 670,
+       "audio": null
+      },
+      {
+       "speaker": "Vikram",
+       "text": "किसी को नहीं। उसने डर बेचा।",
+       "delivery": "thoughtful, firm",
+       "line_id": "SC06_SH04_L3",
+       "start_frame": 678,
+       "seconds": 1.818,
+       "end_frame_exclusive": 722,
+       "audio": null
+      },
+      {
+       "speaker": "Vikram",
+       "text": "मौतें तो वैसे भी होतीं। उसने बस उन्हें कहानी बना दिया।",
+       "delivery": "reflective, the lesson in his own words",
+       "line_id": "SC06_SH04_L4",
+       "start_frame": 730,
+       "seconds": 3.818,
+       "end_frame_exclusive": 822,
+       "audio": null
+      }
+     ],
+     "start_frame": 592,
+     "end_frame_exclusive": 838
+    },
+    {
+     "id": "SC06_SH05",
+     "camera": {
+      "set_camera": "CAM | Banyan, branch and chabutra"
+     },
+     "actors": [
+      {
+       "id": "Betal",
+       "pose": "climb",
+       "mark": "trunk",
+       "state": "ankle_wrapped"
+      },
+      {
+       "id": "Vikram",
+       "pose": "stand",
+       "mark": "root_seat",
+       "face": "Betal"
+      }
+     ],
+     "lines": [
+      {
+       "speaker": "Betal",
+       "text": "राजा बोला, और बेताल चला!",
+       "delivery": "gleeful, sing-song, hopping up the tree",
+       "pause_after_s": 0.6,
+       "line_id": "SC06_SH05_L1",
+       "start_frame": 850,
+       "seconds": 1.636,
+       "end_frame_exclusive": 890,
+       "audio": null
+      }
+     ],
+     "hold_s": 3.0,
+     "sfx": [
+      "hop_steps",
+      "leaves_rustle"
+     ],
+     "start_frame": 838,
+     "end_frame_exclusive": 921
+    },
+    {
+     "id": "SC06_SH06",
+     "camera": {
+      "near": "Vikram",
+      "framing": "medium",
+      "from": "front"
+     },
+     "actors": [
+      {
+       "id": "Vikram",
+       "pose": "read",
+       "mark": "root_seat",
+       "prop": "page_mohalla"
+      }
+     ],
+     "lines": [
+      {
+       "speaker": "Narrator",
+       "text": "ऊपर से एक पन्ना फड़फड़ाता हुआ राजा के पैरों में आ गिरा।",
+       "delivery": "quiet, a turn",
+       "line_id": "SC06_SH06_L1",
+       "start_frame": 933,
+       "seconds": 3.909,
+       "end_frame_exclusive": 1027,
+       "audio": null
+      },
+      {
+       "speaker": "Narrator",
+       "text": "बाढ़ में मरने वालों की गिनती। एक मुहल्ले के आगे का खाना ख़ाली था।",
+       "delivery": "slow, uneasy",
+       "line_id": "SC06_SH06_L2",
+       "start_frame": 1035,
+       "seconds": 4.545,
+       "end_frame_exclusive": 1145,
+       "audio": null
+      },
+      {
+       "speaker": "Narrator",
+       "text": "और नीचे विक्रम की अपनी मुहर थी।",
+       "delivery": "a hushed sting",
+       "pause_after_s": 0.6,
+       "line_id": "SC06_SH06_L3",
+       "start_frame": 1153,
+       "seconds": 2.182,
+       "end_frame_exclusive": 1206,
+       "audio": null
+      },
+      {
+       "speaker": "Betal",
+       "text": "इस बार जो चूका, वह आपकी गिनती में है, महाराज।",
+       "delivery": "from above, soft, ominous and amused",
+       "pause_after_s": 1.0,
+       "line_id": "SC06_SH06_L4",
+       "start_frame": 1228,
+       "seconds": 3.0,
+       "end_frame_exclusive": 1300,
+       "audio": null
+      }
+     ],
+     "sfx": [
+      "paper_flutter"
+     ],
+     "start_frame": 921,
+     "end_frame_exclusive": 1341
+    }
+   ],
+   "total_frames": 1341
+  }
+ ],
+ "assembly": [
+  "Production/E01/Unity_Review/E01_Series_Intro.mp4",
+  "SC01",
+  "SC02",
+  "SC03",
+  "SC04",
+  "SC05",
+  "SC06",
+  "Production/E01/Unity_Review/E01_Series_Credits.mp4"
+ ],
+ "missing_voice": [
+  "SC01_SH01_L1",
+  "SC01_SH01_L2",
+  "SC01_SH01_L3",
+  "SC01_SH01_L4",
+  "SC01_SH03_L1",
+  "SC01_SH03_L2",
+  "SC01_SH05_L1",
+  "SC02_SH01_L1",
+  "SC02_SH01_L2",
+  "SC02_SH01_L3",
+  "SC02_SH02_L1",
+  "SC02_SH02_L2",
+  "SC02_SH03_L1",
+  "SC02_SH03_L2",
+  "SC02_SH03_L3",
+  "SC02_SH04_L1",
+  "SC02_SH04_L2",
+  "SC02_SH05_L1",
+  "SC02_SH05_L2",
+  "SC02_SH06_L1",
+  "SC02_SH06_L2",
+  "SC02_SH06_L3",
+  "SC02_SH07_L1",
+  "SC02_SH07_L2",
+  "SC03_SH01_L1",
+  "SC03_SH01_L2",
+  "SC03_SH01_L3",
+  "SC03_SH02_L1",
+  "SC03_SH02_L2",
+  "SC03_SH02_L3",
+  "SC03_SH02_L4",
+  "SC03_SH03_L1",
+  "SC03_SH03_L2",
+  "SC03_SH03_L3",
+  "SC03_SH03_L4",
+  "SC03_SH04_L1",
+  "SC03_SH04_L2",
+  "SC03_SH04_L3",
+  "SC03_SH04_L4",
+  "SC03_SH04_L5",
+  "SC03_SH04_L6",
+  "SC03_SH05_L1",
+  "SC03_SH05_L2",
+  "SC03_SH05_L3",
+  "SC03_SH06_L1",
+  "SC03_SH06_L2",
+  "SC03_SH06_L3",
+  "SC03_SH07_L1",
+  "SC03_SH08_L1",
+  "SC03_SH08_L2",
+  "SC03_SH08_L3",
+  "SC03_SH08_L4",
+  "SC03_SH09_L1",
+  "SC03_SH09_L2",
+  "SC03_SH09_L3",
+  "SC03_SH09_L4",
+  "SC03_SH09_L5",
+  "SC03_SH09_L6",
+  "SC03_SH10_L1",
+  "SC03_SH10_L2",
+  "SC03_SH10_L3",
+  "SC03_SH10_L4",
+  "SC03_SH10_L5",
+  "SC03_SH11_L1",
+  "SC03_SH11_L2",
+  "SC03_SH12_L1",
+  "SC03_SH12_L2",
+  "SC04_SH01_L1",
+  "SC04_SH01_L2",
+  "SC04_SH01_L3",
+  "SC04_SH01_L4",
+  "SC04_SH02_L1",
+  "SC04_SH02_L2",
+  "SC04_SH02_L3",
+  "SC04_SH02_L4",
+  "SC04_SH03_L1",
+  "SC04_SH03_L2",
+  "SC04_SH04_L1",
+  "SC04_SH04_L2",
+  "SC04_SH04_L3",
+  "SC04_SH04_L4",
+  "SC04_SH04_L5",
+  "SC04_SH04_L6",
+  "SC04_SH04_L7",
+  "SC04_SH05_L1",
+  "SC04_SH06_L1",
+  "SC04_SH06_L2",
+  "SC04_SH07_L1",
+  "SC04_SH07_L2",
+  "SC04_SH07_L3",
+  "SC04_SH07_L4",
+  "SC05_SH01_L1",
+  "SC05_SH01_L2",
+  "SC05_SH01_L3",
+  "SC05_SH02_L1",
+  "SC05_SH02_L2",
+  "SC05_SH02_L3",
+  "SC05_SH02_L4",
+  "SC05_SH03_L1",
+  "SC05_SH03_L2",
+  "SC05_SH04_L1",
+  "SC05_SH04_L2",
+  "SC05_SH04_L3",
+  "SC05_SH05_L1",
+  "SC05_SH05_L2",
+  "SC05_SH05_L3",
+  "SC05_SH06_L1",
+  "SC05_SH06_L2",
+  "SC05_SH06_L3",
+  "SC05_SH06_L4",
+  "SC05_SH06_L5",
+  "SC05_SH07_L1",
+  "SC05_SH07_L2",
+  "SC05_SH07_L3",
+  "SC05_SH07_L4",
+  "SC05_SH08_L1",
+  "SC05_SH08_L2",
+  "SC06_SH01_L1",
+  "SC06_SH01_L2",
+  "SC06_SH01_L3",
+  "SC06_SH02_L1",
+  "SC06_SH02_L2",
+  "SC06_SH02_L3",
+  "SC06_SH03_L1",
+  "SC06_SH04_L1",
+  "SC06_SH04_L2",
+  "SC06_SH04_L3",
+  "SC06_SH04_L4",
+  "SC06_SH05_L1",
+  "SC06_SH06_L1",
+  "SC06_SH06_L2",
+  "SC06_SH06_L3",
+  "SC06_SH06_L4"
+ ]
+}
