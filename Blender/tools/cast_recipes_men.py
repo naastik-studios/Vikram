@@ -181,7 +181,7 @@ def export_betal(body, _children, rig):
 
 
 CAST["Betal"] = dict(
-    FRONT=(0.505, 1.08, 0.98, 0.76), FACE_SIZE=0.0714, CROWN=0.90, MOUSTACHE=dict(length=0.0064, width=0.0005, spacing=0.00062, volume=0.0014, loose=0.8, fade=0.35, grey=0.22), BROW=dict(width=0.0013, length=0.0075),
+    SITS=True, FRONT=(0.505, 1.08, 0.98, 0.76), FACE_SIZE=0.0714, CROWN=0.90, MOUSTACHE=dict(length=0.0064, width=0.0005, spacing=0.00062, volume=0.0014, loose=0.8, fade=0.35, grey=0.22), BROW=dict(width=0.0013, length=0.0075),
     GAZE=0.45,
     SHOULDERS=0.238,
     WAIST_UP=0.05,
@@ -238,7 +238,7 @@ def dress_gopal(W):
     W.rolled(g, "cuff", 0.034, "#c9b896", "#a8956f", part="cuff")
     low = neck_z - 0.135
     W.applied("placket", g, [[0, low + 0.004], [0, low - 0.05], [0, low - 0.10]], 0.030, TEAL, TEAL_DARK)
-    cord = W.metal("Toggle", "#2f5f5e", 0.8)
+    cord = W.plain_matter("Toggle", "#2f5f5e", 0.8)
     for k, z in enumerate((low - 0.008, low - 0.042, low - 0.076)):
         p, n = piece.outside(W, g, 0.0, z, 0.006)
         o = gar.toggle(W.id(f"toggle{k}"), p, cord, B.coll, length=0.034, radius=0.0036)
@@ -338,7 +338,7 @@ def dress_clerk(W):
 
 
 CAST["Clerk"] = dict(
-    CROWN=0.99, MOUSTACHE=dict(length=0.0068, width=0.0005, spacing=0.0008, volume=0.0018, loose=0.8, fade=1.0), FRONT=(0.55, 1.18, 0.98), FACE_SIZE=0.074,
+    SITS=True, CROWN=0.99, MOUSTACHE=dict(length=0.0068, width=0.0005, spacing=0.0008, volume=0.0018, loose=0.8, fade=1.0), FRONT=(0.55, 1.18, 0.98), FACE_SIZE=0.074,
     SHOULDERS=0.23,
     MACROS=macros(0.86, 0.36, 0.32, 0.55, 0.5, race=(0.6, 0.22, 0.18)),
     TARGETS={

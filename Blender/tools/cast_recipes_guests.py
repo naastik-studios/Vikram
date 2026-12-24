@@ -134,7 +134,7 @@ def dress_telia(W):
                swags=0.016)
     W.sash("sash", "#c98a3a", z=waist - 0.062, height=0.08, folds=5, bulge=0.012, ends=-84, end_length=0.42, end_width=0.20, seed=33)  # over the top edge: he wears no shirt
     B.skin_rough = 0.36  # he shines with oil
-    seed = W.metal("Rudraksha", "#5a3320", 0.7)
+    seed = W.plain_matter("Rudraksha", "#a4653f", 0.7)
     piece.beads(W, seed, None, 0.0066, 0.24, "mala_long", 0.088)
     piece.beads(W, seed, None, 0.0056, 0.14, "mala_short", 0.076)
     W.over_shoulder("cloth", "#c98a3a", -1, front_z=waist + 0.04, back_z=waist + 0.02, width=0.17, gather=0.64, pleats=2, h=0.0125, x_front=0.115, x_back=0.125, x_top=0.13,
@@ -276,7 +276,7 @@ def dress_somdatt(W):
         S.motif("buti", "#d8b566", ((S.x > 0.06) & (S.x < S.size_m[0] - 0.06)).astype(float), span=(0.07, 0.07))
     W.over_shoulder("shawl", "#27305a", 1, front_z=knee + 0.14, back_z=knee + 0.10, width=0.24, gather=0.64, pleats=2, h=0.0125, paint=shawl, x_front=0.13, x_back=0.13, x_top=0.145,
                     top_width=0.14, fabric="wool")
-    piece.beads(W, W.metal("Rudraksha", "#5a3320", 0.75), None, 0.0052, 0.20, "mala", 0.082)
+    piece.beads(W, W.plain_matter("Rudraksha", "#a4653f", 0.75), None, 0.0052, 0.20, "mala", 0.082)
     W.juttis("#7a3a20", "#d0a95e")
     _, info = W.turban("#e3d6b4", lambda S, _i: S.edges(0.014, "#b0532a", sides="bt"), style="pagri", height=0.034, bulge=0.022, tilt=0.14, amp=0.015, seed=371)
     groom(W, 0.0, {"length": 0.024, "thick": 1.2, "droop": 0.55, "volume": 0.004}, hat=info, ink=("#9a958d", "#d8d3ca"), grey=0.9, brow=1.0, beard_len=0.012)

@@ -208,7 +208,7 @@ def dress_vikram(W):
 
 
 CAST["Vikram"] = dict(
-    FRONT=(0.51, 1.24, 1.08), NECK=0.018, FACE_SIZE=0.056,
+    SLIM_SLEEVES=0.45, FRONT=(0.51, 1.24, 1.08), NECK=0.018, FACE_SIZE=0.056,
     SHOULDERS=0.252, MOUSTACHE=dict(length=0.012, volume=0.0034, loose=1.1, spacing=0.00066, width=0.0006),
     SWATCH={INDIGO: (60, 740, 200, 900), INDIGO_DARK: (30, 850, 150, 990), "#1f3842": (330, 60, 420, 150, 1.12)},
     MACROS={"gender": 1.0, "age": 0.66, "muscle": 0.6, "weight": 0.42, "proportions": 0.8, "height": 0.6, "cupsize": 0.5, "firmness": 0.5,

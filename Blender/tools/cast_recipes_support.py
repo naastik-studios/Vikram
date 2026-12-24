@@ -6,6 +6,7 @@ written descriptions of the chapters and are revised when their sheets exist.
 from __future__ import annotations
 
 import numpy as np
+from mathutils import Vector
 
 import cast_character as character
 import cast_garments as gar
@@ -148,7 +149,7 @@ def dress_bhairavnath(W):
     piece.cord_belt(W, waist - 0.02, "#1f1a19", radius=0.0085, knot_x=0.05, hang=0.34)
     W.over_shoulder("shawl", "#201d1e", -1, front_z=knee + 0.05, back_z=knee, width=0.23, gather=0.64, pleats=2, h=0.0125, x_front=0.125, x_back=0.12, x_top=0.13,
                     fabric="wool")
-    seed = W.metal("Rudraksha", "#5a3320", 0.75)
+    seed = W.plain_matter("Rudraksha", "#7b4629", 0.75)
     piece.beads(W, seed, None, 0.0062, 0.25, "mala_long", 0.088)
     piece.beads(W, seed, None, 0.0068, 0.13, "mala_short", 0.076)
     piece.sandals(W, "#4a2d1c")
@@ -160,7 +161,7 @@ def dress_bhairavnath(W):
     front = (y < W.H.centre[1]) & B.visible
     ash = sum(np.clip(1 - np.abs(z - (top + d)) / 0.0032, 0, 1) for d in (0.012, 0.021, 0.030)) * np.clip((0.036 - np.abs(x)) / 0.006, 0, 1) * front
     face_paint(W, beard, 0.45, scalp, brow=0.55, lips=("#7a4038", 0.25), extra=[dict(weight=ash, rgb="#cfc8bb", opacity=0.22, blur=5)])
-    ash_mat = W.metal("Ash", "#c9c2b4", 0.95)
+    ash_mat = W.plain_matter("Ash", "#dcd8cf", 0.95)
     for k, d in enumerate((0.010, 0.0165, 0.023)):  # three lines of ash drawn with the fingers
         line = []
         for u in np.linspace(-1, 1, 25):
@@ -390,6 +391,17 @@ CAST["Rupa"] = dict(
 
 # --------------------------------------------------------------------------- the ojha's young apprentice
 
+
+def clear_of_skin(B, points, gap):
+    """The points, each moved out of the body until it lies gap above the skin."""
+    out = []
+    for p in points:
+        skin, normal, _, _ = B.bvh.find_nearest(Vector(p))
+        rise = (Vector(p) - skin).dot(normal)
+        out.append(np.array(Vector(p) + normal * max(0.0, gap - rise)))
+    return np.array(out)
+
+
 def dress_apprentice(W):
     L, B = W.L, W.B
     waist = L["waist_z"]
@@ -402,16 +414,18 @@ def dress_apprentice(W):
     W.upper("kurta", "#a34f26", shirt, length_z=waist - 0.17, sleeve=0.72, ease=0.105, sleeve_ease=0.055, cuff_ease=0.065, neck="round", neck_depth=0.035,
             neck_half=0.070, neck_slit=0.085, slit_half=0.010)
     piece.cord_belt(W, waist - 0.02, "#241c19", radius=0.0040, knot_x=0.0, hang=0.26)
-    piece.beads(W, W.metal("Rudraksha", "#5a3320", 0.75), None, 0.0048, 0.25, "mala", 0.075)
-    red = W.metal("RedThread", "#a01f1c", 0.9)
-    W.bangles("Right", 2, red, spread=0.003, radius=0.0012, part="thread", grow=0.0015)
+    piece.beads(W, W.plain_matter("Rudraksha", "#a4653f", 0.75), None, 0.0048, 0.25, "mala", 0.075)
+    red = W.plain_matter("RedThread", "#b81f1a", 0.9)
+    loop = W.bangles("Right", 2, red, spread=0.0042, radius=0.0019, part="thread", grow=0.0015)
     a, b = L["RightForeArm"], L["RightHand"]
     d = (b - a) / np.linalg.norm(b - a)
-    start = b - d * 0.018 + np.array([-0.022, -0.012, -0.006])  # the snapped end, frayed and hanging
+    near = b - d * 0.018 + np.array([-0.022, -0.012, -0.006])
+    start = loop[0][np.argmin(np.linalg.norm(loop[0] - near, axis=1))]  # the snapped end hangs frayed from a knot on the loop
+    W.tube("thread_knot", np.array([start - d * 0.0045, start, start + d * 0.002]), 0.0032, red, bone="RightForeArm", segments=8)
     s = np.linspace(0, 1, 9)
     for k, (dx, ln) in enumerate(((0.0, 0.045), (0.004, 0.03), (-0.004, 0.026))):
-        W.tube(f"thread_end{k}", start + np.outer(s, [dx, -0.002, -ln]) + np.outer(np.sin(s * 5 + k) * 0.0015, [1, 0, 0]), 0.0009 if k == 0 else 0.0005, red,
-               bone="RightForeArm", segments=6)
+        end = start + np.outer(s, [dx, -0.002, -ln]) + np.outer(np.sin(s * 5 + k) * 0.0015, [1, 0, 0])
+        W.tube(f"thread_end{k}", clear_of_skin(B, end, 0.0022), 0.0015 if k == 0 else 0.0009, red, bone="RightForeArm", segments=6)
     W.hair_setup("#130f0e", "#2a201b")
     beard = character.beard_mask(B, L, chin_depth=0.06, cheek_top=0.02)
     scalp = hair.scalp_weight(B, L, W.H, nape=0.038, sideburn=0.002)

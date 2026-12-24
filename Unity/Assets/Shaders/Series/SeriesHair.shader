@@ -91,6 +91,16 @@ Shader "Vikram/Series/Hair"
                 return light.color * atten * (albedo * (diffuse + back) + spec * saturate(nl * 1.6 + 0.35) * 0.42);
             }
 
+            // White hair in full light washes out to one flat patch: its tone is held back and the strands are set apart
+            // around the mean colour of the lock. Dark hair (mean below 0.06 linear) is left as it is.
+            half3 LightHair(half3 c, half3 mean)
+            {
+                half m = dot(mean, half3(0.3, 0.5, 0.2));
+                half w = smoothstep(0.06, 0.35, m);
+                half ratio = dot(c, half3(0.3, 0.5, 0.2)) / max(m, 0.02);
+                return c * lerp(1, clamp(pow(max(ratio, 0.05), 1.1), 0.12, 1.35) / (1 + 0.9 * m), w);
+            }
+
             half4 frag(Varyings i) : SV_Target
             {
                 half4 tex = SAMPLE_TEXTURE2D(_BaseMap, sampler_BaseMap, i.uv);
@@ -102,7 +112,7 @@ Shader "Vikram/Series/Hair"
                 alpha = saturate(edge * lerp(1, alpha * 1.15, 0.65));  // thin strands stay see-through (MSAA coverage)
                 clip(alpha - 0.12);
 
-                half3 albedo = tex.rgb * _BaseColor.rgb;
+                half3 albedo = LightHair(tex.rgb, SAMPLE_TEXTURE2D_LOD(_BaseMap, sampler_BaseMap, i.uv, 6).rgb) * _BaseColor.rgb;
                 half3 n = normalize(i.normalWS);
                 half3 strand = normalize(i.strandWS);
                 half3 v = GetWorldSpaceNormalizeViewDir(i.positionWS);

@@ -1070,7 +1070,8 @@ class Wardrobe:
         return o
 
     def bangles(self, side, count, mat, spread=0.008, radius=0.0021, part="bangle", grow=0.004, start=0.018):
-        """Bangles above the wrist."""
+        """Bangles above the wrist; returns the path of each."""
+        paths = []
         a, b = self.L[side + "ForeArm"], self.L[side + "Hand"]
         d = unit(b - a)
         skin = self.B.visible & (self.B.weights(side + "ForeArm", side + "Hand") > 0.5)
@@ -1085,12 +1086,20 @@ class Wardrobe:
             t = np.linspace(0, 2 * np.pi, 40, endpoint=False)
             path = c + np.outer(cu + np.cos(t) * r, u) + np.outer(cv + np.sin(t) * r * 0.92, v)
             self.tube(f"{part}_{side[0]}{k}", path, radius, mat, closed=True, bone=side + "ForeArm")
+            paths.append(path)
+        return paths
 
     def metal(self, label, tint, roughness=0.32, seed=3):
         """Aged metal shared by a character's ornaments."""
         S = fab.Sheet((0.1, 0.1), tint, (256, 256), seed=seed, slub=0.0, mottling=0.35, fade=0.2)
         a, n = S.save(f"{self.name}_{label}", self.tex)
         return surface(f"{self.name}_{label}", a, n, roughness, 0.9, kind="metal", specular=0.5)
+
+    def plain_matter(self, label, tint, roughness=0.8, seed=3):
+        """Seed beads, thread, ash, reed: plain matter. Metal with nothing bright to mirror turns black in Unity."""
+        S = fab.Sheet((0.1, 0.1), tint, (256, 256), seed=seed, slub=0.0, mottling=0.35, fade=0.2)
+        a, n = S.save(f"{self.name}_{label}", self.tex)
+        return surface(f"{self.name}_{label}", a, n, roughness, 0.0, kind="solid", specular=0.3)
 
     def swatches(self):
         """Cloth colours and weaves of the reference picture for the tints named in the recipe's SWATCH: a box in pixels and,
@@ -1220,11 +1229,19 @@ class Wardrobe:
                 self._root_weights(obj)
             else:
                 cast.transfer_weights(obj, B.obj, B.rig, B.world, B.visible, override=gar.head_only)
-        covered = cloth.covered_skin(B, self.cover, keep=keep_skin)
+        import cast_fit  # pylint: disable=import-outside-toplevel
+        mains = [obj for obj, *_ in self.soft if getattr(self.worn.get(obj.name, (None,))[0], "kind", "") == "upper"]
+        done, sleeved_skin = cast_fit.fit(B, mains, getattr(self.cfg, "SITS", False), getattr(self.cfg, "SLIM_SLEEVES", None))
+        names = cast.bone_groups(B.obj)
+        for obj, source in self.follow:
+            sleeve = next((s for o, s in done if o == source), None)
+            if sleeve is not None:
+                cast_fit.follow(B, obj, source, sleeve, names)
+        covered = cloth.covered_skin(B, self.cover, keep=keep_skin) | sleeved_skin
         import cast_character as character  # pylint: disable=import-outside-toplevel
         character.hide_skin(B, covered)
         if B.moves:
-            B.leave_stance([*(o for o, *_ in self.soft), *self.solid, *(o for o, _ in self.follow)])
+            B.leave_stance([*(o for o, *_ in self.soft), *self.solid, *(o for o, _ in self.follow)], cast_fit.underarms(B, done))
         cloth.remove([*self.colliders, *(o for o in (self.trunk_col, self.no_hands) if o)])
 
     def _root_weights(self, obj):

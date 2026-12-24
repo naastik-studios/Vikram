@@ -51,6 +51,16 @@ PART_MATERIALS = {  # body part name fragment -> exported material name
 STATE_PREFIX = "STATE_"  # story-state shape keys (swelling and the like), kept through the export
 
 
+def save_blend(path, compress=True):
+    """Save the open file without the user's own folder, which Blender keeps in its file browser (the repository is public)."""
+    for screen in bpy.data.screens:
+        for space in (space for area in screen.areas for space in area.spaces if space.type == "FILE_BROWSER"):
+            if space.params is not None:
+                space.params.directory = b"." * 600  # the old text stays behind a shorter one
+                space.params.directory = b"//"
+    bpy.ops.wm.save_as_mainfile(filepath=str(path), compress=compress)
+
+
 def log(*parts):
     print("[character]", *parts, flush=True)
 
@@ -104,18 +114,45 @@ class Body:
         self.normals /= np.linalg.norm(self.normals, axis=1, keepdims=True) + 1e-12
         self.bvh = cast.body_bvh(self.world, self.polys, self.visible)
 
-    def leave_stance(self, objs):
-        """Carry finished, weighted pieces back to the rest pose, so that the rig brings them exactly to what was sewn."""
+    def leave_stance(self, objs, shaded=None):
+        """Carry finished, weighted pieces back to the rest pose, so that the rig brings them exactly to what was sewn.
+        shaded: name of a piece with sleeves -> 0..1 per vertex. It also keeps the surface directions of the stance, because the
+        game turns the stored directions with the bones and those of the rest pose are folded over beside the arms. Where the
+        value is above 0 (under the arms) the cloth was crushed in the stance: there it is drawn smooth between spread arms."""
         for obj in objs:
             m = self._skin_rows(obj)
+            directions = None
+            if shaded and obj.name in shaded:
+                old = obj.data.attributes.get("custom_normal")
+                if old is not None:
+                    obj.data.attributes.remove(old)
+                obj.data.update()
+                directions = np.array([c.vector[:] for c in obj.data.corner_normals]) @ np.array(obj.matrix_world)[:3, :3].T
             mw = np.array(obj.matrix_world)
             co = np.empty(len(m) * 3)
             obj.data.vertices.foreach_get("co", co)
             p = co.reshape(-1, 3) @ mw[:3, :3].T + mw[:3, 3]
             p = np.linalg.solve(m[:, :, :3], (p - m[:, :, 3])[..., None])[..., 0]
             p = (p - mw[:3, 3]) @ np.linalg.inv(mw[:3, :3]).T
+            if directions is not None and not obj.get("relaxed"):
+                e, soft = np.array([x.vertices[:] for x in obj.data.edges]), shaded[obj.name][:, None]
+                count = np.maximum(np.bincount(e.ravel(), minlength=len(p)), 1)[:, None]
+                for _ in range(150):
+                    mean = np.zeros_like(p)
+                    np.add.at(mean, e[:, 0], p[e[:, 1]])
+                    np.add.at(mean, e[:, 1], p[e[:, 0]])
+                    p += 0.7 * soft * (mean / count - p)
+                obj["relaxed"] = True
             obj.data.vertices.foreach_set("co", p.astype(np.float32).ravel())
             obj.data.update()
+            if directions is not None:
+                corner = np.array([c.vertex_index for c in obj.data.loops])
+                rest = np.linalg.solve(m[corner][:, :, :3], directions[..., None])[..., 0] @ np.linalg.inv(mw[:3, :3]).T
+                rest /= np.linalg.norm(rest, axis=1, keepdims=True) + 1e-12
+                now, soft = np.array([c.vector[:] for c in obj.data.corner_normals]), np.clip(2 * shaded[obj.name][corner, None], 0, 1)
+                rest = rest * (1 - soft) + now * soft
+                rest /= np.linalg.norm(rest, axis=1, keepdims=True) + 1e-12
+                obj.data.normals_split_custom_set(rest.tolist())
         for b in self.rig.pose.bones:
             b.matrix_basis.identity()
         bpy.context.view_layer.update()
@@ -422,7 +459,7 @@ def stage_body(cfg, _args):
     cast.tune_hair_cards(made["parts"]["eyelashes"], *cfg.LASHES)
     review_rig(cfg.NAME, made["height"])
     cfg.OUT_DIR.mkdir(parents=True, exist_ok=True)
-    bpy.ops.wm.save_as_mainfile(filepath=str(cfg.BODY_BLEND))
+    save_blend(cfg.BODY_BLEND, compress=False)
     log("saved", cfg.BODY_BLEND, "height", round(made["height"], 3))
 
 
@@ -482,7 +519,7 @@ def finish_dress(cfg, B, made):
         obj[cast.FACE_KEYS_PROP] = json.dumps(sorted(set(keys) | set(made_keys.get(obj.name, []))))
     if hasattr(cfg, "after_dress"):
         cfg.after_dress(B)
-    bpy.ops.wm.save_as_mainfile(filepath=str(cfg.FULL_BLEND))
+    save_blend(cfg.FULL_BLEND, compress=False)
     log("saved", cfg.FULL_BLEND, len(garments), "garment pieces,", len(head), "head pieces,", len(face), "face pieces")
 
 
