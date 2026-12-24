@@ -363,7 +363,7 @@
     1
    ],
    "smoothness": 0.2,
-   "metallic": 0.9,
+   "metallic": 0.0,
    "alphaClip": -1.0,
    "twoSided": false,
    "metalSmooth": "",
@@ -373,7 +373,7 @@
     1.0,
     1.0
    ],
-   "kind": "metal",
+   "kind": "solid",
    "detailScale": 1.0
   },
   {
