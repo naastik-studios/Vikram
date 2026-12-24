@@ -1,0 +1,35 @@
+{
+ "character": "statement_1",
+ "fbx": "statement_1.fbx",
+ "materials": [
+  {
+   "name": "statement_1_Doc_statement_1",
+   "sourceName": "Doc • statement_1",
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "viewportColor": [
+    0.8,
+    0.8,
+    0.8
+   ],
+   "roughness": 0.85,
+   "metallic": 0.0,
+   "smoothness": 0.15,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emissionStrength": 0.0,
+   "alphaClip": 0,
+   "transparent": false,
+   "twoSided": true,
+   "albedo": "statement_1.png"
+  }
+ ],
+ "hidden": []
+}

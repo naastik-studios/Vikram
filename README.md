@@ -2,9 +2,13 @@
 
 Hindi animated series made with Blender and Unity. The first chapter is **सात गवाह, एक आवाज़**.
 
+Repository: [naastik-studios/Vikram](https://github.com/naastik-studios/Vikram), cloned with `git clone https://github.com/naastik-studios/Vikram.git`.
+
 | File | Use |
 | --- | --- |
+| [Chapter 1 production plan](Production/PRODUCTION_PLAN.md) | Look, renderer, voice and music decisions, the six-scene breakdown, the twelve Unity art passes and hardware notes |
 | [Hindi mouth shapes](Production/Series/Visemes/README.md) | 13 CC0 visemes for the MPFB cast (dental vs retroflex, फ vs फ़), mouth cavity, Unity export, Hindi text-to-lip-sync timing and the Unity lip-sync driver |
+| [SC04 lip-sync check](Production/E01/Unity_Review/E01_SC04_LipSync_Check.mp4) | Gopal and Vikram (MPFB cast) speaking the 12 interrogation lines in Unity with the Hindi visemes and idle blinks |
 | [Vikram for Unity (MPFB rebuild)](Blender/Characters/Vikram_MPFB/README.md) | Production Vikram on an MPFB body with the concept's costume, painted groom, Hindi visemes and a URP prefab |
 | [Betal for Unity (MPFB rebuild)](Blender/Characters/Betal_MPFB/README.md) | Production Shyam Munshi on the same pipeline: worn grey angarkha, shoulder cloth, swollen and wrapped right-ankle states, Hindi visemes and a URP prefab |
 | [Gopal for Unity (MPFB rebuild)](Blender/Characters/Gopal_MPFB/README.md) | Production boatman on the same pipeline: teal kurta, gamchha, headband, earring, painted river silt, Hindi visemes and a URP prefab |
@@ -13,7 +17,7 @@ Hindi animated series made with Blender and Unity. The first chapter is **सा
 | [गोपाल, नाविक](Blender/Characters/Gopal/README.md) | Adult boatman, dry-silt foot material, and three editable Chapter 1 poses |
 | [Chapter 1 sightlines and asset screenshots](Production/E01/Sightlines/README.md) | Shared Palace, Ghat and Town scene, five camera proofs and a visual review of the Chapter 1 assets |
 | [Chapter 1 Unity project](Unity/README.md) | Imported ghat scene, three cameras, water and boat animation, and the Blender-to-Unity rebuild |
-| [गोपाल की गवाही — Unity film](Production/E01/Unity_Review/E01_Gopal_Testimony_Unity.mp4) | Eleven animated shots with Hindi voices, lip sync, captions, foley and the local score |
+| [गोपाल की गवाही — Unity film](Production/E01/Unity_Review/E01_Gopal_Testimony_Unity.mp4) | Eleven animated shots with the MPFB Gopal and Vikram (retargeted acting, Hindi visemes), URP court and river, Hindi voices, captions, foley and the local score |
 | [Local instrumental score](Production/E01/Audio/Music/README.md) | Quantized local music generation and editable cue prompts for Chapter 1 |
 | [नंदू](Blender/Nandu.blend) · [नंदू की बेटी](Blender/Nandu_Daughter_README.md) | Gatekeeper, bound hands, daughter and the shared reed boat |
 | [हलवाई](Blender/Halwai_README.md) · [पड़ोसन](Blender/Previews/HalwaiNeighbour/HalwaiNeighbour_Notes.md) | Rooftop witness and the tether-cutting scene |
@@ -26,6 +30,10 @@ Hindi animated series made with Blender and Unity. The first chapter is **सा
 | [Art production gates](Production/ART_PASSES.md) | Modeling, palace kit, performance, reusable effects and export checks |
 | [Chapter 1](अध्याय%2001%20-%20सात%20गवाह,%20एक%20आवाज़.md) | Original Hindi story |
 | [Chapter 2](अध्याय%2002%20-%20जिस%20मुहल्ले%20में%20कोई%20नहीं%20मरा.md) | Original Hindi story |
+| [Story rules](Production/Series/STORY_RULES.md) | How every chapter is written: an HPMOR-style method hero, Betal's question game, fair-play clues, stakes, humour, one thinking tool per chapter, and a checklist |
+| [Story to video](Production/Series/STORY_TO_VIDEO.md) | The chapter pipeline, audio first: screenplay, a one-time voice bible, one take per line, music, radio-play approval, then assets, blockout and assembly, with a gate at every stage |
+| [Voice bible](Production/Series/Audio/VOICE_BIBLE.md) | Design each character's voice once (`voice_design.py` auditions), pick by ear, lock it in `VOICE_BIBLE.json`, then one take per line in every chapter |
+| [Chapter 1 (new draft): भूत की बही](अध्याय%2001%20(नया)%20-%20भूत%20की%20बही.md) | Rewritten Chapter 1 in Hindi: the "ghost" in the banyan, an ojha's prophecies, and Vikram counting the misses. Written to the story rules |
 | [Pilot shooting script](Production/E01/E01_SC04_Pilot_Shooting_Script.md) | Gopal's testimony, 11 shots at 24 fps |
 | [Dialogue cue sheet](Production/E01/E01_SC04_Dialogue_Cues.csv) | Hindi dialogue IDs, provisional timing, performance notes and WAV filenames |
 | [Interrogation animatic](Production/E01/ANIMATIC_README.md) | Eleven staged shots, synthetic Hindi scratch dialogue, audio-measured timing and editable Blender scene |

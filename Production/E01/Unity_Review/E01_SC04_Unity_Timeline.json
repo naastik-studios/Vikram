@@ -110,8 +110,10 @@
       "speaker_id": "Gopal",
       "speaker_hi": "गोपाल",
       "start_frame": 96,
-      "end_frame_exclusive": 179,
-      "dialogue_hi": "चौकी पर दीया था। उसके पास कोई खड़ा था।"
+      "end_frame_exclusive": 158,
+      "dialogue_hi": "चौकी पर दीया था। उसके पास कोई खड़ा था।",
+      "delivery": "Recall the lamp; take a short breath after था।",
+      "audio_file": "Renders/E01_SC04_Dialogue_Parler/Chosen/E01_SC04_L01_Gopal.wav"
     },
     {
       "cue_id": "E01_SC04_L02",
@@ -119,8 +121,10 @@
       "speaker_id": "Gopal",
       "speaker_hi": "गोपाल",
       "start_frame": 215,
-      "end_frame_exclusive": 311,
-      "dialogue_hi": "कंधे पर लाल कपड़ा था, जैसा नंदू ओढ़ता है।"
+      "end_frame_exclusive": 294,
+      "dialogue_hi": "कंधे पर लाल कपड़ा था, जैसा नंदू ओढ़ता है।",
+      "delivery": "Matter-of-fact observation, then a slight hesitation on the comparison.",
+      "audio_file": "Renders/E01_SC04_Dialogue_Parler/Chosen/E01_SC04_L02_Gopal.wav"
     },
     {
       "cue_id": "E01_SC04_L03",
@@ -129,7 +133,9 @@
       "speaker_hi": "गोपाल",
       "start_frame": 314,
       "end_frame_exclusive": 363,
-      "dialogue_hi": "तब मेरी नाव नीचे की ओर घूम गई।"
+      "dialogue_hi": "तब मेरी नाव नीचे की ओर घूम गई।",
+      "delivery": "Easy pace; carry across the cut at frame 360.",
+      "audio_file": "Renders/E01_SC04_Dialogue_Parler/Chosen/E01_SC04_L03_Gopal.wav"
     },
     {
       "cue_id": "E01_SC04_L04",
@@ -137,8 +143,10 @@
       "speaker_id": "Gopal",
       "speaker_hi": "गोपाल",
       "start_frame": 375,
-      "end_frame_exclusive": 448,
-      "dialogue_hi": "अगली बार देखा तो पानी सीढ़ियों पर था।"
+      "end_frame_exclusive": 435,
+      "dialogue_hi": "अगली बार देखा तो पानी सीढ़ियों पर था।",
+      "delivery": "Emphasize how the view changed between looks.",
+      "audio_file": "Renders/E01_SC04_Dialogue_Parler/Chosen/E01_SC04_L04_Gopal.wav"
     },
     {
       "cue_id": "E01_SC04_L05",
@@ -146,8 +154,10 @@
       "speaker_id": "Vikram",
       "speaker_hi": "विक्रम",
       "start_frame": 462,
-      "end_frame_exclusive": 509,
-      "dialogue_hi": "चेहरा कितना दिखा?"
+      "end_frame_exclusive": 496,
+      "dialogue_hi": "चेहरा कितना दिखा?",
+      "delivery": "Even and precise, with time for an answer.",
+      "audio_file": "Renders/E01_SC04_Dialogue_Parler/Chosen/E01_SC04_L05_Vikram.wav"
     },
     {
       "cue_id": "E01_SC04_L06",
@@ -155,8 +165,10 @@
       "speaker_id": "Gopal",
       "speaker_hi": "गोपाल",
       "start_frame": 535,
-      "end_frame_exclusive": 607,
-      "dialogue_hi": "इतनी पीठ। कपड़े पर रोशनी थी।"
+      "end_frame_exclusive": 586,
+      "dialogue_hi": "इतनी पीठ। कपड़े पर रोशनी थी।",
+      "delivery": "Say the first phrase while demonstrating; pause briefly.",
+      "audio_file": "Renders/E01_SC04_Dialogue_Parler/Chosen/E01_SC04_L06_Gopal.wav"
     },
     {
       "cue_id": "E01_SC04_L07",
@@ -164,8 +176,10 @@
       "speaker_id": "Vikram",
       "speaker_hi": "विक्रम",
       "start_frame": 635,
-      "end_frame_exclusive": 695,
-      "dialogue_hi": "फाटक का कितना हिस्सा दिखा?"
+      "end_frame_exclusive": 678,
+      "dialogue_hi": "फाटक का कितना हिस्सा दिखा?",
+      "delivery": "Direct question at the same quiet level.",
+      "audio_file": "Renders/E01_SC04_Dialogue_Parler/Chosen/E01_SC04_L07_Vikram.wav"
     },
     {
       "cue_id": "E01_SC04_L08",
@@ -173,8 +187,10 @@
       "speaker_id": "Gopal",
       "speaker_hi": "गोपाल",
       "start_frame": 712,
-      "end_frame_exclusive": 770,
-      "dialogue_hi": "दीए से नीचे अँधेरा था।"
+      "end_frame_exclusive": 758,
+      "dialogue_hi": "दीए से नीचे अँधेरा था।",
+      "delivery": "Short, plain answer.",
+      "audio_file": "Renders/E01_SC04_Dialogue_Parler/Chosen/E01_SC04_L08_Gopal.wav"
     },
     {
       "cue_id": "E01_SC04_L09",
@@ -182,8 +198,10 @@
       "speaker_id": "Gopal",
       "speaker_hi": "गोपाल",
       "start_frame": 794,
-      "end_frame_exclusive": 959,
-      "dialogue_hi": "फिर मेरा ध्यान चप्पू पर चला गया। नाव में मेरी भतीजी थी। उसका हाथ पानी छू रहा था।"
+      "end_frame_exclusive": 934,
+      "dialogue_hi": "फिर मेरा ध्यान चप्पू पर चला गया। नाव में मेरी भतीजी थी। उसका हाथ पानी छू रहा था।",
+      "delivery": "Quieter on भतीजी; leave a beat before the final sentence.",
+      "audio_file": "Renders/E01_SC04_Dialogue_Parler/Chosen/E01_SC04_L09_Gopal.wav"
     },
     {
       "cue_id": "E01_SC04_L10",
@@ -191,8 +209,10 @@
       "speaker_id": "Gopal",
       "speaker_hi": "गोपाल",
       "start_frame": 1009,
-      "end_frame_exclusive": 1100,
-      "dialogue_hi": "महाराज, मुझे लगा मैं जानता हूँ वहाँ कौन था।"
+      "end_frame_exclusive": 1082,
+      "dialogue_hi": "महाराज, मुझे लगा मैं जानता हूँ वहाँ कौन था।",
+      "delivery": "Stress मुझे लगा; allow the certainty to drain from the line.",
+      "audio_file": "Renders/E01_SC04_Dialogue_Parler/Chosen/E01_SC04_L10_Gopal.wav"
     },
     {
       "cue_id": "E01_SC04_L11",
@@ -200,8 +220,10 @@
       "speaker_id": "Vikram",
       "speaker_hi": "विक्रम",
       "start_frame": 1132,
-      "end_frame_exclusive": 1255,
-      "dialogue_hi": "मुंशीजी, लाल कपड़ा, चौकी का दीया और देखने की जगह लिखिए।"
+      "end_frame_exclusive": 1243,
+      "dialogue_hi": "मुंशीजी, लाल कपड़ा, चौकी का दीया और देखने की जगह लिखिए।",
+      "delivery": "Dictate the three details with room for the clerk to follow.",
+      "audio_file": "Renders/E01_SC04_Dialogue_Parler/Chosen/E01_SC04_L11_Vikram.wav"
     },
     {
       "cue_id": "E01_SC04_L12",
@@ -210,8 +232,10 @@
       "speaker_hi": "विक्रम",
       "start_frame": 1266,
       "end_frame_exclusive": 1421,
-      "dialogue_hi": "नंदू का नाम वहीं लिखिए जहाँ गोपाल ने बताया है कि उसने पहचान कैसे की।"
+      "dialogue_hi": "नंदू का नाम वहीं लिखिए जहाँ गोपाल ने बताया है कि उसने पहचान कैसे की।",
+      "delivery": "Measured instruction; put the emphasis on पहचान कैसे की।",
+      "audio_file": "Renders/E01_SC04_Dialogue_Parler/Chosen/E01_SC04_L12_Vikram.wav"
     }
   ],
-  "dialogue_source": "Kokoro 82M timed Hindi, Gopal hm_psi and Vikram hm_omega"
+  "dialogue_source": "Indic Parler-TTS (ai4bharat/indic-parler-tts), Renders/E01_SC04_Dialogue_Parler/E01_SC04_Dialogue_Mix.wav"
 }

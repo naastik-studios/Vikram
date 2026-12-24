@@ -1,0 +1,87 @@
+{
+  "purpose": "Voice-design auditions (STORY_TO_VIDEO.md stage 2). Each candidate reads the character's test lines with 2 seeds; the user picks one by ear and voice_design.py --pick writes it to VOICE_BIBLE.json, which voice_chapter.py uses for every chapter.",
+  "seeds": [4101, 4202],
+  "characters": {
+    "Vikram": {
+      "pronoun": "he",
+      "lines": [
+        {"text": "तीन में से तीन... यह संयोग नहीं हो सकता। तीन किसमें से?", "delivery": "confident at first, then slowing down as he realises his mistake"}
+      ],
+      "candidates": [
+        {"id": "A", "voice": "Rohit", "person": "a king in his late thirties with a calm, smooth, low-pitched voice and quiet authority"},
+        {"id": "B", "voice": "Rohit", "person": "a young king in his early thirties, sharp and curious, with a clear, warm, mid-pitched voice and lively intelligence"},
+        {"id": "C", "voice": "Arjun", "person": "a young king in his early thirties with a clear, confident, mid-pitched voice and quiet authority"}
+      ]
+    },
+    "Betal": {
+      "pronoun": "he",
+      "lines": [
+        {"text": "मेरी आवाज़ इतनी डरावनी होती, महाराज, तो दफ़्तर में कोई मुझसे हिसाब न माँगता।", "delivery": "mock-offended, dry and witty, enjoying the joke"}
+      ],
+      "candidates": [
+        {"id": "A", "voice": "Bhanu", "person": "a dry, wry, sharp-witted man in his late forties with a clear, slightly high-pitched voice"},
+        {"id": "B", "voice": "Bhanu", "person": "a mischievous, quick-witted former accountant in his forties with a bright, playful, slightly nasal voice"},
+        {"id": "C", "voice": "Yash", "person": "a sly, amused, quick-witted man in his forties with a clear, lively, mid-to-high-pitched voice"}
+      ]
+    },
+    "Narrator": {
+      "pronoun": "she",
+      "lines": [
+        {"text": "उज्जयिनी के दरबार में उस सुबह डर भरा था। रुकिए — आप क्या कहेंगे?", "delivery": "a warm storyteller, slightly ominous, then a direct quiet question to the audience"}
+      ],
+      "candidates": [
+        {"id": "A", "voice": "Divya", "person": "a woman in her thirties, a calm and warm storyteller with a clear, mid-pitched voice"},
+        {"id": "B", "voice": "Rani", "person": "a woman in her thirties, a warm, engaging storyteller with a clear, expressive, mid-pitched voice"}
+      ]
+    },
+    "Ojha": {
+      "pronoun": "he",
+      "lines": [
+        {"text": "भूत की नज़र घाट वाले घर पर है। अमावस से पहले वह घर ख़ाली होना चाहिए।", "delivery": "a confident preacher, low, certain and menacing, holding the room"},
+        {"text": "अमावस से पहले... घाट वाले घर की नाव... डूब चुकी है।", "delivery": "as the ghost from the tree hollow: slow, hollow, booming and drawn-out"}
+      ],
+      "candidates": [
+        {"id": "A", "voice": "Aryan", "person": "a commanding holy man in his fifties with a deep, rich, resonant voice and a preacher's confidence"},
+        {"id": "B", "voice": "Varun", "person": "a commanding holy man in his fifties with a deep, rich, resonant voice and a preacher's confidence"},
+        {"id": "C", "voice": "Prakash", "person": "a commanding holy man in his fifties with a deep, rich, resonant voice and a preacher's confidence"},
+        {"id": "D", "voice": "Harish", "person": "a commanding holy man in his fifties with a deep, rich, resonant voice and a preacher's confidence"}
+      ]
+    },
+    "Clerk": {
+      "pronoun": "he",
+      "lines": [
+        {"text": "पाँच-छह, महाराज। बरसात में घाट पर एक-दो ज़्यादा।", "delivery": "a practical court clerk, dry and matter-of-fact, reading from a register"}
+      ],
+      "candidates": [
+        {"id": "A", "voice": "Nikhil", "person": "a middle-aged court clerk in his forties with a plain, precise, mid-pitched voice"},
+        {"id": "B", "voice": "Suresh", "person": "a middle-aged court clerk in his forties with a plain, precise, mid-pitched voice"},
+        {"id": "C", "voice": "Chetan", "person": "a middle-aged court clerk in his forties with a plain, precise, mid-pitched voice"}
+      ]
+    },
+    "Halwai": {
+      "pronoun": "he",
+      "lines": [
+        {"text": "मैं डर नहीं रहा। बस मेरी जलेबियाँ ठंडी हो रही हैं।", "delivery": "nervous, trying to sound brave, comic"}
+      ],
+      "candidates": [
+        {"id": "A", "voice": "Aryan", "person": "a plump, older sweet-seller in his fifties with a full, round, warm voice"},
+        {"id": "B", "voice": "Harish", "person": "a plump, jolly sweet-seller in his fifties with a full, round, warm, slightly comic voice"}
+      ]
+    },
+    "Chela": {
+      "pronoun": "he",
+      "lines": [
+        {"text": "मैं बस दीया जलाता था। बोलते तो गुरुजी थे।", "delivery": "scared and ashamed, blurting it out"}
+      ],
+      "candidates": [
+        {"id": "A", "voice": "Varun", "person": "a nervous young apprentice in his late teens with a light, clear, slightly high voice"},
+        {"id": "B", "voice": "Yash", "person": "a nervous young apprentice in his late teens with a light, clear, slightly high voice"},
+        {"id": "C", "voice": "Kiran", "person": "a nervous young apprentice in his late teens with a light, clear, slightly high voice"}
+      ]
+    }
+  },
+  "locked_without_audition": {
+    "Gopal": {"voice": "Aman", "person": "a boatman in his thirties with a warm, clear, mid-pitched voice", "pronoun": "he"},
+    "Guard": {"voice": "Nikhil", "person": "a young palace guard in his twenties with a plain, clear, mid-pitched voice", "pronoun": "he"}
+  }
+}

@@ -1,0 +1,1669 @@
+{
+ "episode": "E01",
+ "fps": 24,
+ "source": "Production/E01/RoughCut/E01_RoughCut.json",
+ "scenes": [
+  {
+   "id": "SC01",
+   "title": "निजी कक्ष, शाम",
+   "set": "Palace",
+   "time": "evening",
+   "music": "sc01_chamber",
+   "mood": "quiet, thoughtful evening in the palace; a king reading statements",
+   "music_take": "Production/E01/Audio/Music/Review/E01_sc01_chamber_30s_5102.wav",
+   "shots": [
+    {
+     "id": "SC01_SH01",
+     "camera": {
+      "set_camera": "window_tele"
+     },
+     "hold_s": 4.5,
+     "actors": [],
+     "lines": [
+      {
+       "speaker": "Narrator",
+       "text": "सात गवाहों ने कहा था कि पानी सीढ़ियाँ गिनता हुआ चढ़ा।",
+       "delivery": "calm opening, a story beginning",
+       "line_id": "SC01_SH01_L1",
+       "start_frame": 12,
+       "seconds": 3.4,
+       "end_frame_exclusive": 94,
+       "audio": "Renders/E01_Chapter_Voices/Chosen/SC01_SH01_L1.wav"
+      }
+     ],
+     "action": "The ghat below the palace window in the evening; only the top three steps are dry.",
+     "start_frame": 0,
+     "end_frame_exclusive": 111
+    },
+    {
+     "id": "SC01_SH02",
+     "camera": {
+      "set_camera": "chamber_wide"
+     },
+     "hold_s": 4,
+     "actors": [
+      {
+       "id": "Vikram",
+       "mark": "reading",
+       "pose": "read",
+       "face": "window"
+      }
+     ],
+     "lines": [
+      {
+       "speaker": "Narrator",
+       "text": "सुबह राजा विक्रम ने फाटक के रखवाले नंदू को बंदी बनाने का आदेश दिया था। सात लोगों की गवाही थी कि उसने रात को फाटक उठा दिया।",
+       "delivery": "even, informative",
+       "line_id": "SC01_SH02_L1",
+       "start_frame": 123,
+       "seconds": 8.94,
+       "end_frame_exclusive": 338,
+       "audio": "Renders/E01_Chapter_Voices/Chosen/SC01_SH02_L1.wav"
+      }
+     ],
+     "action": "Vikram at the reading place with the seven statements.",
+     "start_frame": 111,
+     "end_frame_exclusive": 355
+    },
+    {
+     "id": "SC01_SH03",
+     "camera": {
+      "near": "Vikram",
+      "framing": "medium close",
+      "from": "front-left"
+     },
+     "hold_s": 4,
+     "actors": [
+      {
+       "id": "Vikram",
+       "mark": "reading",
+       "pose": "read",
+       "face": "window"
+      }
+     ],
+     "lines": [
+      {
+       "speaker": "Narrator",
+       "text": "महल के दो मुंशी एक ही बात अलग-अलग ढंग से लिखते थे। इस बार सातों बयानों में पूरा वाक्य एक जैसा लिखा था।",
+       "delivery": "noticing something odd, slightly slower",
+       "line_id": "SC01_SH03_L1",
+       "start_frame": 367,
+       "seconds": 6.94,
+       "end_frame_exclusive": 534,
+       "audio": "Renders/E01_Chapter_Voices/Chosen/SC01_SH03_L1.wav"
+      }
+     ],
+     "action": "He folds the seventh statement and puts his finger on the first.",
+     "start_frame": 355,
+     "end_frame_exclusive": 551
+    },
+    {
+     "id": "SC01_SH04",
+     "camera": {
+      "set_camera": "window"
+     },
+     "hold_s": 4,
+     "actors": [
+      {
+       "id": "Vikram",
+       "mark": "reading",
+       "pose": "stand",
+       "face": "window"
+      }
+     ],
+     "lines": [
+      {
+       "speaker": "Narrator",
+       "text": "खिड़की से घाट की ऊपरी तीन सीढ़ियाँ दिख रही थीं। सुबह वहाँ पाँच दिखती थीं।",
+       "delivery": "quiet",
+       "line_id": "SC01_SH04_L1",
+       "start_frame": 563,
+       "seconds": 5.31,
+       "end_frame_exclusive": 691,
+       "audio": "Renders/E01_Chapter_Voices/Chosen/SC01_SH04_L1.wav"
+      }
+     ],
+     "action": "Over Vikram's shoulder to the ghat; lamps on the steps.",
+     "start_frame": 551,
+     "end_frame_exclusive": 708
+    },
+    {
+     "id": "SC01_SH05",
+     "camera": {
+      "set_camera": "guard"
+     },
+     "hold_s": 3,
+     "actors": [
+      {
+       "id": "Guard",
+       "mark": "guard_door",
+       "pose": "stand",
+       "face": "Vikram"
+      },
+      {
+       "id": "Vikram",
+       "mark": "reading",
+       "pose": "stand_listen",
+       "face": "Guard"
+      }
+     ],
+     "lines": [
+      {
+       "speaker": "Guard",
+       "text": "श्याम मुंशी के पुराने घर की तलाशी हो गई, महाराज। राजकीय बही के फटे पन्ने वहाँ भी नहीं मिले।",
+       "delivery": "respectful report",
+       "line_id": "SC01_SH05_L1",
+       "start_frame": 720,
+       "seconds": 6.43,
+       "end_frame_exclusive": 875,
+       "audio": "Renders/E01_Chapter_Voices/Chosen/SC01_SH05_L1.wav"
+      }
+     ],
+     "start_frame": 708,
+     "end_frame_exclusive": 892
+    },
+    {
+     "id": "SC01_SH06",
+     "camera": {
+      "near": "Vikram",
+      "framing": "medium",
+      "from": "front-right"
+     },
+     "hold_s": 3,
+     "actors": [
+      {
+       "id": "Vikram",
+       "mark": "reading",
+       "pose": "stand_listen",
+       "face": "Guard"
+      }
+     ],
+     "lines": [
+      {
+       "speaker": "Narrator",
+       "text": "तीन महीने पहले श्याम को दफ़्तर से निकाला गया था। वह हर हिसाब की कमज़ोर जगह पकड़कर उसी पर अटक जाता था, इसलिए लोग उसे बेताल कहते थे। अब वह श्मशान के पीछे की ऊँची ज़मीन पर रहता था।",
+       "delivery": "storyteller, a hint of dry humour",
+       "line_id": "SC01_SH06_L1",
+       "start_frame": 904,
+       "seconds": 12.87,
+       "end_frame_exclusive": 1213,
+       "audio": "Renders/E01_Chapter_Voices/Chosen/SC01_SH06_L1.wav"
+      }
+     ],
+     "start_frame": 892,
+     "end_frame_exclusive": 1230
+    },
+    {
+     "id": "SC01_SH07",
+     "camera": {
+      "set_camera": "chamber_wide"
+     },
+     "hold_s": 3,
+     "actors": [
+      {
+       "id": "Vikram",
+       "mark": "reading",
+       "pose": "gesture",
+       "face": "Guard"
+      },
+      {
+       "id": "Guard",
+       "mark": "guard_door",
+       "pose": "stand",
+       "face": "Vikram"
+      }
+     ],
+     "lines": [
+      {
+       "speaker": "Vikram",
+       "text": "घोड़ा तैयार करो।",
+       "delivery": "quiet decision, firm",
+       "line_id": "SC01_SH07_L1",
+       "start_frame": 1242,
+       "seconds": 1.41,
+       "end_frame_exclusive": 1276,
+       "audio": "Renders/E01_Chapter_Voices/Chosen/SC01_SH07_L1.wav"
+      }
+     ],
+     "action": "He gathers the seven statements.",
+     "start_frame": 1230,
+     "end_frame_exclusive": 1302
+    }
+   ],
+   "total_frames": 1302
+  },
+  {
+   "id": "SC02",
+   "title": "श्मशान, रात",
+   "set": "Smashan",
+   "time": "night",
+   "music": "sc02_smashan",
+   "mood": "night at the cremation ground; eerie but dry and wry, not horror",
+   "music_take": "Production/E01/Audio/Music/Review/E01_sc02_smashan_30s_5201.wav",
+   "shots": [
+    {
+     "id": "SC02_SH01",
+     "camera": {
+      "set_camera": "CAM | Entrance and horse"
+     },
+     "hold_s": 4,
+     "actors": [
+      {
+       "id": "Horse",
+       "mark": "horse",
+       "pose": "stand"
+      },
+      {
+       "id": "Vikram",
+       "mark": "horse",
+       "offset": [
+        1.2,
+        0.4,
+        0
+       ],
+       "pose": "gesture",
+       "face": "horse"
+      }
+     ],
+     "lines": [],
+     "action": "Vikram ties the horse outside.",
+     "start_frame": 0,
+     "end_frame_exclusive": 96
+    },
+    {
+     "id": "SC02_SH02",
+     "camera": {
+      "set_camera": "CAM | Cloth and heels from the path"
+     },
+     "hold_s": 4,
+     "actors": [
+      {
+       "id": "Vikram",
+       "mark": "cloth",
+       "offset": [
+        0,
+        -3.5,
+        0
+       ],
+       "pose": "stand",
+       "face": "cloth"
+      }
+     ],
+     "lines": [],
+     "action": "A white cloth hangs from the banyan; the wind lifts its edge and two heels show.",
+     "start_frame": 96,
+     "end_frame_exclusive": 192
+    },
+    {
+     "id": "SC02_SH03",
+     "camera": {
+      "set_camera": "CAM | Heels close"
+     },
+     "hold_s": 2.5,
+     "actors": [],
+     "lines": [],
+     "start_frame": 192,
+     "end_frame_exclusive": 252
+    },
+    {
+     "id": "SC02_SH04",
+     "camera": {
+      "set_camera": "CAM | Banyan, branch and chabutra"
+     },
+     "hold_s": 2.5,
+     "actors": [
+      {
+       "id": "Vikram",
+       "mark": "trunk",
+       "offset": [
+        0,
+        -1.6,
+        0
+       ],
+       "pose": "stand",
+       "face": "heels"
+      },
+      {
+       "id": "Betal",
+       "mark": "heels",
+       "pose": "sit",
+       "state": "ankle_swollen",
+       "face": "Vikram"
+      }
+     ],
+     "lines": [
+      {
+       "speaker": "Vikram",
+       "text": "नीचे उतरो, बेताल।",
+       "delivery": "calm, familiar, not shouting",
+       "line_id": "SC02_SH04_L1",
+       "start_frame": 264,
+       "seconds": 1.62,
+       "end_frame_exclusive": 303,
+       "audio": "Renders/E01_Chapter_Voices/Chosen/SC02_SH04_L1.wav"
+      }
+     ],
+     "start_frame": 252,
+     "end_frame_exclusive": 320
+    },
+    {
+     "id": "SC02_SH05",
+     "camera": {
+      "near": "Betal",
+      "framing": "medium",
+      "from": "below"
+     },
+     "hold_s": 3,
+     "actors": [
+      {
+       "id": "Betal",
+       "mark": "heels",
+       "pose": "sit",
+       "state": "ankle_swollen",
+       "face": "Vikram"
+      }
+     ],
+     "lines": [
+      {
+       "speaker": "Betal",
+       "text": "बाएँ पैर पर वज़न रख सकता हूँ। दायाँ आज घाट के पत्थरों में छोड़ आया। ऊपर चढ़ते वक़्त दर्द कम था।",
+       "delivery": "dry, wry, matter-of-fact about the pain",
+       "line_id": "SC02_SH05_L1",
+       "start_frame": 332,
+       "seconds": 7.37,
+       "end_frame_exclusive": 509,
+       "audio": "Renders/E01_Chapter_Voices/Chosen/SC02_SH05_L1.wav"
+      }
+     ],
+     "start_frame": 320,
+     "end_frame_exclusive": 526
+    },
+    {
+     "id": "SC02_SH06",
+     "camera": {
+      "set_camera": "CAM | Banyan, branch and chabutra"
+     },
+     "hold_s": 4,
+     "actors": [
+      {
+       "id": "Vikram",
+       "mark": "heels",
+       "offset": [
+        0.4,
+        -0.5,
+        -1.2
+       ],
+       "pose": "climb",
+       "face": "trunk"
+      },
+      {
+       "id": "Betal",
+       "mark": "heels",
+       "pose": "sit",
+       "state": "ankle_swollen",
+       "face": "Vikram"
+      }
+     ],
+     "lines": [],
+     "action": "Vikram climbs to the low branch; Betal's swollen right ankle shows under the dhoti.",
+     "start_frame": 526,
+     "end_frame_exclusive": 622
+    },
+    {
+     "id": "SC02_SH07",
+     "camera": {
+      "near": "Vikram",
+      "framing": "medium wide",
+      "from": "front",
+      "follow": true
+     },
+     "hold_s": 3,
+     "actors": [
+      {
+       "id": "Vikram",
+       "mark": "carry",
+       "pose": "carry",
+       "face": "horse",
+       "move_to": {
+        "mark": "horse",
+        "fraction": 0.3
+       }
+      },
+      {
+       "id": "Betal",
+       "attach": "Vikram",
+       "pose": "carried",
+       "state": "ankle_swollen"
+      }
+     ],
+     "lines": [
+      {
+       "speaker": "Betal",
+       "text": "तुम्हारे कंधे पर बैठकर सवाल करना मेरी नौकरी से कहीं अच्छा है।",
+       "delivery": "amused, teasing",
+       "line_id": "SC02_SH07_L1",
+       "start_frame": 634,
+       "seconds": 4.682,
+       "end_frame_exclusive": 747,
+       "audio": "Renders/E01_Chapter_Voices/Chosen/SC02_SH07_L1.wav"
+      },
+      {
+       "speaker": "Vikram",
+       "text": "तब तो सवाल करके देखो।",
+       "delivery": "light, accepting the challenge",
+       "line_id": "SC02_SH07_L2",
+       "start_frame": 755,
+       "seconds": 1.38,
+       "end_frame_exclusive": 789,
+       "audio": "Renders/E01_Chapter_Voices/Chosen/SC02_SH07_L2.wav"
+      },
+      {
+       "speaker": "Betal",
+       "text": "सात में से कितने गवाह कम करने पड़ेंगे, इससे पहले कि तुम नंदू को छोड़ दो?",
+       "delivery": "probing, sly",
+       "line_id": "SC02_SH07_L3",
+       "start_frame": 796,
+       "seconds": 5.86,
+       "end_frame_exclusive": 937,
+       "audio": "Renders/E01_Chapter_Voices/Chosen/SC02_SH07_L3.wav"
+      },
+      {
+       "speaker": "Vikram",
+       "text": "वह इस पर है कि बचे हुए गवाहों ने क्या देखा।",
+       "delivery": "reasoned, steady",
+       "line_id": "SC02_SH07_L4",
+       "start_frame": 945,
+       "seconds": 3.39,
+       "end_frame_exclusive": 1027,
+       "audio": "Renders/E01_Chapter_Voices/Chosen/SC02_SH07_L4.wav"
+      },
+      {
+       "speaker": "Betal",
+       "text": "सुबह भी इसी पर था।",
+       "delivery": "pointed, dry",
+       "line_id": "SC02_SH07_L5",
+       "start_frame": 1035,
+       "seconds": 1.5,
+       "end_frame_exclusive": 1071,
+       "audio": "Renders/E01_Chapter_Voices/Chosen/SC02_SH07_L5.wav"
+      }
+     ],
+     "action": "Vikram walks with Betal on his back towards the horse.",
+     "start_frame": 622,
+     "end_frame_exclusive": 1088
+    }
+   ],
+   "total_frames": 1088
+  },
+  {
+   "id": "SC03",
+   "title": "चबूतरा और शरण की ढलान, रात",
+   "set": "Smashan",
+   "time": "night",
+   "music": "sc03_reasoning",
+   "mood": "reasoning by lamplight; a slow realisation",
+   "music_take": "Production/E01/Audio/Music/Review/E01_sc03_reasoning_30s_5302.wav",
+   "shots": [
+    {
+     "id": "SC03_SH01",
+     "camera": {
+      "set_camera": "CAM | Banyan, branch and chabutra"
+     },
+     "hold_s": 3,
+     "actors": [
+      {
+       "id": "Betal",
+       "mark": "chabutra",
+       "pose": "sit",
+       "state": "ankle_swollen",
+       "face": "Vikram"
+      },
+      {
+       "id": "Vikram",
+       "mark": "chabutra",
+       "offset": [
+        1.0,
+        -0.6,
+        0
+       ],
+       "pose": "read",
+       "face": "Betal"
+      }
+     ],
+     "lines": [
+      {
+       "speaker": "Vikram",
+       "text": "हलवाई छत पर था। उसकी पड़ोसन मवेशी खोल रही थी। गोपाल नदी में नाव चला रहा था। तीन अलग जगहों के लोग एक बात कहें, तो मुझे उस पर भरोसा करने की वजह मिलती है।",
+       "delivery": "laying out his reasoning, confident",
+       "line_id": "SC03_SH01_L1",
+       "start_frame": 12,
+       "seconds": 11.71,
+       "end_frame_exclusive": 294,
+       "audio": "Renders/E01_Chapter_Voices/Chosen/SC03_SH01_L1.wav"
+      }
+     ],
+     "action": "Halfway to the horse, Vikram sets Betal on a chabutra and takes out the statements.",
+     "start_frame": 0,
+     "end_frame_exclusive": 310
+    },
+    {
+     "id": "SC03_SH02",
+     "camera": {
+      "near": "Betal",
+      "framing": "medium close",
+      "from": "front"
+     },
+     "hold_s": 2,
+     "actors": [
+      {
+       "id": "Betal",
+       "mark": "chabutra",
+       "pose": "sit",
+       "state": "ankle_swollen",
+       "face": "Vikram"
+      }
+     ],
+     "lines": [
+      {
+       "speaker": "Betal",
+       "text": "हलवाई की छत देखी है?",
+       "delivery": "short, knowing question",
+       "line_id": "SC03_SH02_L1",
+       "start_frame": 322,
+       "seconds": 1.35,
+       "end_frame_exclusive": 355,
+       "audio": "Renders/E01_Chapter_Voices/Chosen/SC03_SH02_L1.wav"
+      }
+     ],
+     "start_frame": 310,
+     "end_frame_exclusive": 372
+    },
+    {
+     "id": "SC03_SH03",
+     "set": "Town",
+     "time": "day",
+     "camera": {
+      "set_camera": "CAM | Halwai roof eye to the ghat (wide)"
+     },
+     "hold_s": 3.5,
+     "actors": [],
+     "lines": [
+      {
+       "speaker": "Narrator",
+       "text": "विक्रम वहाँ कर वसूलने वाले अफ़सर के साथ गया था। छत से घाट साफ़ दिखता था।",
+       "delivery": "remembering",
+       "line_id": "SC03_SH03_L1",
+       "start_frame": 384,
+       "seconds": 5.08,
+       "end_frame_exclusive": 506,
+       "audio": "Renders/E01_Chapter_Voices/Chosen/SC03_SH03_L1.wav"
+      }
+     ],
+     "start_frame": 372,
+     "end_frame_exclusive": 523
+    },
+    {
+     "id": "SC03_SH04",
+     "set": "Town",
+     "time": "day",
+     "camera": {
+      "set_camera": "CAM | Mandi shed from lane B"
+     },
+     "hold_s": 3.5,
+     "actors": [],
+     "lines": [
+      {
+       "speaker": "Narrator",
+       "text": "पर बीच में अनाज मंडी का ऊँचा छप्पर था। फाटक छप्पर की दूसरी ओर था।",
+       "delivery": "a quiet turn, realisation",
+       "line_id": "SC03_SH04_L1",
+       "start_frame": 535,
+       "seconds": 4.68,
+       "end_frame_exclusive": 648,
+       "audio": "Renders/E01_Chapter_Voices/Chosen/SC03_SH04_L1.wav"
+      }
+     ],
+     "start_frame": 523,
+     "end_frame_exclusive": 665
+    },
+    {
+     "id": "SC03_SH05",
+     "camera": {
+      "near": "Betal",
+      "framing": "medium",
+      "from": "front-right"
+     },
+     "hold_s": 3,
+     "actors": [
+      {
+       "id": "Betal",
+       "mark": "chabutra",
+       "pose": "offer_page",
+       "state": "ankle_swollen",
+       "face": "Vikram"
+      },
+      {
+       "id": "Vikram",
+       "mark": "chabutra",
+       "offset": [
+        1.0,
+        -0.6,
+        0
+       ],
+       "pose": "stand_listen",
+       "face": "Betal"
+      }
+     ],
+     "lines": [
+      {
+       "speaker": "Narrator",
+       "text": "बेताल ने पोटली खोली। सबसे ऊपर कल रात की एक सूची थी। श्मशान की ढलान पर उसने और दो नाविकों ने बस्ती से आए लोगों के नाम, आने के क्रम से लिखे थे।",
+       "delivery": "even",
+       "line_id": "SC03_SH05_L1",
+       "start_frame": 677,
+       "seconds": 10.91,
+       "end_frame_exclusive": 939,
+       "audio": "Renders/E01_Chapter_Voices/Chosen/SC03_SH05_L1.wav"
+      }
+     ],
+     "start_frame": 665,
+     "end_frame_exclusive": 956
+    },
+    {
+     "id": "SC03_SH06",
+     "set": "Sharan",
+     "time": "night",
+     "camera": {
+      "set_camera": "CAM | Seating and Gopal's place"
+     },
+     "hold_s": 4,
+     "actors": [
+      {
+       "id": "Sailors",
+       "mark": "board",
+       "pose": "write"
+      },
+      {
+       "id": "Gopal",
+       "mark": "gopal_seat",
+       "pose": "sit_ground"
+      },
+      {
+       "id": "Mausi",
+       "mark": "mausi",
+       "pose": "sit_ground"
+      },
+      {
+       "id": "Crowd",
+       "mark": "seats",
+       "pose": "sit_ground"
+      }
+     ],
+     "lines": [
+      {
+       "speaker": "Narrator",
+       "text": "गोपाल तीसरे नंबर पर था। बाक़ी छह भी उसी सूची में थे। हलवाई और उसकी पड़ोसन के नाम तो एक ही पंक्ति में थे।",
+       "delivery": "slow, the point lands",
+       "line_id": "SC03_SH06_L1",
+       "start_frame": 968,
+       "seconds": 8.42,
+       "end_frame_exclusive": 1171,
+       "audio": "Renders/E01_Chapter_Voices/Chosen/SC03_SH06_L1.wav"
+      }
+     ],
+     "action": "Insert of the previous night: the sailors writing the list on the refuge slope; Gopal seated third.",
+     "start_frame": 956,
+     "end_frame_exclusive": 1187
+    },
+    {
+     "id": "SC03_SH07",
+     "camera": {
+      "near": "Vikram",
+      "framing": "medium close",
+      "from": "front-left"
+     },
+     "hold_s": 2.5,
+     "actors": [
+      {
+       "id": "Vikram",
+       "mark": "chabutra",
+       "offset": [
+        1.0,
+        -0.6,
+        0
+       ],
+       "pose": "read",
+       "face": "Betal"
+      }
+     ],
+     "lines": [
+      {
+       "speaker": "Vikram",
+       "text": "एक जगह शरण लेने से उनकी आँखें एक नहीं हो जातीं।",
+       "delivery": "half to himself, conceding",
+       "line_id": "SC03_SH07_L1",
+       "start_frame": 1199,
+       "seconds": 3.67,
+       "end_frame_exclusive": 1288,
+       "audio": "Renders/E01_Chapter_Voices/Chosen/SC03_SH07_L1.wav"
+      }
+     ],
+     "start_frame": 1187,
+     "end_frame_exclusive": 1304
+    },
+    {
+     "id": "SC03_SH08",
+     "camera": {
+      "near": "Betal",
+      "framing": "medium close",
+      "from": "front"
+     },
+     "hold_s": 2.5,
+     "actors": [
+      {
+       "id": "Betal",
+       "mark": "chabutra",
+       "pose": "sit",
+       "state": "ankle_swollen",
+       "face": "Vikram"
+      }
+     ],
+     "lines": [
+      {
+       "speaker": "Betal",
+       "text": "हाँ। अब बताओ, कौन-सी बात तुम्हारा मन बदलेगी?",
+       "delivery": "gentle challenge",
+       "line_id": "SC03_SH08_L1",
+       "start_frame": 1316,
+       "seconds": 2.95,
+       "end_frame_exclusive": 1387,
+       "audio": "Renders/E01_Chapter_Voices/Chosen/SC03_SH08_L1.wav"
+      }
+     ],
+     "start_frame": 1304,
+     "end_frame_exclusive": 1404
+    },
+    {
+     "id": "SC03_SH09",
+     "camera": {
+      "set_camera": "CAM | Banyan, branch and chabutra"
+     },
+     "hold_s": 3,
+     "actors": [
+      {
+       "id": "Betal",
+       "mark": "chabutra",
+       "pose": "sit",
+       "state": "ankle_swollen",
+       "face": "Vikram"
+      },
+      {
+       "id": "Vikram",
+       "mark": "chabutra",
+       "offset": [
+        1.0,
+        -0.6,
+        0
+       ],
+       "pose": "gesture",
+       "face": "Betal"
+      }
+     ],
+     "lines": [
+      {
+       "speaker": "Vikram",
+       "text": "मैं हर एक से पूछूँगा कि उसने ख़ुद क्या देखा, और नंदू का नाम कहाँ से आया। अगर पहचान की बात एक ही आदमी से चली है, तो उसकी गवाही का वज़न भी एक आदमी की गवाही जितना होगा।",
+       "delivery": "after a pause; deciding, measured",
+       "line_id": "SC03_SH09_L1",
+       "start_frame": 1416,
+       "seconds": 13.23,
+       "end_frame_exclusive": 1734,
+       "audio": "Renders/E01_Chapter_Voices/Chosen/SC03_SH09_L1.wav"
+      }
+     ],
+     "start_frame": 1404,
+     "end_frame_exclusive": 1751
+    },
+    {
+     "id": "SC03_SH10",
+     "camera": {
+      "near": "Betal",
+      "framing": "medium",
+      "from": "front-right"
+     },
+     "hold_s": 2.5,
+     "actors": [
+      {
+       "id": "Betal",
+       "mark": "chabutra",
+       "pose": "sit",
+       "state": "ankle_swollen",
+       "face": "Vikram"
+      }
+     ],
+     "lines": [
+      {
+       "speaker": "Betal",
+       "text": "सुबह दरबार में भी यही कहना। वहाँ नंदू सुन सकेगा।",
+       "delivery": "quiet, meaningful",
+       "line_id": "SC03_SH10_L1",
+       "start_frame": 1763,
+       "seconds": 4.03,
+       "end_frame_exclusive": 1860,
+       "audio": "Renders/E01_Chapter_Voices/Chosen/SC03_SH10_L1.wav"
+      }
+     ],
+     "start_frame": 1751,
+     "end_frame_exclusive": 1877
+    },
+    {
+     "id": "SC03_SH11",
+     "set": "Sharan",
+     "time": "night",
+     "camera": {
+      "set_camera": "CAM | Path up to the hut"
+     },
+     "hold_s": 5,
+     "actors": [
+      {
+       "id": "Vikram",
+       "mark": "hut_door",
+       "offset": [
+        0,
+        -6,
+        0
+       ],
+       "pose": "carry",
+       "face": "hut_door",
+       "move_to": {
+        "mark": "hut_door",
+        "fraction": 0.7
+       }
+      },
+      {
+       "id": "Betal",
+       "attach": "Vikram",
+       "pose": "carried",
+       "state": "ankle_swollen"
+      }
+     ],
+     "lines": [],
+     "action": "Vikram carries Betal up the slope to his hut.",
+     "start_frame": 1877,
+     "end_frame_exclusive": 1997
+    }
+   ],
+   "total_frames": 1997
+  },
+  {
+   "id": "SC04",
+   "title": "पूछताछ का कमरा, अगली सुबह",
+   "set": "Palace",
+   "time": "morning",
+   "music": "sc04_court",
+   "mood": "morning interrogation; patient, procedural",
+   "music_take": "Production/E01/Audio/Music/Review/E01_sc04_court_20s_4602.wav",
+   "shots": [
+    {
+     "id": "SC04_SHA1",
+     "camera": {
+      "set_camera": "iq_wide"
+     },
+     "hold_s": 4,
+     "actors": [
+      {
+       "id": "Vikram",
+       "mark": "vikram_iq",
+       "pose": "stand"
+      },
+      {
+       "id": "Clerk",
+       "mark": "clerk_iq",
+       "pose": "write"
+      }
+     ],
+     "lines": [
+      {
+       "speaker": "Narrator",
+       "text": "अगली सुबह विक्रम ने सातों गवाहों को एक-एक करके बुलवाया। फ़र्श पर चूने से नदी, फाटक और अनाज मंडी बनी थी। हर आदमी को पहले वहाँ खड़ा होना था, जहाँ वह पानी आने के वक़्त था।",
+       "delivery": "even, procedural",
+       "line_id": "SC04_SHA1_L1",
+       "start_frame": 12,
+       "seconds": 12.64,
+       "end_frame_exclusive": 316,
+       "audio": "Renders/E01_Chapter_Voices/Chosen/SC04_SHA1_L1.wav"
+      }
+     ],
+     "start_frame": 0,
+     "end_frame_exclusive": 333
+    },
+    {
+     "id": "SC04_SHA2",
+     "camera": {
+      "set_camera": "iq_wide"
+     },
+     "hold_s": 3,
+     "actors": [
+      {
+       "id": "Halwai",
+       "mark": "chalk",
+       "offset": [
+        -1.2,
+        0.6,
+        0
+       ],
+       "pose": "stand",
+       "face": "Vikram"
+      },
+      {
+       "id": "Vikram",
+       "mark": "vikram_iq",
+       "pose": "stand_listen",
+       "face": "Halwai"
+      },
+      {
+       "id": "Clerk",
+       "mark": "clerk_iq",
+       "pose": "write"
+      }
+     ],
+     "lines": [
+      {
+       "speaker": "Halwai",
+       "text": "मैंने नीचे रखी तेल की मटकी तैरते देखी। फिर सामने की छत से एक लड़का चिल्लाया।",
+       "delivery": "eager, a little self-important",
+       "line_id": "SC04_SHA2_L1",
+       "start_frame": 345,
+       "seconds": 8.023,
+       "end_frame_exclusive": 538,
+       "audio": "Renders/E01_Chapter_Voices/Chosen/SC04_SHA2_L1.wav"
+      }
+     ],
+     "start_frame": 333,
+     "end_frame_exclusive": 555
+    },
+    {
+     "id": "SC04_SHA3",
+     "camera": {
+      "near": "Vikram",
+      "framing": "medium close",
+      "from": "front"
+     },
+     "hold_s": 2,
+     "actors": [
+      {
+       "id": "Vikram",
+       "mark": "vikram_iq",
+       "pose": "stand_listen",
+       "face": "Halwai"
+      }
+     ],
+     "lines": [
+      {
+       "speaker": "Vikram",
+       "text": "फाटक कहाँ था?",
+       "delivery": "simple, probing",
+       "line_id": "SC04_SHA3_L1",
+       "start_frame": 567,
+       "seconds": 1.17,
+       "end_frame_exclusive": 596,
+       "audio": "Renders/E01_Chapter_Voices/Chosen/SC04_SHA3_L1.wav"
+      }
+     ],
+     "start_frame": 555,
+     "end_frame_exclusive": 612
+    },
+    {
+     "id": "SC04_SHA4",
+     "camera": {
+      "near": "Halwai",
+      "framing": "medium",
+      "from": "front-left"
+     },
+     "hold_s": 3,
+     "actors": [
+      {
+       "id": "Halwai",
+       "mark": "chalk",
+       "offset": [
+        -1.2,
+        0.6,
+        0
+       ],
+       "pose": "point",
+       "face": "Vikram"
+      }
+     ],
+     "lines": [
+      {
+       "speaker": "Halwai",
+       "text": "मंडी के उस पार। गोपाल ने बताया था कि फाटक के पास नंदू था। उसी ने कहा था, पानी सीढ़ियाँ गिनता हुआ चढ़ा। एकदम वैसा ही लग रहा था।",
+       "delivery": "pointing, then a little unsure, then pleased with the phrase",
+       "line_id": "SC04_SHA4_L1",
+       "start_frame": 624,
+       "seconds": 9.407,
+       "end_frame_exclusive": 850,
+       "audio": "Renders/E01_Chapter_Voices/Chosen/SC04_SHA4_L1.wav"
+      }
+     ],
+     "start_frame": 612,
+     "end_frame_exclusive": 867
+    },
+    {
+     "id": "SC04_SHA5",
+     "camera": {
+      "near": "Neighbour",
+      "framing": "wide",
+      "from": "front"
+     },
+     "hold_s": 4,
+     "actors": [
+      {
+       "id": "Neighbour",
+       "mark": "next_witness",
+       "pose": "stand"
+      },
+      {
+       "id": "BellBoy",
+       "mark": "next_witness",
+       "offset": [
+        -0.8,
+        0,
+        0
+       ],
+       "pose": "stand"
+      },
+      {
+       "id": "Mausi",
+       "mark": "next_witness",
+       "offset": [
+        0.8,
+        0,
+        0
+       ],
+       "pose": "stand"
+      },
+      {
+       "id": "WitnessA",
+       "mark": "next_witness",
+       "offset": [
+        -1.6,
+        0.3,
+        0
+       ],
+       "pose": "stand"
+      },
+      {
+       "id": "WitnessB",
+       "mark": "next_witness",
+       "offset": [
+        1.6,
+        0.3,
+        0
+       ],
+       "pose": "stand"
+      }
+     ],
+     "lines": [
+      {
+       "speaker": "Narrator",
+       "text": "पड़ोसन को नंदू का नाम हलवाई से मिला। घंटी सुनने वाले लड़के ने यह बात अपनी मौसी से सुनी थी, और मौसी ढलान पर गोपाल के पास बैठी थी। दो और लोगों से पूछने पर भी बात वहीं पहुँची। छह के छह बयानों में एक ही नाविक की ख़बर थी।",
+       "delivery": "steady build, the pattern becomes clear",
+       "line_id": "SC04_SHA5_L1",
+       "start_frame": 879,
+       "seconds": 16.64,
+       "end_frame_exclusive": 1279,
+       "audio": "Renders/E01_Chapter_Voices/Chosen/SC04_SHA5_L1.wav"
+      }
+     ],
+     "start_frame": 867,
+     "end_frame_exclusive": 1296
+    },
+    {
+     "id": "SC04_SHA6",
+     "camera": {
+      "set_camera": "iq_wide"
+     },
+     "hold_s": 2.5,
+     "actors": [
+      {
+       "id": "Vikram",
+       "mark": "vikram_iq",
+       "pose": "gesture",
+       "face": "Clerk"
+      },
+      {
+       "id": "Clerk",
+       "mark": "clerk_iq",
+       "pose": "write"
+      }
+     ],
+     "lines": [
+      {
+       "speaker": "Vikram",
+       "text": "मुंशीजी, इन सबकी अपनी-अपनी बातें भी दर्ज कीजिए।",
+       "delivery": "calm instruction",
+       "line_id": "SC04_SHA6_L1",
+       "start_frame": 1308,
+       "seconds": 3.69,
+       "end_frame_exclusive": 1397,
+       "audio": "Renders/E01_Chapter_Voices/Chosen/SC04_SHA6_L1.wav"
+      }
+     ],
+     "start_frame": 1296,
+     "end_frame_exclusive": 1414
+    },
+    {
+     "id": "SC04_TESTIMONY",
+     "insert_film": "Production/E01/Unity_Review/E01_Gopal_Testimony_Unity.mp4",
+     "skip_title_cards": true,
+     "note": "Gopal's testimony, already built in Unity (11 shots, about 62 s). Re-encode it without the title captions for the chapter cut.",
+     "start_frame": 1414,
+     "end_frame_exclusive": 1414
+    }
+   ],
+   "total_frames": 1414
+  },
+  {
+   "id": "SC05",
+   "title": "खुला दरबार",
+   "set": "Palace",
+   "time": "morning",
+   "music": "sc05_darbar",
+   "mood": "public court; tension, then release and warmth",
+   "music_take": "Production/E01/Audio/Music/Review/E01_sc05_darbar_30s_5503.wav",
+   "shots": [
+    {
+     "id": "SC05_SH01",
+     "camera": {
+      "set_camera": "darbar_wide"
+     },
+     "hold_s": 4,
+     "actors": [
+      {
+       "id": "Vikram",
+       "mark": "throne",
+       "pose": "sit"
+      },
+      {
+       "id": "Nandu",
+       "mark": "nandu",
+       "pose": "hands_bound",
+       "face": "throne"
+      },
+      {
+       "id": "Guard",
+       "mark": "nandu",
+       "offset": [
+        0.9,
+        0.3,
+        0
+       ],
+       "pose": "stand",
+       "face": "throne"
+      },
+      {
+       "id": "Clerk",
+       "mark": "clerk_darbar",
+       "pose": "write"
+      },
+      {
+       "id": "Crowd",
+       "mark": "darbar",
+       "pose": "stand"
+      }
+     ],
+     "lines": [],
+     "action": "Nandu is brought into the open court with his wrists tied.",
+     "start_frame": 0,
+     "end_frame_exclusive": 96
+    },
+    {
+     "id": "SC05_SH02",
+     "camera": {
+      "near": "Daughter",
+      "framing": "medium wide",
+      "from": "front-left"
+     },
+     "hold_s": 3.5,
+     "actors": [
+      {
+       "id": "Daughter",
+       "mark": "daughter",
+       "pose": "stand",
+       "face": "Nandu",
+       "prop": "reed_boat"
+      },
+      {
+       "id": "Crowd",
+       "mark": "darbar",
+       "pose": "stand"
+      }
+     ],
+     "lines": [],
+     "action": "His daughter squeezes between people's legs, holding a little reed boat.",
+     "start_frame": 96,
+     "end_frame_exclusive": 180
+    },
+    {
+     "id": "SC05_SH03",
+     "camera": {
+      "set_camera": "darbar_story"
+     },
+     "hold_s": 3.5,
+     "actors": [
+      {
+       "id": "Nandu",
+       "mark": "nandu_hands",
+       "pose": "hands_bound",
+       "face": "Daughter"
+      },
+      {
+       "id": "Daughter",
+       "mark": "daughter",
+       "pose": "stand",
+       "face": "Nandu",
+       "prop": "reed_boat"
+      }
+     ],
+     "lines": [],
+     "action": "Nandu reaches for her with both hands; the rope stops them halfway.",
+     "start_frame": 180,
+     "end_frame_exclusive": 264
+    },
+    {
+     "id": "SC05_SH04",
+     "camera": {
+      "near": "Vikram",
+      "framing": "medium",
+      "from": "front"
+     },
+     "hold_s": 3,
+     "actors": [
+      {
+       "id": "Vikram",
+       "mark": "throne",
+       "pose": "read",
+       "prop": "order"
+      }
+     ],
+     "lines": [
+      {
+       "speaker": "Narrator",
+       "text": "विक्रम ने अपने सामने से कल का आदेश उठाया। उसकी मुहर साफ़ थी। उसने आदेश ख़ुद पढ़ा।",
+       "delivery": "slow, weighty",
+       "line_id": "SC05_SH04_L1",
+       "start_frame": 276,
+       "seconds": 5.78,
+       "end_frame_exclusive": 415,
+       "audio": "Renders/E01_Chapter_Voices/Chosen/SC05_SH04_L1.wav"
+      }
+     ],
+     "start_frame": 264,
+     "end_frame_exclusive": 432
+    },
+    {
+     "id": "SC05_SH05",
+     "camera": {
+      "set_camera": "darbar_wide"
+     },
+     "hold_s": 3,
+     "actors": [
+      {
+       "id": "Vikram",
+       "mark": "throne",
+       "pose": "read",
+       "prop": "order"
+      },
+      {
+       "id": "Nandu",
+       "mark": "nandu",
+       "pose": "hands_bound",
+       "face": "throne"
+      },
+      {
+       "id": "Crowd",
+       "mark": "darbar",
+       "pose": "stand"
+      }
+     ],
+     "lines": [
+      {
+       "speaker": "Vikram",
+       "text": "फाटक पर नंदू की पहचान के समर्थन में जिन सात बयानों का मैंने हवाला दिया था, वे एक ही आदमी के देखे लाल कपड़े पर टिके हैं। नंदू को बंदी बनाने का अपना आदेश मैं वापस लेता हूँ।",
+       "delivery": "public, clear, owning his mistake without drama",
+       "line_id": "SC05_SH05_L1",
+       "start_frame": 444,
+       "seconds": 14.49,
+       "end_frame_exclusive": 792,
+       "audio": "Renders/E01_Chapter_Voices/Chosen/SC05_SH05_L1.wav"
+      }
+     ],
+     "start_frame": 432,
+     "end_frame_exclusive": 809
+    },
+    {
+     "id": "SC05_SH06",
+     "camera": {
+      "set_camera": "darbar_story"
+     },
+     "hold_s": 3,
+     "actors": [
+      {
+       "id": "Nandu",
+       "mark": "nandu_hands",
+       "pose": "gesture",
+       "face": "throne",
+       "prop": "reed_boat"
+      },
+      {
+       "id": "Daughter",
+       "mark": "daughter",
+       "pose": "stand",
+       "face": "Nandu"
+      },
+      {
+       "id": "Guard",
+       "mark": "nandu",
+       "offset": [
+        0.6,
+        0.2,
+        0
+       ],
+       "pose": "gesture",
+       "face": "Nandu"
+      }
+     ],
+     "lines": [
+      {
+       "speaker": "Nandu",
+       "text": "महाराज, आप अब भी पूछेंगे कि पानी कहाँ से आया?",
+       "delivery": "freed, still wary, sincere question",
+       "line_id": "SC05_SH06_L1",
+       "start_frame": 821,
+       "seconds": 3.42,
+       "end_frame_exclusive": 904,
+       "audio": "Renders/E01_Chapter_Voices/Chosen/SC05_SH06_L1.wav"
+      }
+     ],
+     "action": "The rope is untied; Nandu takes his daughter's boat and looks at Vikram.",
+     "start_frame": 809,
+     "end_frame_exclusive": 920
+    },
+    {
+     "id": "SC05_SH07",
+     "camera": {
+      "near": "Vikram",
+      "framing": "medium close",
+      "from": "front"
+     },
+     "hold_s": 3,
+     "actors": [
+      {
+       "id": "Vikram",
+       "mark": "throne",
+       "pose": "gesture",
+       "face": "Nandu"
+      }
+     ],
+     "lines": [
+      {
+       "speaker": "Vikram",
+       "text": "हाँ। फाटक की ओर से आया हो सकता है, नदी किनारे की नीची दीवार के ऊपर से भी। पानी घटते ही दोनों ओर की गाद और ऊँचे पानी के निशान देखेंगे, और मिटने से पहले दर्ज करेंगे। तुम घाट को जानते हो। चलना चाहो, तो तुम्हारी बात भी दर्ज होगी।",
+       "delivery": "practical, respectful, inviting",
+       "line_id": "SC05_SH07_L1",
+       "start_frame": 932,
+       "seconds": 16.89,
+       "end_frame_exclusive": 1338,
+       "audio": "Renders/E01_Chapter_Voices/Chosen/SC05_SH07_L1.wav"
+      }
+     ],
+     "start_frame": 920,
+     "end_frame_exclusive": 1355
+    },
+    {
+     "id": "SC05_SH08",
+     "camera": {
+      "set_camera": "darbar_story"
+     },
+     "hold_s": 3,
+     "actors": [
+      {
+       "id": "Nandu",
+       "mark": "nandu_hands",
+       "pose": "kneel",
+       "face": "Daughter"
+      },
+      {
+       "id": "Daughter",
+       "mark": "daughter",
+       "pose": "stand",
+       "face": "Nandu",
+       "prop": "reed_boat"
+      }
+     ],
+     "lines": [
+      {
+       "speaker": "Nandu",
+       "text": "पहले उसे घर ले जाऊँगा।",
+       "delivery": "soft, warm, tired",
+       "line_id": "SC05_SH08_L1",
+       "start_frame": 1367,
+       "seconds": 1.51,
+       "end_frame_exclusive": 1404,
+       "audio": "Renders/E01_Chapter_Voices/Chosen/SC05_SH08_L1.wav"
+      }
+     ],
+     "action": "He gives the boat back to his daughter.",
+     "start_frame": 1355,
+     "end_frame_exclusive": 1427
+    }
+   ],
+   "total_frames": 1427
+  },
+  {
+   "id": "SC06",
+   "title": "श्मशान, शाम",
+   "set": "Smashan",
+   "time": "dusk",
+   "music": "sc06_dusk",
+   "mood": "dusk; calm, then an unsettling hook",
+   "music_take": "Production/E01/Audio/Music/Review/E01_sc06_dusk_30s_5605.wav",
+   "shots": [
+    {
+     "id": "SC06_SH01",
+     "camera": {
+      "set_camera": "CAM | Root seat"
+     },
+     "hold_s": 4,
+     "actors": [
+      {
+       "id": "Betal",
+       "mark": "root_seat",
+       "pose": "tie_ankle",
+       "state": "ankle_wrapped"
+      },
+      {
+       "id": "Vikram",
+       "mark": "root_seat",
+       "offset": [
+        1.8,
+        -1.2,
+        0
+       ],
+       "pose": "stand",
+       "face": "Betal"
+      }
+     ],
+     "lines": [
+      {
+       "speaker": "Narrator",
+       "text": "दिन ढला तो विक्रम श्मशान लौटा। बेताल बरगद की जड़ पर बैठा अपना टखना बाँध रहा था।",
+       "delivery": "calm, evening",
+       "line_id": "SC06_SH01_L1",
+       "start_frame": 12,
+       "seconds": 6.23,
+       "end_frame_exclusive": 162,
+       "audio": "Renders/E01_Chapter_Voices/Chosen/SC06_SH01_L1.wav"
+      }
+     ],
+     "start_frame": 0,
+     "end_frame_exclusive": 179
+    },
+    {
+     "id": "SC06_SH02",
+     "camera": {
+      "near": "Betal",
+      "framing": "medium",
+      "from": "front-right"
+     },
+     "hold_s": 3,
+     "actors": [
+      {
+       "id": "Betal",
+       "mark": "root_seat",
+       "pose": "offer_page",
+       "state": "ankle_wrapped",
+       "face": "Vikram",
+       "prop": "page_mohalla"
+      }
+     ],
+     "lines": [
+      {
+       "speaker": "Narrator",
+       "text": "पन्ने पर निचली बस्ती के मुहल्लों के नाम और बाढ़ में मरे लोगों की गिनती थी। एक मुहल्ले के आगे का खाना ख़ाली था।",
+       "delivery": "quiet, ominous",
+       "line_id": "SC06_SH02_L1",
+       "start_frame": 191,
+       "seconds": 7.93,
+       "end_frame_exclusive": 382,
+       "audio": "Renders/E01_Chapter_Voices/Chosen/SC06_SH02_L1.wav"
+      }
+     ],
+     "start_frame": 179,
+     "end_frame_exclusive": 399
+    },
+    {
+     "id": "SC06_SH03",
+     "camera": {
+      "near": "Vikram",
+      "framing": "medium close",
+      "from": "front-left"
+     },
+     "hold_s": 2.5,
+     "actors": [
+      {
+       "id": "Vikram",
+       "mark": "root_seat",
+       "offset": [
+        1.8,
+        -1.2,
+        0
+       ],
+       "pose": "read",
+       "face": "Betal",
+       "prop": "page_mohalla"
+      }
+     ],
+     "lines": [
+      {
+       "speaker": "Vikram",
+       "text": "इस बार, पहले उस आदमी से मिलेंगे जिसने यह खाना छोड़ा।",
+       "delivery": "resolved, a lesson learned",
+       "line_id": "SC06_SH03_L1",
+       "start_frame": 411,
+       "seconds": 3.63,
+       "end_frame_exclusive": 499,
+       "audio": "Renders/E01_Chapter_Voices/Chosen/SC06_SH03_L1.wav"
+      }
+     ],
+     "start_frame": 399,
+     "end_frame_exclusive": 515
+    },
+    {
+     "id": "SC06_SH04",
+     "camera": {
+      "near": "Betal",
+      "framing": "medium close",
+      "from": "front"
+     },
+     "hold_s": 2.5,
+     "actors": [
+      {
+       "id": "Betal",
+       "mark": "root_seat",
+       "pose": "offer_page",
+       "state": "ankle_wrapped",
+       "face": "Vikram",
+       "prop": "page_seal"
+      }
+     ],
+     "lines": [
+      {
+       "speaker": "Betal",
+       "text": "पहले यह देखो। गिनती कहाँ तक होगी, इसका आदेश किसने दिया था?",
+       "delivery": "soft, sly, the trap closing",
+       "line_id": "SC06_SH04_L1",
+       "start_frame": 527,
+       "seconds": 3.99,
+       "end_frame_exclusive": 623,
+       "audio": "Renders/E01_Chapter_Voices/Chosen/SC06_SH04_L1.wav"
+      }
+     ],
+     "start_frame": 515,
+     "end_frame_exclusive": 640
+    },
+    {
+     "id": "SC06_SH05",
+     "camera": {
+      "near": "Vikram",
+      "framing": "close",
+      "from": "front"
+     },
+     "hold_s": 4,
+     "actors": [
+      {
+       "id": "Vikram",
+       "mark": "root_seat",
+       "offset": [
+        1.8,
+        -1.2,
+        0
+       ],
+       "pose": "read",
+       "face": "Betal",
+       "prop": "page_seal"
+      }
+     ],
+     "lines": [
+      {
+       "speaker": "Narrator",
+       "text": "पन्ने के नीचे विक्रम की मुहर थी।",
+       "delivery": "very quiet, final",
+       "line_id": "SC06_SH05_L1",
+       "start_frame": 652,
+       "seconds": 2.25,
+       "end_frame_exclusive": 706,
+       "audio": "Renders/E01_Chapter_Voices/Chosen/SC06_SH05_L1.wav"
+      }
+     ],
+     "action": "The page shows Vikram's own seal. Hold, then cut to the end credits.",
+     "start_frame": 640,
+     "end_frame_exclusive": 736
+    }
+   ],
+   "total_frames": 736
+  }
+ ],
+ "assembly": [
+  "Production/E01/Unity_Review/E01_Series_Intro.mp4",
+  "SC01",
+  "SC02",
+  "SC03",
+  "SC04",
+  "SC05",
+  "SC06",
+  "Production/E01/Unity_Review/E01_Series_Credits.mp4"
+ ],
+ "missing_voice": []
+}

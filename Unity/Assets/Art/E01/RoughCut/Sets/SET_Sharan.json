@@ -1,0 +1,2074 @@
+{
+ "schemaVersion": 1,
+ "set": "Sharan",
+ "source": "Blender/Sets/SET_Sharan.blend",
+ "fbx": "SET_Sharan.fbx",
+ "coordinates": "Unity metres: x = Blender x (east), y = Blender z (up), z = Blender y (north). forward/up are Unity direction vectors; rotation is a Unity quaternion (x, y, z, w).",
+ "blenderUnits": "metres; local map, +X east, +Y north (uphill), +Z up; origin at the foot of the path",
+ "exportFrame": 1,
+ "skippedCollections": [],
+ "collections": [
+  {
+   "name": "Sharan | Slope ground",
+   "objects": 1
+  },
+  {
+   "name": "Sharan | Path up the slope",
+   "objects": 44
+  },
+  {
+   "name": "Sharan | Cremation ground below",
+   "objects": 7
+  },
+  {
+   "name": "Sharan | Seating",
+   "objects": 42
+  },
+  {
+   "name": "Sharan | Trees and scatter",
+   "objects": 108
+  },
+  {
+   "name": "Sharan | Betal's hut",
+   "objects": 25
+  },
+  {
+   "name": "Sharan | Hut yard props",
+   "objects": 29
+  }
+ ],
+ "triangles": 230168,
+ "uniqueTriangles": 230168,
+ "objects": 256,
+ "marks": {
+  "hut_door": {
+   "object": "MARK | Hut door (Vikram sets Betal down before it)",
+   "position": [
+    -1.0,
+    5.02,
+    41.6
+   ],
+   "blender": [
+    -1.0,
+    41.6,
+    5.02
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ]
+  },
+  "veranda": {
+   "object": "MARK | Vikram sets Betal down on the veranda",
+   "position": [
+    -0.8,
+    5.02,
+    40.6
+   ],
+   "blender": [
+    -0.8,
+    40.6,
+    5.02
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ]
+  },
+  "board": {
+   "object": "MARK | Betal writes the list",
+   "position": [
+    -6.85,
+    1.54,
+    15.0
+   ],
+   "blender": [
+    -6.85,
+    15.0,
+    1.54
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ]
+  },
+  "nandu": {
+   "object": "MARK | Nandu stands and tells everyone",
+   "position": [
+    -0.5,
+    1.5,
+    12.0
+   ],
+   "blender": [
+    -0.5,
+    12.0,
+    1.5
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ]
+  },
+  "gopal_seat": {
+   "object": "SEAT 03 | Gopal (third on the list)",
+   "position": [
+    -8.30703,
+    1.54,
+    15.66153
+   ],
+   "blender": [
+    -8.30703,
+    15.66153,
+    1.54
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ]
+  },
+  "mausi": {
+   "object": "MARK | Mausi sits beside Gopal",
+   "position": [
+    -7.53802,
+    1.54,
+    15.44102
+   ],
+   "blender": [
+    -7.53802,
+    15.44102,
+    1.54
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ]
+  },
+  "sailor_a": {
+   "object": "MARK | Sailor A writes the list",
+   "position": [
+    -5.15,
+    1.54,
+    14.6
+   ],
+   "blender": [
+    -5.15,
+    14.6,
+    1.54
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ]
+  },
+  "sailor_b": {
+   "object": "MARK | Sailor B writes the list",
+   "position": [
+    -5.15,
+    1.54,
+    15.4
+   ],
+   "blender": [
+    -5.15,
+    15.4,
+    1.54
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ]
+  },
+  "path_foot": {
+   "object": "MARK | Vikram starts the climb (foot of the path)",
+   "position": [
+    0.0,
+    0.02,
+    0.0
+   ],
+   "blender": [
+    0.0,
+    0.0,
+    0.02
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ]
+  },
+  "seat_01": {
+   "object": "SEAT 01 | earlier arrival",
+   "position": [
+    -6.41676,
+    1.54,
+    17.36354
+   ],
+   "blender": [
+    -6.41676,
+    17.36354,
+    1.54
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ]
+  },
+  "seat_02": {
+   "object": "SEAT 02 | earlier arrival",
+   "position": [
+    -7.60591,
+    1.54,
+    16.78355
+   ],
+   "blender": [
+    -7.60591,
+    16.78355,
+    1.54
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ]
+  },
+  "seat_03": {
+   "object": "SEAT 03 | Gopal (third on the list)",
+   "position": [
+    -8.30703,
+    1.54,
+    15.66153
+   ],
+   "blender": [
+    -8.30703,
+    15.66153,
+    1.54
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ]
+  },
+  "seat_04": {
+   "object": "SEAT 04 | later arrival, can hear Gopal",
+   "position": [
+    -8.30703,
+    1.54,
+    14.33847
+   ],
+   "blender": [
+    -8.30703,
+    14.33847,
+    1.54
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ]
+  },
+  "seat_05": {
+   "object": "SEAT 05 | later arrival, can hear Gopal",
+   "position": [
+    -7.60591,
+    1.54,
+    13.21645
+   ],
+   "blender": [
+    -7.60591,
+    13.21645,
+    1.54
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ]
+  },
+  "seat_06": {
+   "object": "SEAT 06 | later arrival, can hear Gopal",
+   "position": [
+    -6.41676,
+    1.54,
+    12.63646
+   ],
+   "blender": [
+    -6.41676,
+    12.63646,
+    1.54
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ]
+  },
+  "seat_07": {
+   "object": "SEAT 07 | later arrival, can hear Gopal",
+   "position": [
+    -6.0,
+    1.54,
+    19.8
+   ],
+   "blender": [
+    -6.0,
+    19.8,
+    1.54
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ]
+  },
+  "seat_08": {
+   "object": "SEAT 08 | later arrival, can hear Gopal",
+   "position": [
+    -8.08264,
+    1.54,
+    19.32465
+   ],
+   "blender": [
+    -8.08264,
+    19.32465,
+    1.54
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ]
+  },
+  "seat_09": {
+   "object": "SEAT 09 | later arrival, can hear Gopal",
+   "position": [
+    -9.75279,
+    1.54,
+    17.99275
+   ],
+   "blender": [
+    -9.75279,
+    17.99275,
+    1.54
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ]
+  },
+  "seat_10": {
+   "object": "SEAT 10 | later arrival, can hear Gopal",
+   "position": [
+    -10.67965,
+    1.54,
+    16.0681
+   ],
+   "blender": [
+    -10.67965,
+    16.0681,
+    1.54
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ]
+  },
+  "seat_11": {
+   "object": "SEAT 11 | later arrival, can hear Gopal",
+   "position": [
+    -10.67965,
+    1.54,
+    13.9319
+   ],
+   "blender": [
+    -10.67965,
+    13.9319,
+    1.54
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ]
+  },
+  "seat_12": {
+   "object": "SEAT 12 | later arrival, can hear Gopal",
+   "position": [
+    -9.75279,
+    1.54,
+    12.00725
+   ],
+   "blender": [
+    -9.75279,
+    12.00725,
+    1.54
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ]
+  },
+  "seat_13": {
+   "object": "SEAT 13 | later arrival, can hear Gopal",
+   "position": [
+    -8.08264,
+    1.54,
+    10.67535
+   ],
+   "blender": [
+    -8.08264,
+    10.67535,
+    1.54
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ]
+  },
+  "seat_14": {
+   "object": "SEAT 14 | later arrival, can hear Gopal",
+   "position": [
+    -6.0,
+    1.54,
+    10.2
+   ],
+   "blender": [
+    -6.0,
+    10.2,
+    1.54
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ]
+  },
+  "seats": {
+   "object": null,
+   "position": [
+    -8.12068,
+    1.54,
+    15.0
+   ],
+   "forward": [
+    0,
+    0,
+    1
+   ],
+   "up": [
+    0,
+    1,
+    0
+   ],
+   "positions": [
+    [
+     -6.41676,
+     1.54,
+     17.36354
+    ],
+    [
+     -7.60591,
+     1.54,
+     16.78355
+    ],
+    [
+     -8.30703,
+     1.54,
+     15.66153
+    ],
+    [
+     -8.30703,
+     1.54,
+     14.33847
+    ],
+    [
+     -7.60591,
+     1.54,
+     13.21645
+    ],
+    [
+     -6.41676,
+     1.54,
+     12.63646
+    ],
+    [
+     -6.0,
+     1.54,
+     19.8
+    ],
+    [
+     -8.08264,
+     1.54,
+     19.32465
+    ],
+    [
+     -9.75279,
+     1.54,
+     17.99275
+    ],
+    [
+     -10.67965,
+     1.54,
+     16.0681
+    ],
+    [
+     -10.67965,
+     1.54,
+     13.9319
+    ],
+    [
+     -9.75279,
+     1.54,
+     12.00725
+    ],
+    [
+     -8.08264,
+     1.54,
+     10.67535
+    ],
+    [
+     -6.0,
+     1.54,
+     10.2
+    ]
+   ],
+   "note": "Centre of the 14 seats; the individual seats are seat_01 .. seat_14 (seat_03 is Gopal's)."
+  }
+ },
+ "namedMarks": {
+  "MARK | Vikram starts the climb (foot of the path)": {
+   "object": "MARK | Vikram starts the climb (foot of the path)",
+   "position": [
+    0.0,
+    0.02,
+    0.0
+   ],
+   "blender": [
+    0.0,
+    0.0,
+    0.02
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ]
+  },
+  "MARK | Vikram carries Betal up the path (y 12)": {
+   "object": "MARK | Vikram carries Betal up the path (y 12)",
+   "position": [
+    2.66114,
+    1.5,
+    12.0
+   ],
+   "blender": [
+    2.66114,
+    12.0,
+    1.5
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ]
+  },
+  "MARK | Vikram carries Betal up the path (y 24)": {
+   "object": "MARK | Vikram carries Betal up the path (y 24)",
+   "position": [
+    2.45719,
+    1.80454,
+    24.0
+   ],
+   "blender": [
+    2.45719,
+    24.0,
+    1.80454
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ]
+  },
+  "MARK | Vikram carries Betal up the path (y 33)": {
+   "object": "MARK | Vikram carries Betal up the path (y 33)",
+   "position": [
+    -0.40645,
+    4.28438,
+    33.0
+   ],
+   "blender": [
+    -0.40645,
+    33.0,
+    4.28438
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ]
+  },
+  "MARK | Cremation ground is below (south)": {
+   "object": "MARK | Cremation ground is below (south)",
+   "position": [
+    0.0,
+    0.0,
+    -6.5
+   ],
+   "blender": [
+    0.0,
+    -6.5,
+    0.0
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ]
+  },
+  "SEAT 01 | earlier arrival": {
+   "object": "SEAT 01 | earlier arrival",
+   "position": [
+    -6.41676,
+    1.54,
+    17.36354
+   ],
+   "blender": [
+    -6.41676,
+    17.36354,
+    1.54
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ]
+  },
+  "SEAT 02 | earlier arrival": {
+   "object": "SEAT 02 | earlier arrival",
+   "position": [
+    -7.60591,
+    1.54,
+    16.78355
+   ],
+   "blender": [
+    -7.60591,
+    16.78355,
+    1.54
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ]
+  },
+  "SEAT 03 | Gopal (third on the list)": {
+   "object": "SEAT 03 | Gopal (third on the list)",
+   "position": [
+    -8.30703,
+    1.54,
+    15.66153
+   ],
+   "blender": [
+    -8.30703,
+    15.66153,
+    1.54
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ]
+  },
+  "SEAT 04 | later arrival, can hear Gopal": {
+   "object": "SEAT 04 | later arrival, can hear Gopal",
+   "position": [
+    -8.30703,
+    1.54,
+    14.33847
+   ],
+   "blender": [
+    -8.30703,
+    14.33847,
+    1.54
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ]
+  },
+  "SEAT 05 | later arrival, can hear Gopal": {
+   "object": "SEAT 05 | later arrival, can hear Gopal",
+   "position": [
+    -7.60591,
+    1.54,
+    13.21645
+   ],
+   "blender": [
+    -7.60591,
+    13.21645,
+    1.54
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ]
+  },
+  "SEAT 06 | later arrival, can hear Gopal": {
+   "object": "SEAT 06 | later arrival, can hear Gopal",
+   "position": [
+    -6.41676,
+    1.54,
+    12.63646
+   ],
+   "blender": [
+    -6.41676,
+    12.63646,
+    1.54
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ]
+  },
+  "SEAT 07 | later arrival, can hear Gopal": {
+   "object": "SEAT 07 | later arrival, can hear Gopal",
+   "position": [
+    -6.0,
+    1.54,
+    19.8
+   ],
+   "blender": [
+    -6.0,
+    19.8,
+    1.54
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ]
+  },
+  "SEAT 08 | later arrival, can hear Gopal": {
+   "object": "SEAT 08 | later arrival, can hear Gopal",
+   "position": [
+    -8.08264,
+    1.54,
+    19.32465
+   ],
+   "blender": [
+    -8.08264,
+    19.32465,
+    1.54
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ]
+  },
+  "SEAT 09 | later arrival, can hear Gopal": {
+   "object": "SEAT 09 | later arrival, can hear Gopal",
+   "position": [
+    -9.75279,
+    1.54,
+    17.99275
+   ],
+   "blender": [
+    -9.75279,
+    17.99275,
+    1.54
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ]
+  },
+  "SEAT 10 | later arrival, can hear Gopal": {
+   "object": "SEAT 10 | later arrival, can hear Gopal",
+   "position": [
+    -10.67965,
+    1.54,
+    16.0681
+   ],
+   "blender": [
+    -10.67965,
+    16.0681,
+    1.54
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ]
+  },
+  "SEAT 11 | later arrival, can hear Gopal": {
+   "object": "SEAT 11 | later arrival, can hear Gopal",
+   "position": [
+    -10.67965,
+    1.54,
+    13.9319
+   ],
+   "blender": [
+    -10.67965,
+    13.9319,
+    1.54
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ]
+  },
+  "SEAT 12 | later arrival, can hear Gopal": {
+   "object": "SEAT 12 | later arrival, can hear Gopal",
+   "position": [
+    -9.75279,
+    1.54,
+    12.00725
+   ],
+   "blender": [
+    -9.75279,
+    12.00725,
+    1.54
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ]
+  },
+  "SEAT 13 | later arrival, can hear Gopal": {
+   "object": "SEAT 13 | later arrival, can hear Gopal",
+   "position": [
+    -8.08264,
+    1.54,
+    10.67535
+   ],
+   "blender": [
+    -8.08264,
+    10.67535,
+    1.54
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ]
+  },
+  "SEAT 14 | later arrival, can hear Gopal": {
+   "object": "SEAT 14 | later arrival, can hear Gopal",
+   "position": [
+    -6.0,
+    1.54,
+    10.2
+   ],
+   "blender": [
+    -6.0,
+    10.2,
+    1.54
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ]
+  },
+  "MARK | Mausi sits beside Gopal": {
+   "object": "MARK | Mausi sits beside Gopal",
+   "position": [
+    -7.53802,
+    1.54,
+    15.44102
+   ],
+   "blender": [
+    -7.53802,
+    15.44102,
+    1.54
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ]
+  },
+  "MARK | Betal writes the list": {
+   "object": "MARK | Betal writes the list",
+   "position": [
+    -6.85,
+    1.54,
+    15.0
+   ],
+   "blender": [
+    -6.85,
+    15.0,
+    1.54
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ]
+  },
+  "MARK | Sailor A writes the list": {
+   "object": "MARK | Sailor A writes the list",
+   "position": [
+    -5.15,
+    1.54,
+    14.6
+   ],
+   "blender": [
+    -5.15,
+    14.6,
+    1.54
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ]
+  },
+  "MARK | Sailor B writes the list": {
+   "object": "MARK | Sailor B writes the list",
+   "position": [
+    -5.15,
+    1.54,
+    15.4
+   ],
+   "blender": [
+    -5.15,
+    15.4,
+    1.54
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ]
+  },
+  "MARK | Nandu stands and tells everyone": {
+   "object": "MARK | Nandu stands and tells everyone",
+   "position": [
+    -0.5,
+    1.5,
+    12.0
+   ],
+   "blender": [
+    -0.5,
+    12.0,
+    1.5
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ]
+  },
+  "MARK | Hut door (Vikram sets Betal down before it)": {
+   "object": "MARK | Hut door (Vikram sets Betal down before it)",
+   "position": [
+    -1.0,
+    5.02,
+    41.6
+   ],
+   "blender": [
+    -1.0,
+    41.6,
+    5.02
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ]
+  },
+  "MARK | Vikram sets Betal down on the veranda": {
+   "object": "MARK | Vikram sets Betal down on the veranda",
+   "position": [
+    -0.8,
+    5.02,
+    40.6
+   ],
+   "blender": [
+    -0.8,
+    40.6,
+    5.02
+   ],
+   "forward": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "up": [
+    0.0,
+    1.0,
+    0.0
+   ]
+  }
+ },
+ "cameras": [
+  {
+   "id": "CAM | Door close",
+   "name": "CAM | Door close",
+   "position": [
+    -2.2,
+    6.52,
+    39.8
+   ],
+   "blender": [
+    -2.2,
+    39.8,
+    6.52
+   ],
+   "forward": [
+    0.54045,
+    -0.22519,
+    0.81068
+   ],
+   "up": [
+    0.12491,
+    0.97432,
+    0.18737
+   ],
+   "rotation": [
+    0.108462,
+    0.287917,
+    -0.03284,
+    0.950926
+   ],
+   "lensMm": 40.0,
+   "sensorWidthMm": 36.0,
+   "sensorFit": "AUTO",
+   "aspect": 1.77778,
+   "verticalFov": 28.4093,
+   "orthographic": false,
+   "orthographicSize": 0,
+   "near": 0.1,
+   "far": 400.0
+  },
+  {
+   "id": "CAM | Hut exterior",
+   "name": "CAM | Hut exterior",
+   "position": [
+    3.8,
+    6.72,
+    37.0
+   ],
+   "blender": [
+    3.8,
+    37.0,
+    6.72
+   ],
+   "forward": [
+    -0.71907,
+    -0.08988,
+    0.6891
+   ],
+   "up": [
+    -0.06489,
+    0.99595,
+    0.06219
+   ],
+   "rotation": [
+    0.041377,
+    -0.392091,
+    0.017657,
+    0.918826
+   ],
+   "lensMm": 28.0,
+   "sensorWidthMm": 36.0,
+   "sensorFit": "AUTO",
+   "aspect": 1.77778,
+   "verticalFov": 39.7607,
+   "orthographic": false,
+   "orthographicSize": 0,
+   "near": 0.1,
+   "far": 400.0
+  },
+  {
+   "id": "CAM | Path up to the hut",
+   "name": "CAM | Path up to the hut",
+   "position": [
+    1.22909,
+    4.04414,
+    27.0
+   ],
+   "blender": [
+    1.22909,
+    27.0,
+    4.04414
+   ],
+   "forward": [
+    -0.14522,
+    0.15478,
+    0.97722
+   ],
+   "up": [
+    0.02275,
+    0.98795,
+    -0.1531
+   ],
+   "rotation": [
+    -0.077414,
+    -0.073474,
+    -0.005721,
+    0.994272
+   ],
+   "lensMm": 30.0,
+   "sensorWidthMm": 36.0,
+   "sensorFit": "AUTO",
+   "aspect": 1.77778,
+   "verticalFov": 37.2991,
+   "orthographic": false,
+   "orthographicSize": 0,
+   "near": 0.1,
+   "far": 400.0
+  },
+  {
+   "id": "CAM | Seating and Gopal's place",
+   "name": "CAM | Seating and Gopal's place",
+   "position": [
+    1.68971,
+    2.72539,
+    7.0
+   ],
+   "blender": [
+    1.68971,
+    7.0,
+    2.72539
+   ],
+   "forward": [
+    -0.75518,
+    -0.03969,
+    0.65431
+   ],
+   "up": [
+    -0.03,
+    0.99921,
+    0.02599
+   ],
+   "rotation": [
+    0.018055,
+    -0.415351,
+    0.008246,
+    0.909445
+   ],
+   "lensMm": 30.0,
+   "sensorWidthMm": 36.0,
+   "sensorFit": "AUTO",
+   "aspect": 1.77778,
+   "verticalFov": 37.2991,
+   "orthographic": false,
+   "orthographicSize": 0,
+   "near": 0.1,
+   "far": 400.0
+  },
+  {
+   "id": "CAM | Slope from the foot",
+   "name": "CAM | Slope from the foot",
+   "position": [
+    3.0,
+    2.0,
+    -5.5
+   ],
+   "blender": [
+    3.0,
+    -5.5,
+    2.0
+   ],
+   "forward": [
+    -0.15657,
+    0.0501,
+    0.9864
+   ],
+   "up": [
+    0.00785,
+    0.99874,
+    -0.04948
+   ],
+   "rotation": [
+    -0.024982,
+    -0.078602,
+    -0.00197,
+    0.996591
+   ],
+   "lensMm": 24.0,
+   "sensorWidthMm": 36.0,
+   "sensorFit": "AUTO",
+   "aspect": 1.77778,
+   "verticalFov": 45.7473,
+   "orthographic": false,
+   "orthographicSize": 0,
+   "near": 0.1,
+   "far": 400.0
+  },
+  {
+   "id": "CAM | Top map (sharan)",
+   "name": "CAM | Top map (sharan)",
+   "position": [
+    0.0,
+    75.0,
+    22.0
+   ],
+   "blender": [
+    0.0,
+    22.0,
+    75.0
+   ],
+   "forward": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "up": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "rotation": [
+    0.707107,
+    0.0,
+    0.0,
+    0.707107
+   ],
+   "lensMm": 35.0,
+   "sensorWidthMm": 36.0,
+   "sensorFit": "AUTO",
+   "aspect": 1.77778,
+   "verticalFov": 32.2688,
+   "orthographic": false,
+   "orthographicSize": 0,
+   "near": 0.1,
+   "far": 400.0
+  }
+ ],
+ "timeOfDay": {
+  "night": {
+   "frame": 1,
+   "lights": [
+    {
+     "name": "Moon",
+     "type": "SUN",
+     "color": [
+      0.65,
+      0.75,
+      1.0
+     ],
+     "energy": 1.6,
+     "position": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "forward": [
+      0.52654,
+      -0.57358,
+      0.62751
+     ],
+     "up": [
+      0.36869,
+      0.81915,
+      0.43939
+     ],
+     "spotAngle": 0.0,
+     "radius": 0.0
+    },
+    {
+     "name": "Lantern glow",
+     "type": "POINT",
+     "color": [
+      1.0,
+      0.6,
+      0.3
+     ],
+     "energy": 60.0,
+     "position": [
+      -0.15,
+      6.66,
+      41.2
+     ],
+     "forward": [
+      0.0,
+      -1.0,
+      0.0
+     ],
+     "up": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "spotAngle": 0.0,
+     "radius": 0.15
+    },
+    {
+     "name": "Dhuni glow",
+     "type": "POINT",
+     "color": [
+      1.0,
+      0.6,
+      0.3
+     ],
+     "energy": 40.0,
+     "position": [
+      -3.6,
+      5.2,
+      39.0
+     ],
+     "forward": [
+      0.0,
+      -1.0,
+      0.0
+     ],
+     "up": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "spotAngle": 0.0,
+     "radius": 0.15
+    }
+   ],
+   "worldColor": [
+    0.04,
+    0.06,
+    0.11
+   ],
+   "worldStrength": 0.5,
+   "exposure": 0.0
+  }
+ },
+ "materials": [
+  {
+   "name": "RC_Sharan_Sharan_ash_and_char",
+   "sourceName": "Sharan | ash and char",
+   "color": [
+    0.07,
+    0.065,
+    0.06,
+    1.0
+   ],
+   "viewportColor": [
+    0.07,
+    0.065,
+    0.06
+   ],
+   "roughness": 0.98,
+   "metallic": 0.0,
+   "smoothness": 0.02,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emissionStrength": 0.0,
+   "alphaClip": 0,
+   "transparent": false,
+   "twoSided": false,
+   "albedo": ""
+  },
+  {
+   "name": "RC_Sharan_Sharan_clay_pot",
+   "sourceName": "Sharan | clay pot",
+   "color": [
+    0.42,
+    0.18,
+    0.085,
+    1.0
+   ],
+   "viewportColor": [
+    0.42,
+    0.18,
+    0.085
+   ],
+   "roughness": 0.8,
+   "metallic": 0.0,
+   "smoothness": 0.2,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emissionStrength": 0.0,
+   "alphaClip": 0,
+   "transparent": false,
+   "twoSided": false,
+   "albedo": ""
+  },
+  {
+   "name": "RC_Sharan_Sharan_cotton_cloth",
+   "sourceName": "Sharan | cotton cloth",
+   "color": [
+    0.62,
+    0.58,
+    0.48,
+    1.0
+   ],
+   "viewportColor": [
+    0.62,
+    0.58,
+    0.48
+   ],
+   "roughness": 0.92,
+   "metallic": 0.0,
+   "smoothness": 0.08,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emissionStrength": 0.0,
+   "alphaClip": 0,
+   "transparent": false,
+   "twoSided": true,
+   "albedo": ""
+  },
+  {
+   "name": "RC_Sharan_Sharan_dark_wood",
+   "sourceName": "Sharan | dark wood",
+   "color": [
+    0.2,
+    0.12,
+    0.06,
+    1.0
+   ],
+   "viewportColor": [
+    0.2,
+    0.12,
+    0.06
+   ],
+   "roughness": 0.85,
+   "metallic": 0.0,
+   "smoothness": 0.15,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emissionStrength": 0.0,
+   "alphaClip": 0,
+   "transparent": false,
+   "twoSided": false,
+   "albedo": ""
+  },
+  {
+   "name": "RC_Sharan_Sharan_dry_slope_grass",
+   "sourceName": "Sharan | dry slope grass",
+   "color": [
+    0.17,
+    0.155,
+    0.075,
+    1.0
+   ],
+   "viewportColor": [
+    0.17,
+    0.155,
+    0.075
+   ],
+   "roughness": 0.96,
+   "metallic": 0.0,
+   "smoothness": 0.04,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emissionStrength": 0.0,
+   "alphaClip": 0,
+   "transparent": false,
+   "twoSided": false,
+   "albedo": ""
+  },
+  {
+   "name": "RC_Sharan_Sharan_field_stone",
+   "sourceName": "Sharan | field stone",
+   "color": [
+    0.3,
+    0.285,
+    0.25,
+    1.0
+   ],
+   "viewportColor": [
+    0.3,
+    0.285,
+    0.25
+   ],
+   "roughness": 0.9,
+   "metallic": 0.0,
+   "smoothness": 0.1,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emissionStrength": 0.0,
+   "alphaClip": 0,
+   "transparent": false,
+   "twoSided": false,
+   "albedo": ""
+  },
+  {
+   "name": "RC_Sharan_Sharan_list_papers",
+   "sourceName": "Sharan | list papers",
+   "color": [
+    0.72,
+    0.66,
+    0.5,
+    1.0
+   ],
+   "viewportColor": [
+    0.72,
+    0.66,
+    0.5
+   ],
+   "roughness": 0.9,
+   "metallic": 0.0,
+   "smoothness": 0.1,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emissionStrength": 0.0,
+   "alphaClip": 0,
+   "transparent": false,
+   "twoSided": true,
+   "albedo": ""
+  },
+  {
+   "name": "RC_Sharan_Sharan_mud_plaster",
+   "sourceName": "Sharan | mud plaster",
+   "color": [
+    0.36,
+    0.25,
+    0.155,
+    1.0
+   ],
+   "viewportColor": [
+    0.36,
+    0.25,
+    0.155
+   ],
+   "roughness": 0.95,
+   "metallic": 0.0,
+   "smoothness": 0.05,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emissionStrength": 0.0,
+   "alphaClip": 0,
+   "transparent": false,
+   "twoSided": false,
+   "albedo": ""
+  },
+  {
+   "name": "RC_Sharan_Sharan_neem_bark",
+   "sourceName": "Sharan | neem bark",
+   "color": [
+    0.13,
+    0.09,
+    0.055,
+    1.0
+   ],
+   "viewportColor": [
+    0.13,
+    0.09,
+    0.055
+   ],
+   "roughness": 0.95,
+   "metallic": 0.0,
+   "smoothness": 0.05,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emissionStrength": 0.0,
+   "alphaClip": 0,
+   "transparent": false,
+   "twoSided": false,
+   "albedo": ""
+  },
+  {
+   "name": "RC_Sharan_Sharan_neem_leaves",
+   "sourceName": "Sharan | neem leaves",
+   "color": [
+    0.055,
+    0.15,
+    0.05,
+    1.0
+   ],
+   "viewportColor": [
+    0.055,
+    0.15,
+    0.05
+   ],
+   "roughness": 0.7,
+   "metallic": 0.0,
+   "smoothness": 0.3,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emissionStrength": 0.0,
+   "alphaClip": 0,
+   "transparent": false,
+   "twoSided": true,
+   "albedo": ""
+  },
+  {
+   "name": "RC_Sharan_Sharan_old_thatch",
+   "sourceName": "Sharan | old thatch",
+   "color": [
+    0.3,
+    0.22,
+    0.1,
+    1.0
+   ],
+   "viewportColor": [
+    0.3,
+    0.22,
+    0.1
+   ],
+   "roughness": 0.98,
+   "metallic": 0.0,
+   "smoothness": 0.02,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emissionStrength": 0.0,
+   "alphaClip": 0,
+   "transparent": false,
+   "twoSided": false,
+   "albedo": ""
+  },
+  {
+   "name": "RC_Sharan_Sharan_rope",
+   "sourceName": "Sharan | rope",
+   "color": [
+    0.42,
+    0.32,
+    0.18,
+    1.0
+   ],
+   "viewportColor": [
+    0.42,
+    0.32,
+    0.18
+   ],
+   "roughness": 0.95,
+   "metallic": 0.0,
+   "smoothness": 0.05,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emissionStrength": 0.0,
+   "alphaClip": 0,
+   "transparent": false,
+   "twoSided": false,
+   "albedo": ""
+  },
+  {
+   "name": "RC_Sharan_Sharan_straw",
+   "sourceName": "Sharan | straw",
+   "color": [
+    0.55,
+    0.44,
+    0.2,
+    1.0
+   ],
+   "viewportColor": [
+    0.55,
+    0.44,
+    0.2
+   ],
+   "roughness": 0.95,
+   "metallic": 0.0,
+   "smoothness": 0.05,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emissionStrength": 0.0,
+   "alphaClip": 0,
+   "transparent": false,
+   "twoSided": false,
+   "albedo": ""
+  },
+  {
+   "name": "RC_Sharan_Sharan_warm_glow",
+   "sourceName": "Sharan | warm glow",
+   "color": [
+    1.0,
+    0.45,
+    0.12,
+    1.0
+   ],
+   "viewportColor": [
+    1.0,
+    0.45,
+    0.12
+   ],
+   "roughness": 0.5,
+   "metallic": 0.0,
+   "smoothness": 0.5,
+   "emission": [
+    1.0,
+    0.45,
+    0.12
+   ],
+   "emissionStrength": 6.0,
+   "alphaClip": 0,
+   "transparent": false,
+   "twoSided": false,
+   "albedo": ""
+  },
+  {
+   "name": "RC_Sharan_Sharan_worn_footpath",
+   "sourceName": "Sharan | worn footpath",
+   "color": [
+    0.32,
+    0.26,
+    0.185,
+    1.0
+   ],
+   "viewportColor": [
+    0.32,
+    0.26,
+    0.185
+   ],
+   "roughness": 0.96,
+   "metallic": 0.0,
+   "smoothness": 0.04,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emissionStrength": 0.0,
+   "alphaClip": 0,
+   "transparent": false,
+   "twoSided": false,
+   "albedo": ""
+  },
+  {
+   "name": "RC_Sharan_Sharan_woven_mat",
+   "sourceName": "Sharan | woven mat",
+   "color": [
+    0.46,
+    0.36,
+    0.2,
+    1.0
+   ],
+   "viewportColor": [
+    0.46,
+    0.36,
+    0.2
+   ],
+   "roughness": 0.95,
+   "metallic": 0.0,
+   "smoothness": 0.05,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emissionStrength": 0.0,
+   "alphaClip": 0,
+   "transparent": false,
+   "twoSided": false,
+   "albedo": ""
+  },
+  {
+   "name": "RC_Sharan_Sharan_young_neem_leaf",
+   "sourceName": "Sharan | young neem leaf",
+   "color": [
+    0.12,
+    0.24,
+    0.07,
+    1.0
+   ],
+   "viewportColor": [
+    0.12,
+    0.24,
+    0.07
+   ],
+   "roughness": 0.9,
+   "metallic": 0.0,
+   "smoothness": 0.1,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emissionStrength": 0.0,
+   "alphaClip": 0,
+   "transparent": false,
+   "twoSided": true,
+   "albedo": ""
+  }
+ ]
+}

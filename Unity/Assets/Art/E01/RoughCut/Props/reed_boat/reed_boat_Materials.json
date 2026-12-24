@@ -1,0 +1,63 @@
+{
+ "character": "reed_boat",
+ "fbx": "reed_boat.fbx",
+ "materials": [
+  {
+   "name": "reed_boat_Prop_Dry_reed",
+   "sourceName": "Prop • Dry reed",
+   "color": [
+    0.4,
+    0.32,
+    0.15,
+    1.0
+   ],
+   "viewportColor": [
+    0.4,
+    0.32,
+    0.15
+   ],
+   "roughness": 0.78,
+   "metallic": 0.0,
+   "smoothness": 0.22,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emissionStrength": 0.0,
+   "alphaClip": 0,
+   "transparent": false,
+   "twoSided": false,
+   "albedo": ""
+  },
+  {
+   "name": "reed_boat_Prop_Reed_boat_grass_tie",
+   "sourceName": "Prop • Reed boat grass tie",
+   "color": [
+    0.2,
+    0.17,
+    0.07,
+    1.0
+   ],
+   "viewportColor": [
+    0.2,
+    0.17,
+    0.07
+   ],
+   "roughness": 0.9,
+   "metallic": 0.0,
+   "smoothness": 0.1,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emissionStrength": 0.0,
+   "alphaClip": 0,
+   "transparent": false,
+   "twoSided": false,
+   "albedo": ""
+  }
+ ],
+ "hidden": []
+}

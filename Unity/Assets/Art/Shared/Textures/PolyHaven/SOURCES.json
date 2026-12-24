@@ -1,0 +1,115 @@
+{
+ "license": "CC0 1.0 (Poly Haven, polyhaven.com)",
+ "resolution": "2k jpg",
+ "assets": {
+  "bark_brown_02": {
+   "diff": 2356592,
+   "nor_gl": 3707907,
+   "arm": 849538
+  },
+  "dry_ground_rocks": {
+   "diff": 3428360,
+   "nor_gl": 5336020,
+   "arm": 1122277
+  },
+  "brown_mud_dry": {
+   "diff": 3519711,
+   "nor_gl": 5092913,
+   "arm": 971719
+  },
+  "mud_cracked_dry_03": {
+   "diff": 3910412,
+   "nor_gl": 5026404,
+   "arm": 3265733
+  },
+  "forest_ground_04": {
+   "diff": 4529321,
+   "nor_gl": 5288849,
+   "arm": 3418726
+  },
+  "sandstone_blocks_05": {
+   "diff": 2302231,
+   "nor_gl": 4187323,
+   "arm": 562341
+  },
+  "rustic_stone_wall_02": {
+   "diff": 2946775,
+   "nor_gl": 4582694,
+   "arm": 2448349
+  },
+  "sandstone_cracks": {
+   "diff": 2870078,
+   "nor_gl": 4545235,
+   "arm": 926548
+  },
+  "plastered_stone_wall": {
+   "diff": 2877659,
+   "nor_gl": 3940544,
+   "arm": 2788901
+  },
+  "white_rough_plaster": {
+   "diff": 2828405,
+   "nor_gl": 2551147,
+   "arm": 630658
+  },
+  "stone_tiles_02": {
+   "diff": 3487320,
+   "nor_gl": 3482959,
+   "arm": 2666895
+  },
+  "red_brick_03": {
+   "diff": 2969950,
+   "nor_gl": 3684630,
+   "arm": 697262
+  },
+  "weathered_brown_planks": {
+   "diff": 911358,
+   "nor_gl": 1029733,
+   "arm": 824806
+  },
+  "wood_table_worn": {
+   "diff": 3108339,
+   "nor_gl": 3142587,
+   "arm": 3298102
+  },
+  "brown_leather": {
+   "diff": 2137518,
+   "nor_gl": 3030702,
+   "arm": 1870765
+  },
+  "leather_red_02": {
+   "nor_gl": 4324549,
+   "arm": 4273943
+  },
+  "waffle_pique_cotton": {
+   "diff": 3263945,
+   "nor_gl": 3420349,
+   "arm": 4301729
+  },
+  "rusty_metal_02": {
+   "diff": 1952454,
+   "nor_gl": 1307478,
+   "arm": 705888
+  },
+  "clay_roof_tiles_02": {
+   "diff": 3459427,
+   "nor_gl": 3526539,
+   "arm": 2014906
+  },
+  "gravelly_sand": {
+   "diff": 4402825,
+   "nor_gl": 5955314,
+   "arm": 3413124
+  },
+  "brown_mud_02": {
+   "diff": 2163682,
+   "nor_gl": 4234657,
+   "arm": 1008909
+  },
+  "cobblestone_floor_04": {
+   "diff": 2261344,
+   "nor_gl": 2937425,
+   "arm": 899913
+  }
+ }
+}

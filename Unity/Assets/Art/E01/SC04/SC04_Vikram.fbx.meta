@@ -83,8 +83,1157 @@ ModelImporter:
   importAnimation: 1
   humanDescription:
     serializedVersion: 3
-    human: []
-    skeleton: []
+    human:
+    - boneName: hips
+      humanName: Hips
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: spine
+      humanName: Spine
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: chest
+      humanName: Chest
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: neck
+      humanName: Neck
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: head
+      humanName: Head
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: eye.L
+      humanName: LeftEye
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: eye.R
+      humanName: RightEye
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: clavicle.L
+      humanName: LeftShoulder
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: upper_arm.L
+      humanName: LeftUpperArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: forearm.L
+      humanName: LeftLowerArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: hand.L
+      humanName: LeftHand
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: clavicle.R
+      humanName: RightShoulder
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: upper_arm.R
+      humanName: RightUpperArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: forearm.R
+      humanName: RightLowerArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: hand.R
+      humanName: RightHand
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: thumb.L
+      humanName: Left Thumb Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: finger_01.L
+      humanName: Left Index Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: finger_02.L
+      humanName: Left Middle Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: finger_03.L
+      humanName: Left Ring Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: finger_04.L
+      humanName: Left Little Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: thumb.R
+      humanName: Right Thumb Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: finger_01.R
+      humanName: Right Index Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: finger_02.R
+      humanName: Right Middle Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: finger_03.R
+      humanName: Right Ring Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: finger_04.R
+      humanName: Right Little Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: thigh.L
+      humanName: LeftUpperLeg
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: shin.L
+      humanName: LeftLowerLeg
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: foot.L
+      humanName: LeftFoot
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: toes.L
+      humanName: LeftToes
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: thigh.R
+      humanName: RightUpperLeg
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: shin.R
+      humanName: RightLowerLeg
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: foot.R
+      humanName: RightFoot
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: toes.R
+      humanName: RightToes
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    skeleton:
+    - name: SC04_Vikram
+      parentName: 
+      position: {x: 0, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: E01_Axis_Origin
+      parentName: 
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 1, y: 1, z: 1}
+    - name: E01_Axis_X
+      parentName: 
+      position: {x: -1, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 1, y: 1, z: 1}
+    - name: E01_Axis_Y
+      parentName: 
+      position: {x: -0, y: 1, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 1, y: 1, z: 1}
+    - name: E01_Axis_Z
+      parentName: 
+      position: {x: -0, y: 0, z: -1}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_Arm.L
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_Arm.R
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_Belt brass rim 0.949
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_Belt brass rim 1.015
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_Belt embossed leather
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_Belt seal-motif clasp beaded rim
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_Belt seal-motif clasp cast fitting
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_Belt seal-motif clasp petal 1
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_Belt seal-motif clasp petal 2
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_Belt seal-motif clasp petal 3
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_Belt seal-motif clasp petal 4
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_Belt seal-motif clasp petal 5
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_Belt seal-motif clasp petal 6
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_Belt seal-motif clasp stone
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_Brow.L
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_Brow.R
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_Collar button 1
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_Collar button 2
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_Collar button 3
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_Collar gold border
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_Diagonal teal court sash
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_Diagonal teal court sash inner braid
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_Diagonal teal court sash outer braid
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_Ear inner fold.L
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_Ear inner fold.R
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_Ear.L
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_Ear.R
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_Embroidered sash diamonds
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_Expression forehead crease
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_Eye.L
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_Eye.R
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_Eyelids.L
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_Eyelids.R
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_Facial groom fibers
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_Fine seam stitchwork
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_Finger_1.L
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_Finger_1.R
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_Finger_2.L
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_Finger_2.R
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_Finger_3.L
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_Finger_3.R
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_Finger_4.L
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_Finger_4.R
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_Head
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_Iris.L
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_Iris.R
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_Jacket hem broad piping
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_Jacket hem metallic thread
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_Jacket skirt
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_L earring stud
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_L jacket sleeve
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_L pleated trousers
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_L pointed court shoe
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_L pointed toe
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_L shoe gold seam
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_L sleeve gold border 0.406
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_L sleeve gold border 0.426
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_L sleeve woven cuff
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_L sole
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_L trouser binding
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_L trouser pleat -1
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_L trouser pleat 0
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_L trouser pleat 1
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_L wrist brass edge 0.651
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_L wrist brass edge 0.681
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_L wrist leather wrap
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_Leg.L
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_Leg.R
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_Mouth
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_Neck
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_Nostril.L
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_Nostril.R
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_Palm.L
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_Palm.R
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_R earring stud
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_R jacket sleeve
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_R pleated trousers
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_R pointed court shoe
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_R pointed toe
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_R shoe gold seam
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_R sleeve gold border 0.406
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_R sleeve gold border 0.426
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_R sleeve woven cuff
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_R sole
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_R trouser binding
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_R trouser pleat -1
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_R trouser pleat 0
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_R trouser pleat 1
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_R wrist brass edge 0.651
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_R wrist brass edge 0.681
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_R wrist leather wrap
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_Rig
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: root
+      parentName: 
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0.7071068, y: 0, z: 0, w: 0.7071067}
+      scale: {x: 1, y: 1, z: 1}
+    - name: hips
+      parentName: 
+      position: {x: -0.0030212328, y: 0.964984, z: -0.0018840518}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: spine
+      parentName: 
+      position: {x: -0, y: 0.13779992, z: 0}
+      rotation: {x: 0.00062564015, y: -0.0009792795, z: 0.00000061263563, w: 0.99999934}
+      scale: {x: 1, y: 1, z: 1}
+    - name: chest
+      parentName: 
+      position: {x: 3.033473e-10, y: 0.19080016, z: -1.5052137e-10}
+      rotation: {x: 0.0004468264, y: -5.8189207e-11, z: -6.404599e-15, w: 0.99999994}
+      scale: {x: 1, y: 0.9999999, z: 0.99999994}
+    - name: clavicle.L
+      parentName: 
+      position: {x: -0.047700003, y: 0.159, z: 3.4924597e-10}
+      rotation: {x: -0.4868473, y: 0.49982622, z: 0.49982777, w: 0.51315266}
+      scale: {x: 1, y: 0.9999998, z: 1}
+    - name: upper_arm.L
+      parentName: 
+      position: {x: 0.000000003958121, y: 0.20146969, z: -0.00000004647154}
+      rotation: {x: -0.61909145, y: 0.010329991, z: 0.008144596, w: 0.78520876}
+      scale: {x: 0.99999994, y: 1, z: 1}
+    - name: forearm.L
+      parentName: 
+      position: {x: -2.910383e-10, y: 0.25970012, z: 0.000000027082251}
+      rotation: {x: -0.0000000068363515, y: 0.0000000010642751, z: 0.061048537, w: 0.99813485}
+      scale: {x: 1, y: 0.99999994, z: 1}
+    - name: hand.L
+      parentName: 
+      position: {x: -0.000000014901161, y: 0.23320001, z: 0.000000029660441}
+      rotation: {x: -4.80213e-10, y: -7.5669954e-10, z: -0.0000000026775524, w: 1}
+      scale: {x: 1, y: 1, z: 1.0000001}
+    - name: finger_01.L
+      parentName: 
+      position: {x: -0.03709999, y: 0.07737997, z: -0.0052999714}
+      rotation: {x: -0.19245929, y: 0.05328613, z: -0.0104668485, w: 0.97980124}
+      scale: {x: 1.0000001, y: 1, z: 1}
+    - name: finger_02.L
+      parentName: 
+      position: {x: -0.012719996, y: 0.07738001, z: -0.005299966}
+      rotation: {x: -0.18005176, y: 0.040878627, z: -0.0074892244, w: 0.98277885}
+      scale: {x: 1, y: 1, z: 1.0000001}
+    - name: finger_03.L
+      parentName: 
+      position: {x: 0.010599999, y: 0.077379994, z: -0.0053000115}
+      rotation: {x: -0.18062007, y: 0.041446947, z: -0.0076183407, w: 0.9826498}
+      scale: {x: 1, y: 0.99999994, z: 1.0000001}
+    - name: finger_04.L
+      parentName: 
+      position: {x: 0.03498, y: 0.077379964, z: -0.005299991}
+      rotation: {x: -0.19767086, y: 0.05849769, z: -0.011817962, w: 0.9784501}
+      scale: {x: 1, y: 0.99999994, z: 1.0000001}
+    - name: thumb.L
+      parentName: 
+      position: {x: -0.027559998, y: 0.021200009, z: 0.00000006728078}
+      rotation: {x: -0.27402657, y: 0.27402663, z: 0.30416173, w: 0.87023246}
+      scale: {x: 1.0000001, y: 1, z: 1.0000001}
+    - name: clavicle.R
+      parentName: 
+      position: {x: 0.0477, y: 0.159, z: 3.2014214e-10}
+      rotation: {x: -0.4868473, y: -0.49982622, z: -0.49982777, w: 0.51315266}
+      scale: {x: 0.99999994, y: 0.9999998, z: 1}
+    - name: upper_arm.R
+      parentName: 
+      position: {x: 1.1641532e-10, y: 0.2014697, z: 0.00000014446232}
+      rotation: {x: -0.61909145, y: -0.010329991, z: -0.008144596, w: 0.78520876}
+      scale: {x: 0.99999994, y: 1, z: 1}
+    - name: forearm.R
+      parentName: 
+      position: {x: 2.3283064e-10, y: 0.2597002, z: -0.000000013888439}
+      rotation: {x: -0.000000006532354, y: -0.000000001589123, z: -0.061048537, w: 0.99813485}
+      scale: {x: 1.0000001, y: 0.9999999, z: 1}
+    - name: hand.R
+      parentName: 
+      position: {x: 0.0000000018626451, y: 0.23319995, z: -0.00000011235534}
+      rotation: {x: -4.8748927e-10, y: 6.9849193e-10, z: 4.6566107e-10, w: 1}
+      scale: {x: 1, y: 1.0000001, z: 1}
+    - name: finger_01.R
+      parentName: 
+      position: {x: 0.0371, y: 0.07738002, z: -0.0053001773}
+      rotation: {x: -0.19245926, y: -0.053286128, z: 0.010466844, w: 0.97980124}
+      scale: {x: 0.99999994, y: 1, z: 1}
+    - name: finger_02.R
+      parentName: 
+      position: {x: 0.012719998, y: 0.077380046, z: -0.005300168}
+      rotation: {x: -0.18005177, y: -0.040878635, z: 0.0074892268, w: 0.98277885}
+      scale: {x: 0.99999994, y: 1, z: 1.0000001}
+    - name: finger_03.R
+      parentName: 
+      position: {x: -0.010599996, y: 0.077380046, z: -0.005300162}
+      rotation: {x: -0.18062007, y: -0.041446943, z: 0.0076183365, w: 0.9826498}
+      scale: {x: 1, y: 1, z: 1.0000001}
+    - name: finger_04.R
+      parentName: 
+      position: {x: -0.03497999, y: 0.07738002, z: -0.005300138}
+      rotation: {x: -0.19767085, y: -0.05849769, z: 0.011817963, w: 0.9784501}
+      scale: {x: 1.0000001, y: 1, z: 1.0000001}
+    - name: thumb.R
+      parentName: 
+      position: {x: 0.027560001, y: 0.021200059, z: -0.00000011756492}
+      rotation: {x: -0.27402657, y: -0.27402657, z: -0.30416173, w: 0.87023246}
+      scale: {x: 1.0000001, y: 1, z: 1.0000001}
+    - name: neck
+      parentName: 
+      position: {x: 1.3632026e-10, y: 0.18019992, z: 6.2482286e-10}
+      rotation: {x: 0.058516495, y: 2.4212065e-12, z: -4.9365633e-12, w: 0.9982865}
+      scale: {x: 1, y: 1, z: 1}
+    - name: head
+      parentName: 
+      position: {x: 1.589534e-10, y: 0.11741142, z: -0.000000004498361}
+      rotation: {x: -0.055734158, y: 0.20752978, z: -0.012597136, w: 0.97655845}
+      scale: {x: 1, y: 0.99999994, z: 1}
+    - name: eye.L
+      parentName: 
+      position: {x: -0.058670998, y: 0.18549994, z: 0.08162}
+      rotation: {x: 0.03307433, y: 0.7063329, z: 0.7063328, w: -0.033074286}
+      scale: {x: 1, y: 1, z: 1.0000001}
+    - name: eye.R
+      parentName: 
+      position: {x: 0.058670998, y: 0.18549994, z: 0.081620015}
+      rotation: {x: 0.03307433, y: 0.7063329, z: 0.7063328, w: -0.033074286}
+      scale: {x: 1, y: 1, z: 1.0000001}
+    - name: thigh.L
+      parentName: 
+      position: {x: -0.1325, y: 0, z: 0}
+      rotation: {x: 0.999874, y: -0.009061661, z: 0.003156278, w: 0.012647841}
+      scale: {x: 1.0000006, y: 0.99999976, z: 1.0000013}
+    - name: shin.L
+      parentName: 
+      position: {x: -0.000000021216692, y: 0.41380218, z: -0.000000012398232}
+      rotation: {x: 0.023403842, y: 0.012807215, z: -0.0085942475, w: 0.9996071}
+      scale: {x: 0.9999997, y: 0.99999976, z: 0.9999997}
+    - name: foot.L
+      parentName: 
+      position: {x: -0.0000000059590093, y: 0.40307328, z: -0.00000006961636}
+      rotation: {x: -0.44855207, y: -0.014332014, z: -0.0072587105, w: 0.8936123}
+      scale: {x: 1, y: 1.0000001, z: 1}
+    - name: toes.L
+      parentName: 
+      position: {x: 0.0000000147709835, y: 0.16390282, z: 0.000000004538933}
+      rotation: {x: 0.000000017850674, y: 0.9457811, z: -0.32480475, w: 0.00000013466126}
+      scale: {x: 1, y: 1, z: 1}
+    - name: thigh.R
+      parentName: 
+      position: {x: 0.1325, y: 0, z: 0}
+      rotation: {x: 0.9998544, y: 0.012034638, z: -0.0055866134, w: 0.010734317}
+      scale: {x: 1.0000006, y: 0.9999998, z: 1.0000014}
+    - name: shin.R
+      parentName: 
+      position: {x: -0.00000004638423, y: 0.41380197, z: -0.000000013271347}
+      rotation: {x: 0.019456245, y: -0.012808441, z: 0.0071446574, w: 0.99970317}
+      scale: {x: 0.9999997, y: 1, z: 0.9999997}
+    - name: foot.R
+      parentName: 
+      position: {x: 0.00000002514571, y: 0.4030733, z: -0.00000008428469}
+      rotation: {x: -0.44666234, y: 0.014627253, z: 0.012314017, w: 0.8944983}
+      scale: {x: 1.0000002, y: 0.99999994, z: 0.99999994}
+    - name: toes.R
+      parentName: 
+      position: {x: 0.0000000061559158, y: 0.1639028, z: -0.0000000069605672}
+      rotation: {x: 0.000000017850702, y: 0.9457811, z: -0.32480475, w: 0.00000013466125}
+      scale: {x: 1, y: 0.9999999, z: 0.9999999}
+    - name: Vikram_Sash across back
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_Sash across back inner braid
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_Sash across back outer braid
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_Sash fold
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_Sash fold inner braid
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_Sash fold outer braid
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_Sash over shoulder
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_Scalp groom fibers
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_Scalp undercoat
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_Shoulder clasp beaded rim
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_Shoulder clasp cast fitting
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_Shoulder clasp petal 1
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_Shoulder clasp petal 2
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_Shoulder clasp petal 3
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_Shoulder clasp petal 4
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_Shoulder clasp petal 5
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_Shoulder clasp petal 6
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_Shoulder clasp stone
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_Soft under-eye crease L
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_Soft under-eye crease R
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_Tailored indigo jacket
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_Tapered jaw beard roots
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_Thumb.L
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_Thumb.R
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_Tongue
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_Tucked sash end
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_Tucked sash end inner braid
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_Tucked sash end outer braid
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_Turban jewel beaded rim
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_Turban jewel cast fitting
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_Turban jewel petal 1
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_Turban jewel petal 2
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_Turban jewel petal 3
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_Turban jewel petal 4
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_Turban jewel petal 5
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_Turban jewel petal 6
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_Turban jewel stone
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_Turban leading gold cord
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_Turban tucked fold
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_Turban wrap ridge 1
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_Turban wrap ridge 2
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_Turban wrap ridge 3
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_Turban wrap ridge 4
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_Undyed stand collar
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_Upper teeth
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Vikram_Wrapped imperial turban
+      parentName: 
+      position: {x: -0.88, y: 0, z: -0.12}
+      rotation: {x: -0.6459742, y: 0.28760627, z: 0.28760627, w: 0.64597416}
+      scale: {x: 1, y: 1, z: 1}
     armTwist: 0.5
     foreArmTwist: 0.5
     upperLegTwist: 0.5
@@ -101,7 +1250,7 @@ ModelImporter:
   autoGenerateAvatarMappingIfUnspecified: 1
   animationType: 2
   humanoidOversampling: 1
-  avatarSetup: 0
+  avatarSetup: 1
   addHumanoidExtraRootOnlyWhenUsingAvatar: 1
   importBlendShapeDeformPercent: 1
   remapMaterialsIfMaterialImportModeIsNone: 0

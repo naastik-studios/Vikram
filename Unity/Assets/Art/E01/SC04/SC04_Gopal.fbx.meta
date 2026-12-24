@@ -83,8 +83,997 @@ ModelImporter:
   importAnimation: 1
   humanDescription:
     serializedVersion: 3
-    human: []
-    skeleton: []
+    human:
+    - boneName: hips
+      humanName: Hips
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: spine
+      humanName: Spine
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: chest
+      humanName: Chest
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: neck
+      humanName: Neck
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: head
+      humanName: Head
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: eye.L
+      humanName: LeftEye
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: eye.R
+      humanName: RightEye
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: clavicle.L
+      humanName: LeftShoulder
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: upper_arm.L
+      humanName: LeftUpperArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: forearm.L
+      humanName: LeftLowerArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: hand.L
+      humanName: LeftHand
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: clavicle.R
+      humanName: RightShoulder
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: upper_arm.R
+      humanName: RightUpperArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: forearm.R
+      humanName: RightLowerArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: hand.R
+      humanName: RightHand
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: thumb.L
+      humanName: Left Thumb Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: finger_01.L
+      humanName: Left Index Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: finger_02.L
+      humanName: Left Middle Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: finger_03.L
+      humanName: Left Ring Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: finger_04.L
+      humanName: Left Little Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: thumb.R
+      humanName: Right Thumb Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: finger_01.R
+      humanName: Right Index Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: finger_02.R
+      humanName: Right Middle Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: finger_03.R
+      humanName: Right Ring Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: finger_04.R
+      humanName: Right Little Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: thigh.L
+      humanName: LeftUpperLeg
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: shin.L
+      humanName: LeftLowerLeg
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: foot.L
+      humanName: LeftFoot
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: toes.L
+      humanName: LeftToes
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: thigh.R
+      humanName: RightUpperLeg
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: shin.R
+      humanName: RightLowerLeg
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: foot.R
+      humanName: RightFoot
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: toes.R
+      humanName: RightToes
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    skeleton:
+    - name: SC04_Gopal
+      parentName: 
+      position: {x: 0, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: E01_Axis_Origin
+      parentName: 
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 1, y: 1, z: 1}
+    - name: E01_Axis_X
+      parentName: 
+      position: {x: -1, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 1, y: 1, z: 1}
+    - name: E01_Axis_Y
+      parentName: 
+      position: {x: -0, y: 1, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 1, y: 1, z: 1}
+    - name: E01_Axis_Z
+      parentName: 
+      position: {x: -0, y: 0, z: -1}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Gopal_Arm.L
+      parentName: 
+      position: {x: 1.01, y: 0, z: 0.2}
+      rotation: {x: -0.65089524, y: -0.27628863, z: -0.27628863, w: 0.65089524}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Gopal_Arm.R
+      parentName: 
+      position: {x: 1.01, y: 0, z: 0.2}
+      rotation: {x: -0.65089524, y: -0.27628863, z: -0.27628863, w: 0.65089524}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Gopal_Brow.L
+      parentName: 
+      position: {x: 1.01, y: 0, z: 0.2}
+      rotation: {x: -0.65089524, y: -0.27628863, z: -0.27628863, w: 0.65089524}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Gopal_Brow.R
+      parentName: 
+      position: {x: 1.01, y: 0, z: 0.2}
+      rotation: {x: -0.65089524, y: -0.27628863, z: -0.27628863, w: 0.65089524}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Gopal_Dried silt L 1
+      parentName: 
+      position: {x: 1.01, y: 0, z: 0.2}
+      rotation: {x: -0.65089524, y: -0.27628863, z: -0.27628863, w: 0.65089524}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Gopal_Dried silt L 2
+      parentName: 
+      position: {x: 1.01, y: 0, z: 0.2}
+      rotation: {x: -0.65089524, y: -0.27628863, z: -0.27628863, w: 0.65089524}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Gopal_Dried silt L 3
+      parentName: 
+      position: {x: 1.01, y: 0, z: 0.2}
+      rotation: {x: -0.65089524, y: -0.27628863, z: -0.27628863, w: 0.65089524}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Gopal_Dried silt L 4
+      parentName: 
+      position: {x: 1.01, y: 0, z: 0.2}
+      rotation: {x: -0.65089524, y: -0.27628863, z: -0.27628863, w: 0.65089524}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Gopal_Dried silt L 5
+      parentName: 
+      position: {x: 1.01, y: 0, z: 0.2}
+      rotation: {x: -0.65089524, y: -0.27628863, z: -0.27628863, w: 0.65089524}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Gopal_Dried silt L 6
+      parentName: 
+      position: {x: 1.01, y: 0, z: 0.2}
+      rotation: {x: -0.65089524, y: -0.27628863, z: -0.27628863, w: 0.65089524}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Gopal_Dried silt L 7
+      parentName: 
+      position: {x: 1.01, y: 0, z: 0.2}
+      rotation: {x: -0.65089524, y: -0.27628863, z: -0.27628863, w: 0.65089524}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Gopal_Dried silt L 8
+      parentName: 
+      position: {x: 1.01, y: 0, z: 0.2}
+      rotation: {x: -0.65089524, y: -0.27628863, z: -0.27628863, w: 0.65089524}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Gopal_Dried silt L 9
+      parentName: 
+      position: {x: 1.01, y: 0, z: 0.2}
+      rotation: {x: -0.65089524, y: -0.27628863, z: -0.27628863, w: 0.65089524}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Gopal_Dried silt L 10
+      parentName: 
+      position: {x: 1.01, y: 0, z: 0.2}
+      rotation: {x: -0.65089524, y: -0.27628863, z: -0.27628863, w: 0.65089524}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Gopal_Dried silt L 11
+      parentName: 
+      position: {x: 1.01, y: 0, z: 0.2}
+      rotation: {x: -0.65089524, y: -0.27628863, z: -0.27628863, w: 0.65089524}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Gopal_Dried silt L 12
+      parentName: 
+      position: {x: 1.01, y: 0, z: 0.2}
+      rotation: {x: -0.65089524, y: -0.27628863, z: -0.27628863, w: 0.65089524}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Gopal_Dried silt R 1
+      parentName: 
+      position: {x: 1.01, y: 0, z: 0.2}
+      rotation: {x: -0.65089524, y: -0.27628863, z: -0.27628863, w: 0.65089524}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Gopal_Dried silt R 2
+      parentName: 
+      position: {x: 1.01, y: 0, z: 0.2}
+      rotation: {x: -0.65089524, y: -0.27628863, z: -0.27628863, w: 0.65089524}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Gopal_Dried silt R 3
+      parentName: 
+      position: {x: 1.01, y: 0, z: 0.2}
+      rotation: {x: -0.65089524, y: -0.27628863, z: -0.27628863, w: 0.65089524}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Gopal_Dried silt R 4
+      parentName: 
+      position: {x: 1.01, y: 0, z: 0.2}
+      rotation: {x: -0.65089524, y: -0.27628863, z: -0.27628863, w: 0.65089524}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Gopal_Dried silt R 5
+      parentName: 
+      position: {x: 1.01, y: 0, z: 0.2}
+      rotation: {x: -0.65089524, y: -0.27628863, z: -0.27628863, w: 0.65089524}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Gopal_Dried silt R 6
+      parentName: 
+      position: {x: 1.01, y: 0, z: 0.2}
+      rotation: {x: -0.65089524, y: -0.27628863, z: -0.27628863, w: 0.65089524}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Gopal_Dried silt R 7
+      parentName: 
+      position: {x: 1.01, y: 0, z: 0.2}
+      rotation: {x: -0.65089524, y: -0.27628863, z: -0.27628863, w: 0.65089524}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Gopal_Dried silt R 8
+      parentName: 
+      position: {x: 1.01, y: 0, z: 0.2}
+      rotation: {x: -0.65089524, y: -0.27628863, z: -0.27628863, w: 0.65089524}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Gopal_Dried silt R 9
+      parentName: 
+      position: {x: 1.01, y: 0, z: 0.2}
+      rotation: {x: -0.65089524, y: -0.27628863, z: -0.27628863, w: 0.65089524}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Gopal_Dried silt R 10
+      parentName: 
+      position: {x: 1.01, y: 0, z: 0.2}
+      rotation: {x: -0.65089524, y: -0.27628863, z: -0.27628863, w: 0.65089524}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Gopal_Dried silt R 11
+      parentName: 
+      position: {x: 1.01, y: 0, z: 0.2}
+      rotation: {x: -0.65089524, y: -0.27628863, z: -0.27628863, w: 0.65089524}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Gopal_Dried silt R 12
+      parentName: 
+      position: {x: 1.01, y: 0, z: 0.2}
+      rotation: {x: -0.65089524, y: -0.27628863, z: -0.27628863, w: 0.65089524}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Gopal_Ear inner fold.L
+      parentName: 
+      position: {x: 1.01, y: 0, z: 0.2}
+      rotation: {x: -0.65089524, y: -0.27628863, z: -0.27628863, w: 0.65089524}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Gopal_Ear inner fold.R
+      parentName: 
+      position: {x: 1.01, y: 0, z: 0.2}
+      rotation: {x: -0.65089524, y: -0.27628863, z: -0.27628863, w: 0.65089524}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Gopal_Ear.L
+      parentName: 
+      position: {x: 1.01, y: 0, z: 0.2}
+      rotation: {x: -0.65089524, y: -0.27628863, z: -0.27628863, w: 0.65089524}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Gopal_Ear.R
+      parentName: 
+      position: {x: 1.01, y: 0, z: 0.2}
+      rotation: {x: -0.65089524, y: -0.27628863, z: -0.27628863, w: 0.65089524}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Gopal_Expression forehead crease
+      parentName: 
+      position: {x: 1.01, y: 0, z: 0.2}
+      rotation: {x: -0.65089524, y: -0.27628863, z: -0.27628863, w: 0.65089524}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Gopal_Eye.L
+      parentName: 
+      position: {x: 1.01, y: 0, z: 0.2}
+      rotation: {x: -0.65089524, y: -0.27628863, z: -0.27628863, w: 0.65089524}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Gopal_Eye.R
+      parentName: 
+      position: {x: 1.01, y: 0, z: 0.2}
+      rotation: {x: -0.65089524, y: -0.27628863, z: -0.27628863, w: 0.65089524}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Gopal_Eyelids.L
+      parentName: 
+      position: {x: 1.01, y: 0, z: 0.2}
+      rotation: {x: -0.65089524, y: -0.27628863, z: -0.27628863, w: 0.65089524}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Gopal_Eyelids.R
+      parentName: 
+      position: {x: 1.01, y: 0, z: 0.2}
+      rotation: {x: -0.65089524, y: -0.27628863, z: -0.27628863, w: 0.65089524}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Gopal_Facial groom fibers
+      parentName: 
+      position: {x: 1.01, y: 0, z: 0.2}
+      rotation: {x: -0.65089524, y: -0.27628863, z: -0.27628863, w: 0.65089524}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Gopal_Fine seam stitchwork
+      parentName: 
+      position: {x: 1.01, y: 0, z: 0.2}
+      rotation: {x: -0.65089524, y: -0.27628863, z: -0.27628863, w: 0.65089524}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Gopal_Finger_1.L
+      parentName: 
+      position: {x: 1.01, y: 0, z: 0.2}
+      rotation: {x: -0.65089524, y: -0.27628863, z: -0.27628863, w: 0.65089524}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Gopal_Finger_1.R
+      parentName: 
+      position: {x: 1.01, y: 0, z: 0.2}
+      rotation: {x: -0.65089524, y: -0.27628863, z: -0.27628863, w: 0.65089524}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Gopal_Finger_2.L
+      parentName: 
+      position: {x: 1.01, y: 0, z: 0.2}
+      rotation: {x: -0.65089524, y: -0.27628863, z: -0.27628863, w: 0.65089524}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Gopal_Finger_2.R
+      parentName: 
+      position: {x: 1.01, y: 0, z: 0.2}
+      rotation: {x: -0.65089524, y: -0.27628863, z: -0.27628863, w: 0.65089524}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Gopal_Finger_3.L
+      parentName: 
+      position: {x: 1.01, y: 0, z: 0.2}
+      rotation: {x: -0.65089524, y: -0.27628863, z: -0.27628863, w: 0.65089524}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Gopal_Finger_3.R
+      parentName: 
+      position: {x: 1.01, y: 0, z: 0.2}
+      rotation: {x: -0.65089524, y: -0.27628863, z: -0.27628863, w: 0.65089524}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Gopal_Finger_4.L
+      parentName: 
+      position: {x: 1.01, y: 0, z: 0.2}
+      rotation: {x: -0.65089524, y: -0.27628863, z: -0.27628863, w: 0.65089524}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Gopal_Finger_4.R
+      parentName: 
+      position: {x: 1.01, y: 0, z: 0.2}
+      rotation: {x: -0.65089524, y: -0.27628863, z: -0.27628863, w: 0.65089524}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Gopal_Foot.L
+      parentName: 
+      position: {x: 1.01, y: 0, z: 0.2}
+      rotation: {x: -0.65089524, y: -0.27628863, z: -0.27628863, w: 0.65089524}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Gopal_Foot.R
+      parentName: 
+      position: {x: 1.01, y: 0, z: 0.2}
+      rotation: {x: -0.65089524, y: -0.27628863, z: -0.27628863, w: 0.65089524}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Gopal_Head
+      parentName: 
+      position: {x: 1.01, y: 0, z: 0.2}
+      rotation: {x: -0.65089524, y: -0.27628863, z: -0.27628863, w: 0.65089524}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Gopal_Head wrap rear knot
+      parentName: 
+      position: {x: 1.01, y: 0, z: 0.2}
+      rotation: {x: -0.65089524, y: -0.27628863, z: -0.27628863, w: 0.65089524}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Gopal_Head wrap seam 1.727
+      parentName: 
+      position: {x: 1.01, y: 0, z: 0.2}
+      rotation: {x: -0.65089524, y: -0.27628863, z: -0.27628863, w: 0.65089524}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Gopal_Head wrap seam 1.767
+      parentName: 
+      position: {x: 1.01, y: 0, z: 0.2}
+      rotation: {x: -0.65089524, y: -0.27628863, z: -0.27628863, w: 0.65089524}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Gopal_Indigo head wrap
+      parentName: 
+      position: {x: 1.01, y: 0, z: 0.2}
+      rotation: {x: -0.65089524, y: -0.27628863, z: -0.27628863, w: 0.65089524}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Gopal_Instep.L
+      parentName: 
+      position: {x: 1.01, y: 0, z: 0.2}
+      rotation: {x: -0.65089524, y: -0.27628863, z: -0.27628863, w: 0.65089524}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Gopal_Instep.R
+      parentName: 
+      position: {x: 1.01, y: 0, z: 0.2}
+      rotation: {x: -0.65089524, y: -0.27628863, z: -0.27628863, w: 0.65089524}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Gopal_Iris.L
+      parentName: 
+      position: {x: 1.01, y: 0, z: 0.2}
+      rotation: {x: -0.65089524, y: -0.27628863, z: -0.27628863, w: 0.65089524}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Gopal_Iris.R
+      parentName: 
+      position: {x: 1.01, y: 0, z: 0.2}
+      rotation: {x: -0.65089524, y: -0.27628863, z: -0.27628863, w: 0.65089524}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Gopal_Leg.L
+      parentName: 
+      position: {x: 1.01, y: 0, z: 0.2}
+      rotation: {x: -0.65089524, y: -0.27628863, z: -0.27628863, w: 0.65089524}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Gopal_Leg.R
+      parentName: 
+      position: {x: 1.01, y: 0, z: 0.2}
+      rotation: {x: -0.65089524, y: -0.27628863, z: -0.27628863, w: 0.65089524}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Gopal_Mouth
+      parentName: 
+      position: {x: 1.01, y: 0, z: 0.2}
+      rotation: {x: -0.65089524, y: -0.27628863, z: -0.27628863, w: 0.65089524}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Gopal_Neck
+      parentName: 
+      position: {x: 1.01, y: 0, z: 0.2}
+      rotation: {x: -0.65089524, y: -0.27628863, z: -0.27628863, w: 0.65089524}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Gopal_Nostril.L
+      parentName: 
+      position: {x: 1.01, y: 0, z: 0.2}
+      rotation: {x: -0.65089524, y: -0.27628863, z: -0.27628863, w: 0.65089524}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Gopal_Nostril.R
+      parentName: 
+      position: {x: 1.01, y: 0, z: 0.2}
+      rotation: {x: -0.65089524, y: -0.27628863, z: -0.27628863, w: 0.65089524}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Gopal_Open-neck stitching
+      parentName: 
+      position: {x: 1.01, y: 0, z: 0.2}
+      rotation: {x: -0.65089524, y: -0.27628863, z: -0.27628863, w: 0.65089524}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Gopal_Palm.L
+      parentName: 
+      position: {x: 1.01, y: 0, z: 0.2}
+      rotation: {x: -0.65089524, y: -0.27628863, z: -0.27628863, w: 0.65089524}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Gopal_Palm.R
+      parentName: 
+      position: {x: 1.01, y: 0, z: 0.2}
+      rotation: {x: -0.65089524, y: -0.27628863, z: -0.27628863, w: 0.65089524}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Gopal_Rig
+      parentName: 
+      position: {x: 1.01, y: 0, z: 0.19999999}
+      rotation: {x: -0.65089524, y: -0.27628863, z: -0.27628863, w: 0.65089524}
+      scale: {x: 1, y: 1, z: 1}
+    - name: root
+      parentName: 
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0.7071068, y: 0, z: 0, w: 0.7071067}
+      scale: {x: 1, y: 1, z: 1}
+    - name: hips
+      parentName: 
+      position: {x: -0.002254762, y: 0.9111455, z: -0.0026454735}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: spine
+      parentName: 
+      position: {x: -0, y: 0.12999994, z: 0}
+      rotation: {x: 0.0018659243, y: -0.0007308408, z: 0.00000136369, w: 0.99999803}
+      scale: {x: 1, y: 1, z: 0.99999994}
+    - name: chest
+      parentName: 
+      position: {x: -2.2996212e-10, y: 0.17999999, z: 5.106813e-10}
+      rotation: {x: 0.0013328197, y: -2.9094649e-11, z: 4.2233342e-13, w: 0.9999991}
+      scale: {x: 1, y: 0.99999994, z: 0.9999999}
+    - name: clavicle.L
+      parentName: 
+      position: {x: -0.045, y: 0.14999995, z: 0.0000000016152626}
+      rotation: {x: -0.4868477, y: 0.49982604, z: 0.499828, w: 0.51315236}
+      scale: {x: 0.9999999, y: 0.9999998, z: 0.9999999}
+    - name: upper_arm.L
+      parentName: 
+      position: {x: 0.0000000057043508, y: 0.19006579, z: -0.00000008595089}
+      rotation: {x: -0.61909133, y: 0.010329896, z: 0.00814452, w: 0.7852088}
+      scale: {x: 1, y: 1, z: 0.99999994}
+    - name: forearm.L
+      parentName: 
+      position: {x: -9.0221874e-10, y: 0.24500008, z: -0.000000029652313}
+      rotation: {x: -0.0000000026708262, y: 0.0000000021431297, z: 0.061048537, w: 0.99813485}
+      scale: {x: 0.9999999, y: 0.9999998, z: 0.99999994}
+    - name: hand.L
+      parentName: 
+      position: {x: 0.000000014901161, y: 0.22000016, z: -0.000000069207545}
+      rotation: {x: 0.000000002968136, y: 7.275902e-12, z: -0.0000000034924597, w: 1}
+      scale: {x: 1, y: 1, z: 1.0000001}
+    - name: finger_01.L
+      parentName: 
+      position: {x: -0.03499999, y: 0.07300007, z: -0.0050000083}
+      rotation: {x: -0.19245909, y: 0.053285997, z: -0.010466775, w: 0.9798013}
+      scale: {x: 1, y: 1, z: 1}
+    - name: finger_02.L
+      parentName: 
+      position: {x: -0.011999993, y: 0.07300008, z: -0.005000007}
+      rotation: {x: -0.18005164, y: 0.040878538, z: -0.007489251, w: 0.98277885}
+      scale: {x: 1, y: 0.99999994, z: 1.0000001}
+    - name: finger_03.L
+      parentName: 
+      position: {x: 0.010000005, y: 0.07300006, z: -0.005000016}
+      rotation: {x: -0.18061994, y: 0.041446835, z: -0.0076183365, w: 0.9826498}
+      scale: {x: 0.99999994, y: 1, z: 1.0000001}
+    - name: finger_04.L
+      parentName: 
+      position: {x: 0.03300001, y: 0.073000066, z: -0.004999985}
+      rotation: {x: -0.1976707, y: 0.058497563, z: -0.011817949, w: 0.9784502}
+      scale: {x: 1, y: 1, z: 1}
+    - name: thumb.L
+      parentName: 
+      position: {x: -0.025999995, y: 0.020000096, z: -0.000000018083483}
+      rotation: {x: -0.27402607, y: 0.27402607, z: 0.30416206, w: 0.87023264}
+      scale: {x: 0.99999994, y: 1, z: 1}
+    - name: clavicle.R
+      parentName: 
+      position: {x: 0.044999998, y: 0.14999995, z: 0.0000000016225385}
+      rotation: {x: -0.4868477, y: -0.49982604, z: -0.499828, w: 0.51315236}
+      scale: {x: 0.9999999, y: 0.9999998, z: 0.9999999}
+    - name: upper_arm.R
+      parentName: 
+      position: {x: 0.0000000011204975, y: 0.1900658, z: -0.000000026258931}
+      rotation: {x: -0.61909133, y: -0.010329895, z: -0.008144519, w: 0.7852088}
+      scale: {x: 1, y: 1, z: 1.0000001}
+    - name: forearm.R
+      parentName: 
+      position: {x: 1.1641532e-10, y: 0.24500014, z: -9.922587e-10}
+      rotation: {x: -1.86795e-11, y: -8.4558865e-10, z: -0.061048537, w: 0.99813485}
+      scale: {x: 0.9999999, y: 0.9999999, z: 0.99999994}
+    - name: hand.R
+      parentName: 
+      position: {x: -0.000000013038516, y: 0.22000024, z: 0.000000007858034}
+      rotation: {x: -0.0000000045838533, y: -0.0000000010477378, z: 3.2144494e-25, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: finger_01.R
+      parentName: 
+      position: {x: 0.034999974, y: 0.073000014, z: -0.004999999}
+      rotation: {x: -0.19245908, y: -0.053286, z: 0.010466768, w: 0.9798013}
+      scale: {x: 1, y: 1, z: 1}
+    - name: finger_02.R
+      parentName: 
+      position: {x: 0.0119999815, y: 0.07300002, z: -0.005000011}
+      rotation: {x: -0.18005164, y: -0.040878538, z: 0.007489251, w: 0.98277885}
+      scale: {x: 1, y: 0.99999994, z: 1}
+    - name: finger_03.R
+      parentName: 
+      position: {x: -0.010000012, y: 0.07300001, z: -0.0050000018}
+      rotation: {x: -0.18061994, y: -0.04144684, z: 0.0076183327, w: 0.9826498}
+      scale: {x: 0.9999999, y: 1, z: 1}
+    - name: finger_04.R
+      parentName: 
+      position: {x: -0.033000007, y: 0.07300002, z: -0.0050000143}
+      rotation: {x: -0.1976707, y: -0.058497574, z: 0.0118179405, w: 0.9784502}
+      scale: {x: 0.99999994, y: 1, z: 1}
+    - name: thumb.R
+      parentName: 
+      position: {x: 0.025999984, y: 0.020000044, z: -0.0000000024447218}
+      rotation: {x: -0.27402604, y: -0.27402604, z: -0.30416203, w: 0.8702327}
+      scale: {x: 0.99999994, y: 0.9999999, z: 0.9999999}
+    - name: neck
+      parentName: 
+      position: {x: -9.114031e-11, y: 0.16999991, z: 0.0000000017425918}
+      rotation: {x: 0.057985876, y: 5.864822e-11, z: -4.6096646e-12, w: 0.9983174}
+      scale: {x: 1, y: 1, z: 1}
+    - name: head
+      parentName: 
+      position: {x: -1.2552594e-10, y: 0.11076563, z: 0.000000014061698}
+      rotation: {x: -0.056182064, y: -0.2075355, z: 0.012501951, w: 0.9765328}
+      scale: {x: 1, y: 1, z: 0.99999994}
+    - name: eye.L
+      parentName: 
+      position: {x: -0.05994, y: 0.175, z: 0.07700001}
+      rotation: {x: -0.034560908, y: 0.70626175, z: 0.70626163, w: 0.034560986}
+      scale: {x: 1, y: 1, z: 1}
+    - name: eye.R
+      parentName: 
+      position: {x: 0.05994, y: 0.17500006, z: 0.07700001}
+      rotation: {x: -0.034560908, y: 0.70626175, z: 0.70626163, w: 0.034560986}
+      scale: {x: 1, y: 1, z: 1}
+    - name: thigh.L
+      parentName: 
+      position: {x: -0.125, y: 0, z: 0}
+      rotation: {x: 0.99472845, y: -0.0054969825, z: 0.102334775, w: 0.0035624213}
+      scale: {x: 1.0000012, y: 1.0000004, z: 1.0000015}
+    - name: shin.L
+      parentName: 
+      position: {x: -0.00000001128501, y: 0.39037937, z: 0.000000018568244}
+      rotation: {x: 0.00285956, y: 0.012811164, z: -0.0010500739, w: 0.99991333}
+      scale: {x: 0.9999998, y: 0.9999998, z: 1}
+    - name: foot.L
+      parentName: 
+      position: {x: 5.108234e-10, y: 0.3802578, z: -0.000000012240889}
+      rotation: {x: -0.43537095, y: -0.101587504, z: -0.054227214, w: 0.8928558}
+      scale: {x: 1.000001, y: 0.99999934, z: 0.9999996}
+    - name: toes.L
+      parentName: 
+      position: {x: 0.0000000069153985, y: 0.15462531, z: -0.000000004235961}
+      rotation: {x: -0.000000017850695, y: 0.9457811, z: -0.32480472, w: -0.00000013466125}
+      scale: {x: 1, y: 1.0000001, z: 1}
+    - name: thigh.R
+      parentName: 
+      position: {x: 0.125, y: 0, z: 0}
+      rotation: {x: 0.99569535, y: 0.00847372, z: 0.09226637, w: 0.0024227267}
+      scale: {x: 1.0000007, y: 1.0000002, z: 1.0000019}
+    - name: shin.R
+      parentName: 
+      position: {x: 0.000000013606041, y: 0.3903794, z: 0.00000002188608}
+      rotation: {x: 0.0028595722, y: -0.012811179, z: 0.001050062, w: 0.99991333}
+      scale: {x: 1, y: 0.9999998, z: 0.99999994}
+    - name: foot.R
+      parentName: 
+      position: {x: 0.000000043673452, y: 0.38025773, z: 0.000000059299623}
+      rotation: {x: -0.43806556, y: -0.07477215, z: -0.028018199, w: 0.89538974}
+      scale: {x: 0.9999993, y: 1.0000006, z: 1.0000002}
+    - name: toes.R
+      parentName: 
+      position: {x: -0.0000000016639898, y: 0.15462531, z: -0.000000015030853}
+      rotation: {x: -0.00000001785072, y: 0.94578105, z: -0.3248048, w: -0.00000013466125}
+      scale: {x: 1, y: 1.0000001, z: 1.0000001}
+    - name: Gopal_River-blue sleeveless vest
+      parentName: 
+      position: {x: 1.01, y: 0, z: 0.2}
+      rotation: {x: -0.65089524, y: -0.27628863, z: -0.27628863, w: 0.65089524}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Gopal_Rolled cotton trouser L
+      parentName: 
+      position: {x: 1.01, y: 0, z: 0.2}
+      rotation: {x: -0.65089524, y: -0.27628863, z: -0.27628863, w: 0.65089524}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Gopal_Rolled cotton trouser R
+      parentName: 
+      position: {x: 1.01, y: 0, z: 0.2}
+      rotation: {x: -0.65089524, y: -0.27628863, z: -0.27628863, w: 0.65089524}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Gopal_Rolled trouser stitching L
+      parentName: 
+      position: {x: 1.01, y: 0, z: 0.2}
+      rotation: {x: -0.65089524, y: -0.27628863, z: -0.27628863, w: 0.65089524}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Gopal_Rolled trouser stitching R
+      parentName: 
+      position: {x: 1.01, y: 0, z: 0.2}
+      rotation: {x: -0.65089524, y: -0.27628863, z: -0.27628863, w: 0.65089524}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Gopal_Scalp groom fibers
+      parentName: 
+      position: {x: 1.01, y: 0, z: 0.2}
+      rotation: {x: -0.65089524, y: -0.27628863, z: -0.27628863, w: 0.65089524}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Gopal_Scalp undercoat
+      parentName: 
+      position: {x: 1.01, y: 0, z: 0.2}
+      rotation: {x: -0.65089524, y: -0.27628863, z: -0.27628863, w: 0.65089524}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Gopal_Shoulder cloth woven edge inner
+      parentName: 
+      position: {x: 1.01, y: 0, z: 0.2}
+      rotation: {x: -0.65089524, y: -0.27628863, z: -0.27628863, w: 0.65089524}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Gopal_Shoulder cloth woven edge outer
+      parentName: 
+      position: {x: 1.01, y: 0, z: 0.2}
+      rotation: {x: -0.65089524, y: -0.27628863, z: -0.27628863, w: 0.65089524}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Gopal_Small river-brass earring
+      parentName: 
+      position: {x: 1.01, y: 0, z: 0.2}
+      rotation: {x: -0.65089524, y: -0.27628863, z: -0.27628863, w: 0.65089524}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Gopal_Soft under-eye crease L
+      parentName: 
+      position: {x: 1.01, y: 0, z: 0.2}
+      rotation: {x: -0.65089524, y: -0.27628863, z: -0.27628863, w: 0.65089524}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Gopal_Soft under-eye crease R
+      parentName: 
+      position: {x: 1.01, y: 0, z: 0.2}
+      rotation: {x: -0.65089524, y: -0.27628863, z: -0.27628863, w: 0.65089524}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Gopal_Thumb.L
+      parentName: 
+      position: {x: 1.01, y: 0, z: 0.2}
+      rotation: {x: -0.65089524, y: -0.27628863, z: -0.27628863, w: 0.65089524}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Gopal_Thumb.R
+      parentName: 
+      position: {x: 1.01, y: 0, z: 0.2}
+      rotation: {x: -0.65089524, y: -0.27628863, z: -0.27628863, w: 0.65089524}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Gopal_Tied vest closure 1
+      parentName: 
+      position: {x: 1.01, y: 0, z: 0.2}
+      rotation: {x: -0.65089524, y: -0.27628863, z: -0.27628863, w: 0.65089524}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Gopal_Tied vest closure 2
+      parentName: 
+      position: {x: 1.01, y: 0, z: 0.2}
+      rotation: {x: -0.65089524, y: -0.27628863, z: -0.27628863, w: 0.65089524}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Gopal_Tied vest closure 3
+      parentName: 
+      position: {x: 1.01, y: 0, z: 0.2}
+      rotation: {x: -0.65089524, y: -0.27628863, z: -0.27628863, w: 0.65089524}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Gopal_Toe_0.L
+      parentName: 
+      position: {x: 1.01, y: 0, z: 0.2}
+      rotation: {x: -0.65089524, y: -0.27628863, z: -0.27628863, w: 0.65089524}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Gopal_Toe_0.R
+      parentName: 
+      position: {x: 1.01, y: 0, z: 0.2}
+      rotation: {x: -0.65089524, y: -0.27628863, z: -0.27628863, w: 0.65089524}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Gopal_Toe_1.L
+      parentName: 
+      position: {x: 1.01, y: 0, z: 0.2}
+      rotation: {x: -0.65089524, y: -0.27628863, z: -0.27628863, w: 0.65089524}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Gopal_Toe_1.R
+      parentName: 
+      position: {x: 1.01, y: 0, z: 0.2}
+      rotation: {x: -0.65089524, y: -0.27628863, z: -0.27628863, w: 0.65089524}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Gopal_Toe_2.L
+      parentName: 
+      position: {x: 1.01, y: 0, z: 0.2}
+      rotation: {x: -0.65089524, y: -0.27628863, z: -0.27628863, w: 0.65089524}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Gopal_Toe_2.R
+      parentName: 
+      position: {x: 1.01, y: 0, z: 0.2}
+      rotation: {x: -0.65089524, y: -0.27628863, z: -0.27628863, w: 0.65089524}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Gopal_Toe_3.L
+      parentName: 
+      position: {x: 1.01, y: 0, z: 0.2}
+      rotation: {x: -0.65089524, y: -0.27628863, z: -0.27628863, w: 0.65089524}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Gopal_Toe_3.R
+      parentName: 
+      position: {x: 1.01, y: 0, z: 0.2}
+      rotation: {x: -0.65089524, y: -0.27628863, z: -0.27628863, w: 0.65089524}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Gopal_Toe_4.L
+      parentName: 
+      position: {x: 1.01, y: 0, z: 0.2}
+      rotation: {x: -0.65089524, y: -0.27628863, z: -0.27628863, w: 0.65089524}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Gopal_Toe_4.R
+      parentName: 
+      position: {x: 1.01, y: 0, z: 0.2}
+      rotation: {x: -0.65089524, y: -0.27628863, z: -0.27628863, w: 0.65089524}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Gopal_Tongue
+      parentName: 
+      position: {x: 1.01, y: 0, z: 0.2}
+      rotation: {x: -0.65089524, y: -0.27628863, z: -0.27628863, w: 0.65089524}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Gopal_Upper teeth
+      parentName: 
+      position: {x: 1.01, y: 0, z: 0.2}
+      rotation: {x: -0.65089524, y: -0.27628863, z: -0.27628863, w: 0.65089524}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Gopal_Vest arm gusset L
+      parentName: 
+      position: {x: 1.01, y: 0, z: 0.2}
+      rotation: {x: -0.65089524, y: -0.27628863, z: -0.27628863, w: 0.65089524}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Gopal_Vest arm gusset R
+      parentName: 
+      position: {x: 1.01, y: 0, z: 0.2}
+      rotation: {x: -0.65089524, y: -0.27628863, z: -0.27628863, w: 0.65089524}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Gopal_Vest closing seam
+      parentName: 
+      position: {x: 1.01, y: 0, z: 0.2}
+      rotation: {x: -0.65089524, y: -0.27628863, z: -0.27628863, w: 0.65089524}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Gopal_Waist wrap
+      parentName: 
+      position: {x: 1.01, y: 0, z: 0.2}
+      rotation: {x: -0.65089524, y: -0.27628863, z: -0.27628863, w: 0.65089524}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Gopal_Waist wrap fold
+      parentName: 
+      position: {x: 1.01, y: 0, z: 0.2}
+      rotation: {x: -0.65089524, y: -0.27628863, z: -0.27628863, w: 0.65089524}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Gopal_Working shoulder cloth
+      parentName: 
+      position: {x: 1.01, y: 0, z: 0.2}
+      rotation: {x: -0.65089524, y: -0.27628863, z: -0.27628863, w: 0.65089524}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Gopal_Woven shoulder binding L
+      parentName: 
+      position: {x: 1.01, y: 0, z: 0.2}
+      rotation: {x: -0.65089524, y: -0.27628863, z: -0.27628863, w: 0.65089524}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Gopal_Woven shoulder binding R
+      parentName: 
+      position: {x: 1.01, y: 0, z: 0.2}
+      rotation: {x: -0.65089524, y: -0.27628863, z: -0.27628863, w: 0.65089524}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Gopal_Wrap knot
+      parentName: 
+      position: {x: 1.01, y: 0, z: 0.2}
+      rotation: {x: -0.65089524, y: -0.27628863, z: -0.27628863, w: 0.65089524}
+      scale: {x: 1, y: 1, z: 1}
     armTwist: 0.5
     foreArmTwist: 0.5
     upperLegTwist: 0.5
@@ -101,7 +1090,7 @@ ModelImporter:
   autoGenerateAvatarMappingIfUnspecified: 1
   animationType: 2
   humanoidOversampling: 1
-  avatarSetup: 0
+  avatarSetup: 1
   addHumanoidExtraRootOnlyWhenUsingAvatar: 1
   importBlendShapeDeformPercent: 1
   remapMaterialsIfMaterialImportModeIsNone: 0
