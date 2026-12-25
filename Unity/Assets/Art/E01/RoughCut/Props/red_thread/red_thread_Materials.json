@@ -1,0 +1,35 @@
+{
+ "character": "red_thread",
+ "fbx": "red_thread.fbx",
+ "materials": [
+  {
+   "name": "red_thread_Prop_red_thread",
+   "sourceName": "Prop | red thread",
+   "color": [
+    0.62,
+    0.03,
+    0.02,
+    1.0
+   ],
+   "viewportColor": [
+    0.62,
+    0.03,
+    0.02
+   ],
+   "roughness": 0.85,
+   "metallic": 0.0,
+   "smoothness": 0.15,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emissionStrength": 0.0,
+   "alphaClip": 0,
+   "transparent": false,
+   "twoSided": false,
+   "albedo": ""
+  }
+ ],
+ "hidden": []
+}

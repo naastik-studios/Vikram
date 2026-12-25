@@ -600,6 +600,14 @@ def exported_collections(scene):
     return rows
 
 
+def face_floors_up(objects):
+    """Flip flat ground meshes that only face down: Blender shows both sides, Unity would not draw them from above."""
+    for mesh in {o.data for o in objects if o.type == 'MESH' and re.search('ground|floor', o.name, re.I)}:
+        if mesh.polygons and all(p.normal.z < -.5 for p in mesh.polygons):
+            mesh.flip_normals()
+            print(f'ROUGHCUT SET floor faced down, flipped: {mesh.name}', flush=True)
+
+
 def export_set(name, output, only_json=False):
     open_blend(BLENDER / 'Sets' / f'SET_{name}.blend')
     scene = use_scene(bpy.context.scene)
@@ -639,6 +647,7 @@ def export_set(name, output, only_json=False):
             obj.parent = owner[obj]
             obj.matrix_parent_inverse = Matrix.Identity(4)
             obj.matrix_world = world[obj]
+    face_floors_up(exported)
     palette = Palette(f'RC_{name}')
     palette.assign(exported)
     calibration = list(add_calibration(scene.collection, root))
@@ -903,7 +912,22 @@ DOCUMENTS = {
 }
 
 
-def export_props(output, only_json=False):
+def export_props(output, only_json=False, only=()):
+    """All props, or just the named Chapter 1 ones (`only`)."""
+    import chapter1_props
+    unknown = set(only) - set(chapter1_props.PROPS)
+    if unknown:
+        raise SystemExit(f'Unknown props {sorted(unknown)}; choose from {list(chapter1_props.PROPS)}')
+    rows = [] if only else _export_base_props(output, only_json)
+    for prop_id, (builder, notes) in chapter1_props.PROPS.items():
+        if only and prop_id not in only:
+            continue
+        bpy.ops.wm.read_factory_settings(use_empty=True)
+        rows.append(export_static(prop_id, builder(), output, notes, only_json=only_json))
+    return rows
+
+
+def _export_base_props(output, only_json=False):
     rows = []
     open_blend(BLENDER / 'Props/Story/Vikram_Journey.blend')
     horse = [o for o in bpy.context.scene.objects if o.type == 'MESH' and o.name.startswith('Horse')]
@@ -940,10 +964,10 @@ def main():
     parser.add_argument('--output', type=Path, default=OUTPUT)
     parser.add_argument('--sets', nargs='*', help='Sets to export (default all when nothing is selected)')
     parser.add_argument('--cast', nargs='*', help='Cast ids to export, or "all"')
-    parser.add_argument('--props', action='store_true')
+    parser.add_argument('--props', nargs='*', help='Props to export: none named = all, or ids from chapter1_props.PROPS')
     parser.add_argument('--only-json', action='store_true', help='Rewrite the JSON files without the FBX files')
     args = parser.parse_args(sys.argv[sys.argv.index('--') + 1:] if '--' in sys.argv else [])
-    everything = args.sets is None and args.cast is None and not args.props
+    everything = args.sets is None and args.cast is None and args.props is None
     output = args.output.resolve()
     report_path = output / 'Cast' / 'Cast_Export.json'
     report = json.loads(report_path.read_text(encoding='utf-8')) if report_path.is_file() else {}
@@ -958,8 +982,9 @@ def main():
         report.setdefault('cast', {})
         for row in export_cast(selected, output, args.only_json):
             report['cast'][row['id']] = row
-    if everything or args.props:
-        report['props'] = {row['id']: row for row in export_props(output, args.only_json)}
+    if everything or args.props is not None:
+        rows = {row['id']: row for row in export_props(output, args.only_json, args.props or ())}
+        report['props'] = {**report.get('props', {}), **rows} if args.props else rows
     report['roughCut'] = ROUGH_CUT
     report['coordinates'] = 'Unity = (Blender x, Blender z, Blender y); metres; +Y up, +Z north.'
     write_json(report_path, report)

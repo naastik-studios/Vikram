@@ -38,7 +38,7 @@ ORDER_RETURN = ('फाटक पर नंदू की पहचान के 
                 'नंदू को बंदी बनाने का अपना आदेश मैं वापस लेता हूँ।')
 ORDER_SEAL = 'विक्रम'
 
-TALLY_TITLE = 'मोहल्लावार मृतक-गणना'
+TALLY_TITLE = 'बाढ़: मोहल्लावार मृतक-गणना'
 # (mohalla, count). None is the blank box. Do not write a zero in it.
 TALLY = (
     ('कुम्हारटोला', '४'),

@@ -1,6 +1,6 @@
 """Render the Devanagari document textures with Pillow + Raqm (no Blender, no numpy).
 
-python3 Blender/tools/document_textures.py     (WSL: Nirmala from /mnt/c/Windows/Fonts)
+python3 Blender/tools/document_textures.py [death_tally.png ...]     (WSL: Nirmala from /mnt/c/Windows/Fonts)
 
 Text is shaped by Raqm, so conjuncts and matras are correct. Oil stains are only
 drawn in the outer margin band, never over words or boxes.
@@ -170,6 +170,7 @@ def tally():
         if number is not None:  # the blank box stays completely empty
             write(img, 955, y, number, hand, rng, True)
     write(img, 190, top+count*row+70, T.TALLY_TOTAL, (1, INK_BLACK, 0, 44, 0), rng)
+    seal(img, W//2, 1345)  # Vikram's own seal: he signed this count, blank box and all
     return oil_stains(img, 800)
 
 
@@ -199,6 +200,7 @@ def ledger_leaf():
 
 
 def main():
+    only = set(sys.argv[1:])  # file names to draw; default all
     OUT.mkdir(parents=True, exist_ok=True)
     jobs = {f'statement_{n}.png': (lambda n=n: statement(n)) for n in range(1, 8)}
     jobs.update({'arrival_list.png': arrival, 'order_original.png': lambda: order(False),
@@ -206,6 +208,8 @@ def main():
                  'royal_decree.png': decree, 'ledger_cover.png': ledger_cover,
                  'ledger_leaf.png': ledger_leaf})
     for name, make in jobs.items():
+        if only and name not in only:
+            continue
         make().save(OUT / name)
         print('wrote', name, flush=True)
 

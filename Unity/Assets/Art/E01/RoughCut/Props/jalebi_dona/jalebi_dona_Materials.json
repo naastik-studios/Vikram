@@ -1,0 +1,91 @@
+{
+ "character": "jalebi_dona",
+ "fbx": "jalebi_dona.fbx",
+ "materials": [
+  {
+   "name": "jalebi_dona_Prop_jalebi",
+   "sourceName": "Prop | jalebi",
+   "color": [
+    0.9,
+    0.33,
+    0.03,
+    1.0
+   ],
+   "viewportColor": [
+    0.9,
+    0.33,
+    0.03
+   ],
+   "roughness": 0.25,
+   "metallic": 0.0,
+   "smoothness": 0.75,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emissionStrength": 0.0,
+   "alphaClip": 0,
+   "transparent": false,
+   "twoSided": false,
+   "albedo": ""
+  },
+  {
+   "name": "jalebi_dona_Prop_sal_leaf",
+   "sourceName": "Prop | sal leaf",
+   "color": [
+    0.2,
+    0.26,
+    0.07,
+    1.0
+   ],
+   "viewportColor": [
+    0.2,
+    0.26,
+    0.07
+   ],
+   "roughness": 0.7,
+   "metallic": 0.0,
+   "smoothness": 0.3,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emissionStrength": 0.0,
+   "alphaClip": 0,
+   "transparent": false,
+   "twoSided": true,
+   "albedo": ""
+  },
+  {
+   "name": "jalebi_dona_Prop_sal_leaf_rib",
+   "sourceName": "Prop | sal leaf rib",
+   "color": [
+    0.12,
+    0.15,
+    0.04,
+    1.0
+   ],
+   "viewportColor": [
+    0.12,
+    0.15,
+    0.04
+   ],
+   "roughness": 0.75,
+   "metallic": 0.0,
+   "smoothness": 0.25,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emissionStrength": 0.0,
+   "alphaClip": 0,
+   "transparent": false,
+   "twoSided": true,
+   "albedo": ""
+  }
+ ],
+ "hidden": []
+}

@@ -1,0 +1,119 @@
+{
+ "character": "gopal_boat",
+ "fbx": "gopal_boat.fbx",
+ "materials": [
+  {
+   "name": "gopal_boat_Prop_fresh_cut_wood",
+   "sourceName": "Prop | fresh cut wood",
+   "color": [
+    0.78,
+    0.56,
+    0.3,
+    1.0
+   ],
+   "viewportColor": [
+    0.78,
+    0.56,
+    0.3
+   ],
+   "roughness": 0.8,
+   "metallic": 0.0,
+   "smoothness": 0.2,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emissionStrength": 0.0,
+   "alphaClip": 0,
+   "transparent": false,
+   "twoSided": false,
+   "albedo": ""
+  },
+  {
+   "name": "gopal_boat_Prop_saw_cut",
+   "sourceName": "Prop | saw cut",
+   "color": [
+    0.012,
+    0.008,
+    0.006,
+    1.0
+   ],
+   "viewportColor": [
+    0.012,
+    0.008,
+    0.006
+   ],
+   "roughness": 1.0,
+   "metallic": 0.0,
+   "smoothness": 0.0,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emissionStrength": 0.0,
+   "alphaClip": 0,
+   "transparent": false,
+   "twoSided": false,
+   "albedo": ""
+  },
+  {
+   "name": "gopal_boat_Prop_weathered_boat_wood",
+   "sourceName": "Prop | weathered boat wood",
+   "color": [
+    0.24,
+    0.15,
+    0.085,
+    1.0
+   ],
+   "viewportColor": [
+    0.24,
+    0.15,
+    0.085
+   ],
+   "roughness": 0.85,
+   "metallic": 0.0,
+   "smoothness": 0.15,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emissionStrength": 0.0,
+   "alphaClip": 0,
+   "transparent": false,
+   "twoSided": false,
+   "albedo": ""
+  },
+  {
+   "name": "gopal_boat_Prop_wet_boat_wood",
+   "sourceName": "Prop | wet boat wood",
+   "color": [
+    0.12,
+    0.075,
+    0.045,
+    1.0
+   ],
+   "viewportColor": [
+    0.12,
+    0.075,
+    0.045
+   ],
+   "roughness": 0.6,
+   "metallic": 0.0,
+   "smoothness": 0.4,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emissionStrength": 0.0,
+   "alphaClip": 0,
+   "transparent": false,
+   "twoSided": false,
+   "albedo": ""
+  }
+ ],
+ "hidden": []
+}

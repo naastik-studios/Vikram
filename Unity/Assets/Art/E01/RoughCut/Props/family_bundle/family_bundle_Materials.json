@@ -1,0 +1,91 @@
+{
+ "character": "family_bundle",
+ "fbx": "family_bundle.fbx",
+ "materials": [
+  {
+   "name": "family_bundle_Prop_brass",
+   "sourceName": "Prop | brass",
+   "color": [
+    0.72,
+    0.46,
+    0.14,
+    1.0
+   ],
+   "viewportColor": [
+    0.72,
+    0.46,
+    0.14
+   ],
+   "roughness": 0.28,
+   "metallic": 1.0,
+   "smoothness": 0.72,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emissionStrength": 0.0,
+   "alphaClip": 0,
+   "transparent": false,
+   "twoSided": false,
+   "albedo": ""
+  },
+  {
+   "name": "family_bundle_Prop_bundle_cotton",
+   "sourceName": "Prop | bundle cotton",
+   "color": [
+    0.62,
+    0.42,
+    0.13,
+    1.0
+   ],
+   "viewportColor": [
+    0.62,
+    0.42,
+    0.13
+   ],
+   "roughness": 0.95,
+   "metallic": 0.0,
+   "smoothness": 0.05,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emissionStrength": 0.0,
+   "alphaClip": 0,
+   "transparent": false,
+   "twoSided": true,
+   "albedo": ""
+  },
+  {
+   "name": "family_bundle_Prop_bundle_patch_cotton",
+   "sourceName": "Prop | bundle patch cotton",
+   "color": [
+    0.12,
+    0.2,
+    0.34,
+    1.0
+   ],
+   "viewportColor": [
+    0.12,
+    0.2,
+    0.34
+   ],
+   "roughness": 0.95,
+   "metallic": 0.0,
+   "smoothness": 0.05,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emissionStrength": 0.0,
+   "alphaClip": 0,
+   "transparent": false,
+   "twoSided": true,
+   "albedo": ""
+  }
+ ],
+ "hidden": []
+}

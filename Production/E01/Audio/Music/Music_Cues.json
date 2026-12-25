@@ -88,5 +88,14 @@
     "keyscale": "G minor",
     "timesignature": "4",
     "seed": 5601
+  },
+  "bk_sc04_count": {
+    "label": "SC04 counting the misses, door to door (comic investigation)",
+    "caption": "Light, wry, quietly comic underscore for a door-to-door investigation in an old Indian town by day. A nimble pizzicato double bass and dry pizzicato low strings walk in a sly, stepping pattern, with soft light taps on a small hand drum and a few short, dry low clarinet and sarangi phrases that hop, stop and never hold a note. Small playful pauses between phrases. Near the end the pattern thins to a few careful low piano notes, as if a clue has been found. Very quiet, soft dynamics and lots of space for dialogue, with no big rise. Warm, intimate acoustic film underscore with Indian colour, a soft polished mix and a clean ending.",
+    "bpm": 88,
+    "duration": 30,
+    "keyscale": "D minor",
+    "timesignature": "4",
+    "seed": 6401
   }
 }

@@ -71,6 +71,23 @@ Alternates that also pass are in [Review](Review/): sc01 5101 (bright and dynami
 
 None of the takes has been checked by ear. Picks were made from the measurements only.
 
+## "भूत की बही" radio play
+
+The new Chapter 1 reuses the passing takes above and adds one new cue, so only Scene 4 needed the GPU. Which take plays where is in [E01_RadioPlay.json](../../RoughCut/E01_RadioPlay.json), mixed by [radio_play.py](../../../tools/radio_play.py).
+
+| Scene | Takes |
+| --- | --- |
+| SC01 | smashan 5202 |
+| SC02 | court 4602, then chamber 5102 from Vikram's doubt |
+| SC03 | smashan 5201, then reasoning 5302 and 5301; no music for the रुकिए pause |
+| SC04 | [E01_bk_sc04_count_30s_6402.wav](Review/E01_bk_sc04_count_30s_6402.wav), then river 4623 at the ghat |
+| SC05 | court 4602, no music for the buffalo joke, then darbar 5503 |
+| SC06 | dusk 5605; no music for the रुकिए pause |
+
+`bk_sc04_count` takes: 6402 passes (drone 0.30, LRA 3.5). 6403 fails with drone 0.59. 6401 crashed in the Vulkan runtime at load and was not repeated.
+
+The music bed sits at -31 LUFS and drops another 8 dB under speech.
+
 ## First audition
 
 [River at night](Review/E01_river_mystery_15s_4516.wav) is the first take from the `river_mystery` cue at seed `4516`. The engine wrote 15.04 seconds of stereo, 48 kHz, 16-bit audio. The first CPU run took about 9½ minutes, including weight loading. This is the raw model output for a listening review before placement and mixing against dialogue.

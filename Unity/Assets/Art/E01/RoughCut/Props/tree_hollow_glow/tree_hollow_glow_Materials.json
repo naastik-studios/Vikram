@@ -1,0 +1,147 @@
+{
+ "character": "tree_hollow_glow",
+ "fbx": "tree_hollow_glow.fbx",
+ "materials": [
+  {
+   "name": "tree_hollow_glow_Prop_hollow_bark",
+   "sourceName": "Prop | hollow bark",
+   "color": [
+    0.115,
+    0.066,
+    0.042,
+    1.0
+   ],
+   "viewportColor": [
+    0.115,
+    0.066,
+    0.042
+   ],
+   "roughness": 0.95,
+   "metallic": 0.0,
+   "smoothness": 0.05,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emissionStrength": 0.0,
+   "alphaClip": 0,
+   "transparent": false,
+   "twoSided": false,
+   "albedo": ""
+  },
+  {
+   "name": "tree_hollow_glow_Prop_hollow_green_core",
+   "sourceName": "Prop | hollow green core",
+   "color": [
+    0.55,
+    1.0,
+    0.6,
+    1.0
+   ],
+   "viewportColor": [
+    0.55,
+    1.0,
+    0.6
+   ],
+   "roughness": 0.6,
+   "metallic": 0.0,
+   "smoothness": 0.4,
+   "emission": [
+    0.55,
+    1.0,
+    0.6
+   ],
+   "emissionStrength": 4.0,
+   "alphaClip": 0,
+   "transparent": false,
+   "twoSided": false,
+   "albedo": ""
+  },
+  {
+   "name": "tree_hollow_glow_Prop_hollow_green_glow",
+   "sourceName": "Prop | hollow green glow",
+   "color": [
+    0.16,
+    0.85,
+    0.3,
+    1.0
+   ],
+   "viewportColor": [
+    0.16,
+    0.85,
+    0.3
+   ],
+   "roughness": 0.6,
+   "metallic": 0.0,
+   "smoothness": 0.4,
+   "emission": [
+    0.16,
+    0.85,
+    0.3
+   ],
+   "emissionStrength": 2.2,
+   "alphaClip": 0,
+   "transparent": false,
+   "twoSided": false,
+   "albedo": ""
+  },
+  {
+   "name": "tree_hollow_glow_Prop_mustard_oil_sheen",
+   "sourceName": "Prop | mustard oil sheen",
+   "color": [
+    0.2,
+    0.12,
+    0.02,
+    1.0
+   ],
+   "viewportColor": [
+    0.2,
+    0.12,
+    0.02
+   ],
+   "roughness": 0.06,
+   "metallic": 0.0,
+   "smoothness": 0.94,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emissionStrength": 0.0,
+   "alphaClip": 0,
+   "transparent": false,
+   "twoSided": false,
+   "albedo": ""
+  },
+  {
+   "name": "tree_hollow_glow_Prop_red_thread",
+   "sourceName": "Prop | red thread",
+   "color": [
+    0.62,
+    0.03,
+    0.02,
+    1.0
+   ],
+   "viewportColor": [
+    0.62,
+    0.03,
+    0.02
+   ],
+   "roughness": 0.85,
+   "metallic": 0.0,
+   "smoothness": 0.15,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emissionStrength": 0.0,
+   "alphaClip": 0,
+   "transparent": false,
+   "twoSided": false,
+   "albedo": ""
+  }
+ ],
+ "hidden": []
+}

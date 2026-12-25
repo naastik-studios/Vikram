@@ -1,0 +1,63 @@
+{
+ "character": "ghat_riser",
+ "fbx": "ghat_riser.fbx",
+ "materials": [
+  {
+   "name": "ghat_riser_Prop_ghat_stone",
+   "sourceName": "Prop | ghat stone",
+   "color": [
+    0.22,
+    0.23,
+    0.245,
+    1.0
+   ],
+   "viewportColor": [
+    0.22,
+    0.23,
+    0.245
+   ],
+   "roughness": 0.92,
+   "metallic": 0.0,
+   "smoothness": 0.08,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emissionStrength": 0.0,
+   "alphaClip": 0,
+   "transparent": false,
+   "twoSided": false,
+   "albedo": ""
+  },
+  {
+   "name": "ghat_riser_Prop_ghat_stone_joint",
+   "sourceName": "Prop | ghat stone joint",
+   "color": [
+    0.075,
+    0.08,
+    0.087,
+    1.0
+   ],
+   "viewportColor": [
+    0.075,
+    0.08,
+    0.087
+   ],
+   "roughness": 1.0,
+   "metallic": 0.0,
+   "smoothness": 0.0,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emissionStrength": 0.0,
+   "alphaClip": 0,
+   "transparent": false,
+   "twoSided": false,
+   "albedo": ""
+  }
+ ],
+ "hidden": []
+}

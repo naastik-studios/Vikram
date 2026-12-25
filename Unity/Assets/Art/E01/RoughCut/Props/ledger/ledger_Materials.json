@@ -1,0 +1,119 @@
+{
+ "character": "ledger",
+ "fbx": "ledger.fbx",
+ "materials": [
+  {
+   "name": "ledger_Prop_ink",
+   "sourceName": "Prop | ink",
+   "color": [
+    0.05,
+    0.035,
+    0.03,
+    1.0
+   ],
+   "viewportColor": [
+    0.05,
+    0.035,
+    0.03
+   ],
+   "roughness": 0.7,
+   "metallic": 0.0,
+   "smoothness": 0.3,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emissionStrength": 0.0,
+   "alphaClip": 0,
+   "transparent": false,
+   "twoSided": false,
+   "albedo": ""
+  },
+  {
+   "name": "ledger_Prop_ledger_paper",
+   "sourceName": "Prop | ledger paper",
+   "color": [
+    0.8,
+    0.69,
+    0.47,
+    1.0
+   ],
+   "viewportColor": [
+    0.8,
+    0.69,
+    0.47
+   ],
+   "roughness": 0.9,
+   "metallic": 0.0,
+   "smoothness": 0.1,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emissionStrength": 0.0,
+   "alphaClip": 0,
+   "transparent": false,
+   "twoSided": true,
+   "albedo": ""
+  },
+  {
+   "name": "ledger_Prop_ledger_red_cloth",
+   "sourceName": "Prop | ledger red cloth",
+   "color": [
+    0.42,
+    0.035,
+    0.03,
+    1.0
+   ],
+   "viewportColor": [
+    0.42,
+    0.035,
+    0.03
+   ],
+   "roughness": 0.85,
+   "metallic": 0.0,
+   "smoothness": 0.15,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emissionStrength": 0.0,
+   "alphaClip": 0,
+   "transparent": false,
+   "twoSided": true,
+   "albedo": ""
+  },
+  {
+   "name": "ledger_Prop_red_ink",
+   "sourceName": "Prop | red ink",
+   "color": [
+    0.65,
+    0.04,
+    0.03,
+    1.0
+   ],
+   "viewportColor": [
+    0.65,
+    0.04,
+    0.03
+   ],
+   "roughness": 0.7,
+   "metallic": 0.0,
+   "smoothness": 0.3,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emissionStrength": 0.0,
+   "alphaClip": 0,
+   "transparent": false,
+   "twoSided": false,
+   "albedo": ""
+  }
+ ],
+ "hidden": []
+}

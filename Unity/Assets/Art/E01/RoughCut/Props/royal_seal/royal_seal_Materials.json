@@ -1,0 +1,35 @@
+{
+ "character": "royal_seal",
+ "fbx": "royal_seal.fbx",
+ "materials": [
+  {
+   "name": "royal_seal_Prop_brass",
+   "sourceName": "Prop | brass",
+   "color": [
+    0.72,
+    0.46,
+    0.14,
+    1.0
+   ],
+   "viewportColor": [
+    0.72,
+    0.46,
+    0.14
+   ],
+   "roughness": 0.28,
+   "metallic": 1.0,
+   "smoothness": 0.72,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emissionStrength": 0.0,
+   "alphaClip": 0,
+   "transparent": false,
+   "twoSided": false,
+   "albedo": ""
+  }
+ ],
+ "hidden": []
+}

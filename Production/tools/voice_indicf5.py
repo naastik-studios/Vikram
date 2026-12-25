@@ -97,6 +97,10 @@ DEFAULT_REFERENCES = VOICE / "references.json"
 DEFAULT_TIMELINE = ROOT / "Renders" / "E01_SC04_Dialogue" / "E01_SC04_Animatic_Timeline.json"
 DEFAULT_OUTPUT = ROOT / "Renders" / "E01_Voice_IndicF5"
 TEST_OUTPUT = ROOT / "Renders" / "E01_Voice_IndicF5_Test"
+# Temporary files stay off the small drive C:. The path is ASCII, which Rhubarb needs.
+TEMPORARY = Path("D:/Tools/tmp/vikram-betal/temp")
+if TEMPORARY.is_dir():
+    tempfile.tempdir = str(TEMPORARY)
 RHUBARB = ROOT / "Renders" / "Tools" / "Rhubarb" / "Rhubarb-Lip-Sync-1.14.0-Windows" / "rhubarb.exe"
 MANIFEST = "takes_manifest.json"
 

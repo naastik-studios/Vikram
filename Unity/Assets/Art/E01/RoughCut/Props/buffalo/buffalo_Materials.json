@@ -1,0 +1,175 @@
+{
+ "character": "buffalo",
+ "fbx": "buffalo.fbx",
+ "materials": [
+  {
+   "name": "buffalo_Prop_buffalo_eye",
+   "sourceName": "Prop | buffalo eye",
+   "color": [
+    0.02,
+    0.012,
+    0.008,
+    1.0
+   ],
+   "viewportColor": [
+    0.02,
+    0.012,
+    0.008
+   ],
+   "roughness": 0.08,
+   "metallic": 0.0,
+   "smoothness": 0.92,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emissionStrength": 0.0,
+   "alphaClip": 0,
+   "transparent": false,
+   "twoSided": false,
+   "albedo": ""
+  },
+  {
+   "name": "buffalo_Prop_buffalo_hide",
+   "sourceName": "Prop | buffalo hide",
+   "color": [
+    0.04,
+    0.036,
+    0.038,
+    1.0
+   ],
+   "viewportColor": [
+    0.04,
+    0.036,
+    0.038
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "smoothness": 0.45,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emissionStrength": 0.0,
+   "alphaClip": 0,
+   "transparent": false,
+   "twoSided": false,
+   "albedo": ""
+  },
+  {
+   "name": "buffalo_Prop_buffalo_hide_dusty",
+   "sourceName": "Prop | buffalo hide, dusty",
+   "color": [
+    0.085,
+    0.075,
+    0.07,
+    1.0
+   ],
+   "viewportColor": [
+    0.085,
+    0.075,
+    0.07
+   ],
+   "roughness": 0.75,
+   "metallic": 0.0,
+   "smoothness": 0.25,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emissionStrength": 0.0,
+   "alphaClip": 0,
+   "transparent": false,
+   "twoSided": false,
+   "albedo": ""
+  },
+  {
+   "name": "buffalo_Prop_buffalo_horn",
+   "sourceName": "Prop | buffalo horn",
+   "color": [
+    0.11,
+    0.095,
+    0.08,
+    1.0
+   ],
+   "viewportColor": [
+    0.11,
+    0.095,
+    0.08
+   ],
+   "roughness": 0.45,
+   "metallic": 0.0,
+   "smoothness": 0.55,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emissionStrength": 0.0,
+   "alphaClip": 0,
+   "transparent": false,
+   "twoSided": false,
+   "albedo": ""
+  },
+  {
+   "name": "buffalo_Prop_buffalo_muzzle",
+   "sourceName": "Prop | buffalo muzzle",
+   "color": [
+    0.022,
+    0.018,
+    0.018,
+    1.0
+   ],
+   "viewportColor": [
+    0.022,
+    0.018,
+    0.018
+   ],
+   "roughness": 0.3,
+   "metallic": 0.0,
+   "smoothness": 0.7,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emissionStrength": 0.0,
+   "alphaClip": 0,
+   "transparent": false,
+   "twoSided": false,
+   "albedo": ""
+  },
+  {
+   "name": "buffalo_Prop_buffalo_tail_tip",
+   "sourceName": "Prop | buffalo tail tip",
+   "color": [
+    0.62,
+    0.58,
+    0.5,
+    1.0
+   ],
+   "viewportColor": [
+    0.62,
+    0.58,
+    0.5
+   ],
+   "roughness": 0.9,
+   "metallic": 0.0,
+   "smoothness": 0.1,
+   "emission": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "emissionStrength": 0.0,
+   "alphaClip": 0,
+   "transparent": false,
+   "twoSided": false,
+   "albedo": ""
+  }
+ ],
+ "hidden": []
+}

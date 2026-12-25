@@ -1,0 +1,4232 @@
+{
+ "sets": {
+  "Smashan": {
+   "set": "Smashan",
+   "fbx": "Unity/Assets/Art/E01/RoughCut/Sets/SET_Smashan.fbx",
+   "bytes": 1773404,
+   "triangles": 85292,
+   "objects": 76
+  },
+  "Palace": {
+   "set": "Palace",
+   "fbx": "Unity/Assets/Art/E01/RoughCut/Sets/SET_Palace.fbx",
+   "bytes": 35624556,
+   "triangles": 1986416,
+   "objects": 513
+  },
+  "Sharan": {
+   "set": "Sharan",
+   "fbx": "Unity/Assets/Art/E01/RoughCut/Sets/SET_Sharan.fbx",
+   "bytes": 5338156,
+   "triangles": 230168,
+   "objects": 256
+  },
+  "Town": {
+   "set": "Town",
+   "fbx": "Unity/Assets/Art/E01/RoughCut/Sets/SET_Town.fbx",
+   "bytes": 6322188,
+   "triangles": 250010,
+   "objects": 591
+  }
+ },
+ "cast": {
+  "Clerk": {
+   "id": "Clerk",
+   "source": "Blender/Characters/Sahayak_Darbari_Munshi/Sahayak_Darbari_Munshi.blend",
+   "collection": "CH_SahayakDarbariMunshi",
+   "rig": "SahayakDarbariMunshi_Rig",
+   "fbx": "Assets/Art/E01/RoughCut/Cast/Clerk/Clerk.fbx",
+   "bytes": 3754204,
+   "bones": [
+    "root",
+    "hips",
+    "spine",
+    "chest",
+    "neck",
+    "head",
+    "eye.L",
+    "eye.R",
+    "clavicle.L",
+    "upper_arm.L",
+    "forearm.L",
+    "hand.L",
+    "finger_01.L",
+    "finger_02.L",
+    "finger_03.L",
+    "finger_04.L",
+    "thumb.L",
+    "clavicle.R",
+    "upper_arm.R",
+    "forearm.R",
+    "hand.R",
+    "finger_01.R",
+    "finger_02.R",
+    "finger_03.R",
+    "finger_04.R",
+    "thumb.R",
+    "thigh.L",
+    "shin.L",
+    "foot.L",
+    "toes.L",
+    "thigh.R",
+    "shin.R",
+    "foot.R",
+    "toes.R"
+   ],
+   "humanBones": [
+    {
+     "bone": "hips",
+     "human": "Hips"
+    },
+    {
+     "bone": "spine",
+     "human": "Spine"
+    },
+    {
+     "bone": "chest",
+     "human": "Chest"
+    },
+    {
+     "bone": "neck",
+     "human": "Neck"
+    },
+    {
+     "bone": "head",
+     "human": "Head"
+    },
+    {
+     "bone": "eye.L",
+     "human": "LeftEye"
+    },
+    {
+     "bone": "eye.R",
+     "human": "RightEye"
+    },
+    {
+     "bone": "clavicle.L",
+     "human": "LeftShoulder"
+    },
+    {
+     "bone": "upper_arm.L",
+     "human": "LeftUpperArm"
+    },
+    {
+     "bone": "forearm.L",
+     "human": "LeftLowerArm"
+    },
+    {
+     "bone": "hand.L",
+     "human": "LeftHand"
+    },
+    {
+     "bone": "clavicle.R",
+     "human": "RightShoulder"
+    },
+    {
+     "bone": "upper_arm.R",
+     "human": "RightUpperArm"
+    },
+    {
+     "bone": "forearm.R",
+     "human": "RightLowerArm"
+    },
+    {
+     "bone": "hand.R",
+     "human": "RightHand"
+    },
+    {
+     "bone": "thigh.L",
+     "human": "LeftUpperLeg"
+    },
+    {
+     "bone": "shin.L",
+     "human": "LeftLowerLeg"
+    },
+    {
+     "bone": "foot.L",
+     "human": "LeftFoot"
+    },
+    {
+     "bone": "toes.L",
+     "human": "LeftToes"
+    },
+    {
+     "bone": "thigh.R",
+     "human": "RightUpperLeg"
+    },
+    {
+     "bone": "shin.R",
+     "human": "RightLowerLeg"
+    },
+    {
+     "bone": "foot.R",
+     "human": "RightFoot"
+    },
+    {
+     "bone": "toes.R",
+     "human": "RightToes"
+    },
+    {
+     "bone": "thumb.L",
+     "human": "Left Thumb Proximal"
+    },
+    {
+     "bone": "finger_01.L",
+     "human": "Left Index Proximal"
+    },
+    {
+     "bone": "finger_02.L",
+     "human": "Left Middle Proximal"
+    },
+    {
+     "bone": "finger_03.L",
+     "human": "Left Ring Proximal"
+    },
+    {
+     "bone": "finger_04.L",
+     "human": "Left Little Proximal"
+    },
+    {
+     "bone": "thumb.R",
+     "human": "Right Thumb Proximal"
+    },
+    {
+     "bone": "finger_01.R",
+     "human": "Right Index Proximal"
+    },
+    {
+     "bone": "finger_02.R",
+     "human": "Right Middle Proximal"
+    },
+    {
+     "bone": "finger_03.R",
+     "human": "Right Ring Proximal"
+    },
+    {
+     "bone": "finger_04.R",
+     "human": "Right Little Proximal"
+    }
+   ],
+   "missingRequiredBones": [],
+   "heightM": 1.7703,
+   "feetZ": 0.0,
+   "faceForwardBlender": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "triangles": 69412,
+   "shapeKeys": [
+    "Mouth_Ah",
+    "Mouth_Ee",
+    "Mouth_FV",
+    "Mouth_MBP",
+    "Mouth_O"
+   ],
+   "hiddenAtStart": [],
+   "droppedModifiers": [],
+   "materials": 23,
+   "notes": "Court scribe. His slanted desk and papers are skinned to root and stay with the root."
+  },
+  "Neighbour": {
+   "id": "Neighbour",
+   "source": "Blender/HalwaiNeighbour_Witness.blend",
+   "collection": "CH_HalwaiNeighbour",
+   "rig": "HalwaiNeighbour_Rig",
+   "fbx": "Assets/Art/E01/RoughCut/Cast/Neighbour/Neighbour.fbx",
+   "bytes": 53011388,
+   "bones": [
+    "root",
+    "hips",
+    "spine",
+    "chest",
+    "neck",
+    "head",
+    "eye.L",
+    "eye.R",
+    "clavicle.L",
+    "upper_arm.L",
+    "forearm.L",
+    "hand.L",
+    "finger_01.L",
+    "finger_01_mid.L",
+    "finger_01_tip.L",
+    "finger_02.L",
+    "finger_02_mid.L",
+    "finger_02_tip.L",
+    "finger_03.L",
+    "finger_03_mid.L",
+    "finger_03_tip.L",
+    "finger_04.L",
+    "finger_04_mid.L",
+    "finger_04_tip.L",
+    "thumb.L",
+    "thumb_mid.L",
+    "thumb_tip.L",
+    "clavicle.R",
+    "upper_arm.R",
+    "forearm.R",
+    "hand.R",
+    "finger_01.R",
+    "finger_01_mid.R",
+    "finger_01_tip.R",
+    "finger_02.R",
+    "finger_02_mid.R",
+    "finger_02_tip.R",
+    "finger_03.R",
+    "finger_03_mid.R",
+    "finger_03_tip.R",
+    "finger_04.R",
+    "finger_04_mid.R",
+    "finger_04_tip.R",
+    "thumb.R",
+    "thumb_mid.R",
+    "thumb_tip.R",
+    "thigh.L",
+    "shin.L",
+    "foot.L",
+    "toes.L",
+    "thigh.R",
+    "shin.R",
+    "foot.R",
+    "toes.R"
+   ],
+   "humanBones": [
+    {
+     "bone": "hips",
+     "human": "Hips"
+    },
+    {
+     "bone": "spine",
+     "human": "Spine"
+    },
+    {
+     "bone": "chest",
+     "human": "Chest"
+    },
+    {
+     "bone": "neck",
+     "human": "Neck"
+    },
+    {
+     "bone": "head",
+     "human": "Head"
+    },
+    {
+     "bone": "eye.L",
+     "human": "LeftEye"
+    },
+    {
+     "bone": "eye.R",
+     "human": "RightEye"
+    },
+    {
+     "bone": "clavicle.L",
+     "human": "LeftShoulder"
+    },
+    {
+     "bone": "upper_arm.L",
+     "human": "LeftUpperArm"
+    },
+    {
+     "bone": "forearm.L",
+     "human": "LeftLowerArm"
+    },
+    {
+     "bone": "hand.L",
+     "human": "LeftHand"
+    },
+    {
+     "bone": "clavicle.R",
+     "human": "RightShoulder"
+    },
+    {
+     "bone": "upper_arm.R",
+     "human": "RightUpperArm"
+    },
+    {
+     "bone": "forearm.R",
+     "human": "RightLowerArm"
+    },
+    {
+     "bone": "hand.R",
+     "human": "RightHand"
+    },
+    {
+     "bone": "thigh.L",
+     "human": "LeftUpperLeg"
+    },
+    {
+     "bone": "shin.L",
+     "human": "LeftLowerLeg"
+    },
+    {
+     "bone": "foot.L",
+     "human": "LeftFoot"
+    },
+    {
+     "bone": "toes.L",
+     "human": "LeftToes"
+    },
+    {
+     "bone": "thigh.R",
+     "human": "RightUpperLeg"
+    },
+    {
+     "bone": "shin.R",
+     "human": "RightLowerLeg"
+    },
+    {
+     "bone": "foot.R",
+     "human": "RightFoot"
+    },
+    {
+     "bone": "toes.R",
+     "human": "RightToes"
+    },
+    {
+     "bone": "thumb.L",
+     "human": "Left Thumb Proximal"
+    },
+    {
+     "bone": "thumb_mid.L",
+     "human": "Left Thumb Intermediate"
+    },
+    {
+     "bone": "thumb_tip.L",
+     "human": "Left Thumb Distal"
+    },
+    {
+     "bone": "finger_01.L",
+     "human": "Left Index Proximal"
+    },
+    {
+     "bone": "finger_01_mid.L",
+     "human": "Left Index Intermediate"
+    },
+    {
+     "bone": "finger_01_tip.L",
+     "human": "Left Index Distal"
+    },
+    {
+     "bone": "finger_02.L",
+     "human": "Left Middle Proximal"
+    },
+    {
+     "bone": "finger_02_mid.L",
+     "human": "Left Middle Intermediate"
+    },
+    {
+     "bone": "finger_02_tip.L",
+     "human": "Left Middle Distal"
+    },
+    {
+     "bone": "finger_03.L",
+     "human": "Left Ring Proximal"
+    },
+    {
+     "bone": "finger_03_mid.L",
+     "human": "Left Ring Intermediate"
+    },
+    {
+     "bone": "finger_03_tip.L",
+     "human": "Left Ring Distal"
+    },
+    {
+     "bone": "finger_04.L",
+     "human": "Left Little Proximal"
+    },
+    {
+     "bone": "finger_04_mid.L",
+     "human": "Left Little Intermediate"
+    },
+    {
+     "bone": "finger_04_tip.L",
+     "human": "Left Little Distal"
+    },
+    {
+     "bone": "thumb.R",
+     "human": "Right Thumb Proximal"
+    },
+    {
+     "bone": "thumb_mid.R",
+     "human": "Right Thumb Intermediate"
+    },
+    {
+     "bone": "thumb_tip.R",
+     "human": "Right Thumb Distal"
+    },
+    {
+     "bone": "finger_01.R",
+     "human": "Right Index Proximal"
+    },
+    {
+     "bone": "finger_01_mid.R",
+     "human": "Right Index Intermediate"
+    },
+    {
+     "bone": "finger_01_tip.R",
+     "human": "Right Index Distal"
+    },
+    {
+     "bone": "finger_02.R",
+     "human": "Right Middle Proximal"
+    },
+    {
+     "bone": "finger_02_mid.R",
+     "human": "Right Middle Intermediate"
+    },
+    {
+     "bone": "finger_02_tip.R",
+     "human": "Right Middle Distal"
+    },
+    {
+     "bone": "finger_03.R",
+     "human": "Right Ring Proximal"
+    },
+    {
+     "bone": "finger_03_mid.R",
+     "human": "Right Ring Intermediate"
+    },
+    {
+     "bone": "finger_03_tip.R",
+     "human": "Right Ring Distal"
+    },
+    {
+     "bone": "finger_04.R",
+     "human": "Right Little Proximal"
+    },
+    {
+     "bone": "finger_04_mid.R",
+     "human": "Right Little Intermediate"
+    },
+    {
+     "bone": "finger_04_tip.R",
+     "human": "Right Little Distal"
+    }
+   ],
+   "missingRequiredBones": [],
+   "heightM": 1.5435,
+   "feetZ": 0.0026,
+   "faceForwardBlender": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "triangles": 1220395,
+   "shapeKeys": [
+    "Blink",
+    "Blink_L",
+    "Blink_R",
+    "Frown",
+    "Mouth_Ah",
+    "Mouth_Consonant",
+    "Mouth_Ee",
+    "Mouth_FV",
+    "Mouth_L",
+    "Mouth_MBP",
+    "Mouth_O",
+    "Mouth_U",
+    "Raise",
+    "Smile",
+    "Worry"
+   ],
+   "hiddenAtStart": [],
+   "droppedModifiers": [],
+   "materials": 53,
+   "notes": "Halwai's neighbour (cattle). Re-centred: the Blender rig stands at (0.46, -0.98) turned -90 deg."
+  },
+  "Guard": {
+   "id": "Guard",
+   "source": "Blender/Characters/Sahayak_Pahredar/Sahayak_Pahredar.blend",
+   "collection": "CH_SahayakPahredar_Court",
+   "rig": "SahayakPahredar_Court_Rig",
+   "fbx": "Assets/Art/E01/RoughCut/Cast/Guard/Guard.fbx",
+   "bytes": 4093148,
+   "bones": [
+    "root",
+    "hips",
+    "spine",
+    "chest",
+    "neck",
+    "head",
+    "eye.L",
+    "eye.R",
+    "clavicle.L",
+    "upper_arm.L",
+    "forearm.L",
+    "hand.L",
+    "finger_01.L",
+    "finger_02.L",
+    "finger_03.L",
+    "finger_04.L",
+    "thumb.L",
+    "clavicle.R",
+    "upper_arm.R",
+    "forearm.R",
+    "hand.R",
+    "finger_01.R",
+    "finger_02.R",
+    "finger_03.R",
+    "finger_04.R",
+    "thumb.R",
+    "thigh.L",
+    "shin.L",
+    "foot.L",
+    "toes.L",
+    "thigh.R",
+    "shin.R",
+    "foot.R",
+    "toes.R"
+   ],
+   "humanBones": [
+    {
+     "bone": "hips",
+     "human": "Hips"
+    },
+    {
+     "bone": "spine",
+     "human": "Spine"
+    },
+    {
+     "bone": "chest",
+     "human": "Chest"
+    },
+    {
+     "bone": "neck",
+     "human": "Neck"
+    },
+    {
+     "bone": "head",
+     "human": "Head"
+    },
+    {
+     "bone": "eye.L",
+     "human": "LeftEye"
+    },
+    {
+     "bone": "eye.R",
+     "human": "RightEye"
+    },
+    {
+     "bone": "clavicle.L",
+     "human": "LeftShoulder"
+    },
+    {
+     "bone": "upper_arm.L",
+     "human": "LeftUpperArm"
+    },
+    {
+     "bone": "forearm.L",
+     "human": "LeftLowerArm"
+    },
+    {
+     "bone": "hand.L",
+     "human": "LeftHand"
+    },
+    {
+     "bone": "clavicle.R",
+     "human": "RightShoulder"
+    },
+    {
+     "bone": "upper_arm.R",
+     "human": "RightUpperArm"
+    },
+    {
+     "bone": "forearm.R",
+     "human": "RightLowerArm"
+    },
+    {
+     "bone": "hand.R",
+     "human": "RightHand"
+    },
+    {
+     "bone": "thigh.L",
+     "human": "LeftUpperLeg"
+    },
+    {
+     "bone": "shin.L",
+     "human": "LeftLowerLeg"
+    },
+    {
+     "bone": "foot.L",
+     "human": "LeftFoot"
+    },
+    {
+     "bone": "toes.L",
+     "human": "LeftToes"
+    },
+    {
+     "bone": "thigh.R",
+     "human": "RightUpperLeg"
+    },
+    {
+     "bone": "shin.R",
+     "human": "RightLowerLeg"
+    },
+    {
+     "bone": "foot.R",
+     "human": "RightFoot"
+    },
+    {
+     "bone": "toes.R",
+     "human": "RightToes"
+    },
+    {
+     "bone": "thumb.L",
+     "human": "Left Thumb Proximal"
+    },
+    {
+     "bone": "finger_01.L",
+     "human": "Left Index Proximal"
+    },
+    {
+     "bone": "finger_02.L",
+     "human": "Left Middle Proximal"
+    },
+    {
+     "bone": "finger_03.L",
+     "human": "Left Ring Proximal"
+    },
+    {
+     "bone": "finger_04.L",
+     "human": "Left Little Proximal"
+    },
+    {
+     "bone": "thumb.R",
+     "human": "Right Thumb Proximal"
+    },
+    {
+     "bone": "finger_01.R",
+     "human": "Right Index Proximal"
+    },
+    {
+     "bone": "finger_02.R",
+     "human": "Right Middle Proximal"
+    },
+    {
+     "bone": "finger_03.R",
+     "human": "Right Ring Proximal"
+    },
+    {
+     "bone": "finger_04.R",
+     "human": "Right Little Proximal"
+    }
+   ],
+   "missingRequiredBones": [],
+   "heightM": 1.9892,
+   "feetZ": 0.002,
+   "faceForwardBlender": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "triangles": 74474,
+   "shapeKeys": [
+    "Mouth_Ah",
+    "Mouth_Ee",
+    "Mouth_FV",
+    "Mouth_MBP",
+    "Mouth_O"
+   ],
+   "hiddenAtStart": [],
+   "droppedModifiers": [],
+   "materials": 18,
+   "notes": "Palace guard, court dress (default for the rough cut)."
+  },
+  "Guard_Duty": {
+   "id": "Guard_Duty",
+   "source": "Blender/Characters/Sahayak_Pahredar/Sahayak_Pahredar.blend",
+   "collection": "CH_SahayakPahredar",
+   "rig": "SahayakPahredar_Rig",
+   "fbx": "Assets/Art/E01/RoughCut/Cast/Guard_Duty/Guard_Duty.fbx",
+   "bytes": 4019292,
+   "bones": [
+    "root",
+    "hips",
+    "spine",
+    "chest",
+    "neck",
+    "head",
+    "eye.L",
+    "eye.R",
+    "clavicle.L",
+    "upper_arm.L",
+    "forearm.L",
+    "hand.L",
+    "finger_01.L",
+    "finger_02.L",
+    "finger_03.L",
+    "finger_04.L",
+    "thumb.L",
+    "clavicle.R",
+    "upper_arm.R",
+    "forearm.R",
+    "hand.R",
+    "finger_01.R",
+    "finger_02.R",
+    "finger_03.R",
+    "finger_04.R",
+    "thumb.R",
+    "thigh.L",
+    "shin.L",
+    "foot.L",
+    "toes.L",
+    "thigh.R",
+    "shin.R",
+    "foot.R",
+    "toes.R"
+   ],
+   "humanBones": [
+    {
+     "bone": "hips",
+     "human": "Hips"
+    },
+    {
+     "bone": "spine",
+     "human": "Spine"
+    },
+    {
+     "bone": "chest",
+     "human": "Chest"
+    },
+    {
+     "bone": "neck",
+     "human": "Neck"
+    },
+    {
+     "bone": "head",
+     "human": "Head"
+    },
+    {
+     "bone": "eye.L",
+     "human": "LeftEye"
+    },
+    {
+     "bone": "eye.R",
+     "human": "RightEye"
+    },
+    {
+     "bone": "clavicle.L",
+     "human": "LeftShoulder"
+    },
+    {
+     "bone": "upper_arm.L",
+     "human": "LeftUpperArm"
+    },
+    {
+     "bone": "forearm.L",
+     "human": "LeftLowerArm"
+    },
+    {
+     "bone": "hand.L",
+     "human": "LeftHand"
+    },
+    {
+     "bone": "clavicle.R",
+     "human": "RightShoulder"
+    },
+    {
+     "bone": "upper_arm.R",
+     "human": "RightUpperArm"
+    },
+    {
+     "bone": "forearm.R",
+     "human": "RightLowerArm"
+    },
+    {
+     "bone": "hand.R",
+     "human": "RightHand"
+    },
+    {
+     "bone": "thigh.L",
+     "human": "LeftUpperLeg"
+    },
+    {
+     "bone": "shin.L",
+     "human": "LeftLowerLeg"
+    },
+    {
+     "bone": "foot.L",
+     "human": "LeftFoot"
+    },
+    {
+     "bone": "toes.L",
+     "human": "LeftToes"
+    },
+    {
+     "bone": "thigh.R",
+     "human": "RightUpperLeg"
+    },
+    {
+     "bone": "shin.R",
+     "human": "RightLowerLeg"
+    },
+    {
+     "bone": "foot.R",
+     "human": "RightFoot"
+    },
+    {
+     "bone": "toes.R",
+     "human": "RightToes"
+    },
+    {
+     "bone": "thumb.L",
+     "human": "Left Thumb Proximal"
+    },
+    {
+     "bone": "finger_01.L",
+     "human": "Left Index Proximal"
+    },
+    {
+     "bone": "finger_02.L",
+     "human": "Left Middle Proximal"
+    },
+    {
+     "bone": "finger_03.L",
+     "human": "Left Ring Proximal"
+    },
+    {
+     "bone": "finger_04.L",
+     "human": "Left Little Proximal"
+    },
+    {
+     "bone": "thumb.R",
+     "human": "Right Thumb Proximal"
+    },
+    {
+     "bone": "finger_01.R",
+     "human": "Right Index Proximal"
+    },
+    {
+     "bone": "finger_02.R",
+     "human": "Right Middle Proximal"
+    },
+    {
+     "bone": "finger_03.R",
+     "human": "Right Ring Proximal"
+    },
+    {
+     "bone": "finger_04.R",
+     "human": "Right Little Proximal"
+    }
+   ],
+   "missingRequiredBones": [],
+   "heightM": 2.253,
+   "feetZ": 0.002,
+   "faceForwardBlender": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "triangles": 74386,
+   "shapeKeys": [
+    "Mouth_Ah",
+    "Mouth_Ee",
+    "Mouth_FV",
+    "Mouth_MBP",
+    "Mouth_O"
+   ],
+   "hiddenAtStart": [],
+   "droppedModifiers": [],
+   "materials": 20,
+   "notes": "Same guard in duty dress (tall headgear / spear: the bounds include it)."
+  },
+  "Halwai": {
+   "id": "Halwai",
+   "source": "Blender/Halwai.blend",
+   "collection": "CH_Halwai",
+   "rig": "Halwai_Rig",
+   "fbx": "Assets/Art/E01/RoughCut/Cast/Halwai/Halwai.fbx",
+   "bytes": 25690700,
+   "bones": [
+    "root",
+    "hips",
+    "spine",
+    "chest",
+    "neck",
+    "head",
+    "eye.L",
+    "eye.R",
+    "clavicle.L",
+    "upper_arm.L",
+    "forearm.L",
+    "hand.L",
+    "finger_01.L",
+    "finger_01_mid.L",
+    "finger_01_tip.L",
+    "finger_02.L",
+    "finger_02_mid.L",
+    "finger_02_tip.L",
+    "finger_03.L",
+    "finger_03_mid.L",
+    "finger_03_tip.L",
+    "finger_04.L",
+    "finger_04_mid.L",
+    "finger_04_tip.L",
+    "thumb.L",
+    "thumb_tip.L",
+    "clavicle.R",
+    "upper_arm.R",
+    "forearm.R",
+    "hand.R",
+    "finger_01.R",
+    "finger_01_mid.R",
+    "finger_01_tip.R",
+    "finger_02.R",
+    "finger_02_mid.R",
+    "finger_02_tip.R",
+    "finger_03.R",
+    "finger_03_mid.R",
+    "finger_03_tip.R",
+    "finger_04.R",
+    "finger_04_mid.R",
+    "finger_04_tip.R",
+    "thumb.R",
+    "thumb_tip.R",
+    "thigh.L",
+    "shin.L",
+    "foot.L",
+    "toes.L",
+    "thigh.R",
+    "shin.R",
+    "foot.R",
+    "toes.R"
+   ],
+   "humanBones": [
+    {
+     "bone": "hips",
+     "human": "Hips"
+    },
+    {
+     "bone": "spine",
+     "human": "Spine"
+    },
+    {
+     "bone": "chest",
+     "human": "Chest"
+    },
+    {
+     "bone": "neck",
+     "human": "Neck"
+    },
+    {
+     "bone": "head",
+     "human": "Head"
+    },
+    {
+     "bone": "eye.L",
+     "human": "LeftEye"
+    },
+    {
+     "bone": "eye.R",
+     "human": "RightEye"
+    },
+    {
+     "bone": "clavicle.L",
+     "human": "LeftShoulder"
+    },
+    {
+     "bone": "upper_arm.L",
+     "human": "LeftUpperArm"
+    },
+    {
+     "bone": "forearm.L",
+     "human": "LeftLowerArm"
+    },
+    {
+     "bone": "hand.L",
+     "human": "LeftHand"
+    },
+    {
+     "bone": "clavicle.R",
+     "human": "RightShoulder"
+    },
+    {
+     "bone": "upper_arm.R",
+     "human": "RightUpperArm"
+    },
+    {
+     "bone": "forearm.R",
+     "human": "RightLowerArm"
+    },
+    {
+     "bone": "hand.R",
+     "human": "RightHand"
+    },
+    {
+     "bone": "thigh.L",
+     "human": "LeftUpperLeg"
+    },
+    {
+     "bone": "shin.L",
+     "human": "LeftLowerLeg"
+    },
+    {
+     "bone": "foot.L",
+     "human": "LeftFoot"
+    },
+    {
+     "bone": "toes.L",
+     "human": "LeftToes"
+    },
+    {
+     "bone": "thigh.R",
+     "human": "RightUpperLeg"
+    },
+    {
+     "bone": "shin.R",
+     "human": "RightLowerLeg"
+    },
+    {
+     "bone": "foot.R",
+     "human": "RightFoot"
+    },
+    {
+     "bone": "toes.R",
+     "human": "RightToes"
+    },
+    {
+     "bone": "thumb.L",
+     "human": "Left Thumb Proximal"
+    },
+    {
+     "bone": "thumb_tip.L",
+     "human": "Left Thumb Intermediate"
+    },
+    {
+     "bone": "finger_01.L",
+     "human": "Left Index Proximal"
+    },
+    {
+     "bone": "finger_01_mid.L",
+     "human": "Left Index Intermediate"
+    },
+    {
+     "bone": "finger_01_tip.L",
+     "human": "Left Index Distal"
+    },
+    {
+     "bone": "finger_02.L",
+     "human": "Left Middle Proximal"
+    },
+    {
+     "bone": "finger_02_mid.L",
+     "human": "Left Middle Intermediate"
+    },
+    {
+     "bone": "finger_02_tip.L",
+     "human": "Left Middle Distal"
+    },
+    {
+     "bone": "finger_03.L",
+     "human": "Left Ring Proximal"
+    },
+    {
+     "bone": "finger_03_mid.L",
+     "human": "Left Ring Intermediate"
+    },
+    {
+     "bone": "finger_03_tip.L",
+     "human": "Left Ring Distal"
+    },
+    {
+     "bone": "finger_04.L",
+     "human": "Left Little Proximal"
+    },
+    {
+     "bone": "finger_04_mid.L",
+     "human": "Left Little Intermediate"
+    },
+    {
+     "bone": "finger_04_tip.L",
+     "human": "Left Little Distal"
+    },
+    {
+     "bone": "thumb.R",
+     "human": "Right Thumb Proximal"
+    },
+    {
+     "bone": "thumb_tip.R",
+     "human": "Right Thumb Intermediate"
+    },
+    {
+     "bone": "finger_01.R",
+     "human": "Right Index Proximal"
+    },
+    {
+     "bone": "finger_01_mid.R",
+     "human": "Right Index Intermediate"
+    },
+    {
+     "bone": "finger_01_tip.R",
+     "human": "Right Index Distal"
+    },
+    {
+     "bone": "finger_02.R",
+     "human": "Right Middle Proximal"
+    },
+    {
+     "bone": "finger_02_mid.R",
+     "human": "Right Middle Intermediate"
+    },
+    {
+     "bone": "finger_02_tip.R",
+     "human": "Right Middle Distal"
+    },
+    {
+     "bone": "finger_03.R",
+     "human": "Right Ring Proximal"
+    },
+    {
+     "bone": "finger_03_mid.R",
+     "human": "Right Ring Intermediate"
+    },
+    {
+     "bone": "finger_03_tip.R",
+     "human": "Right Ring Distal"
+    },
+    {
+     "bone": "finger_04.R",
+     "human": "Right Little Proximal"
+    },
+    {
+     "bone": "finger_04_mid.R",
+     "human": "Right Little Intermediate"
+    },
+    {
+     "bone": "finger_04_tip.R",
+     "human": "Right Little Distal"
+    }
+   ],
+   "missingRequiredBones": [],
+   "heightM": 1.6535,
+   "feetZ": -0.0005,
+   "faceForwardBlender": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "triangles": 587314,
+   "shapeKeys": [
+    "Blink",
+    "Frown",
+    "Lip follow",
+    "Mouth_Ah",
+    "Mouth_Consonant",
+    "Mouth_Ee",
+    "Mouth_FV",
+    "Mouth_L",
+    "Mouth_MBP",
+    "Mouth_O",
+    "Mouth_U",
+    "Raise",
+    "Show",
+    "Smile",
+    "Worry"
+   ],
+   "hiddenAtStart": [],
+   "droppedModifiers": [],
+   "materials": 35,
+   "notes": "Rooftop witness. Strand groom meshes make the file large."
+  },
+  "BellBoy": {
+   "id": "BellBoy",
+   "source": "Blender/Characters/Ghanti_Ladka/Ghanti_Ladka.blend",
+   "collection": "CH_GhantiLadka",
+   "rig": "GhantiLadka_Rig",
+   "fbx": "Assets/Art/E01/RoughCut/Cast/BellBoy/BellBoy.fbx",
+   "bytes": 9459244,
+   "bones": [
+    "root",
+    "hips",
+    "spine",
+    "chest",
+    "neck",
+    "head",
+    "eye.L",
+    "eye.R",
+    "clavicle.L",
+    "upper_arm.L",
+    "forearm.L",
+    "hand.L",
+    "finger_01.L",
+    "finger_02.L",
+    "finger_03.L",
+    "finger_04.L",
+    "thumb.L",
+    "clavicle.R",
+    "upper_arm.R",
+    "forearm.R",
+    "hand.R",
+    "finger_01.R",
+    "finger_02.R",
+    "finger_03.R",
+    "finger_04.R",
+    "thumb.R",
+    "thigh.L",
+    "shin.L",
+    "foot.L",
+    "toes.L",
+    "thigh.R",
+    "shin.R",
+    "foot.R",
+    "toes.R"
+   ],
+   "humanBones": [
+    {
+     "bone": "hips",
+     "human": "Hips"
+    },
+    {
+     "bone": "spine",
+     "human": "Spine"
+    },
+    {
+     "bone": "chest",
+     "human": "Chest"
+    },
+    {
+     "bone": "neck",
+     "human": "Neck"
+    },
+    {
+     "bone": "head",
+     "human": "Head"
+    },
+    {
+     "bone": "eye.L",
+     "human": "LeftEye"
+    },
+    {
+     "bone": "eye.R",
+     "human": "RightEye"
+    },
+    {
+     "bone": "clavicle.L",
+     "human": "LeftShoulder"
+    },
+    {
+     "bone": "upper_arm.L",
+     "human": "LeftUpperArm"
+    },
+    {
+     "bone": "forearm.L",
+     "human": "LeftLowerArm"
+    },
+    {
+     "bone": "hand.L",
+     "human": "LeftHand"
+    },
+    {
+     "bone": "clavicle.R",
+     "human": "RightShoulder"
+    },
+    {
+     "bone": "upper_arm.R",
+     "human": "RightUpperArm"
+    },
+    {
+     "bone": "forearm.R",
+     "human": "RightLowerArm"
+    },
+    {
+     "bone": "hand.R",
+     "human": "RightHand"
+    },
+    {
+     "bone": "thigh.L",
+     "human": "LeftUpperLeg"
+    },
+    {
+     "bone": "shin.L",
+     "human": "LeftLowerLeg"
+    },
+    {
+     "bone": "foot.L",
+     "human": "LeftFoot"
+    },
+    {
+     "bone": "toes.L",
+     "human": "LeftToes"
+    },
+    {
+     "bone": "thigh.R",
+     "human": "RightUpperLeg"
+    },
+    {
+     "bone": "shin.R",
+     "human": "RightLowerLeg"
+    },
+    {
+     "bone": "foot.R",
+     "human": "RightFoot"
+    },
+    {
+     "bone": "toes.R",
+     "human": "RightToes"
+    },
+    {
+     "bone": "thumb.L",
+     "human": "Left Thumb Proximal"
+    },
+    {
+     "bone": "finger_01.L",
+     "human": "Left Index Proximal"
+    },
+    {
+     "bone": "finger_02.L",
+     "human": "Left Middle Proximal"
+    },
+    {
+     "bone": "finger_03.L",
+     "human": "Left Ring Proximal"
+    },
+    {
+     "bone": "finger_04.L",
+     "human": "Left Little Proximal"
+    },
+    {
+     "bone": "thumb.R",
+     "human": "Right Thumb Proximal"
+    },
+    {
+     "bone": "finger_01.R",
+     "human": "Right Index Proximal"
+    },
+    {
+     "bone": "finger_02.R",
+     "human": "Right Middle Proximal"
+    },
+    {
+     "bone": "finger_03.R",
+     "human": "Right Ring Proximal"
+    },
+    {
+     "bone": "finger_04.R",
+     "human": "Right Little Proximal"
+    }
+   ],
+   "missingRequiredBones": [],
+   "heightM": 1.2979,
+   "feetZ": 0.002,
+   "faceForwardBlender": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "triangles": 257804,
+   "shapeKeys": [
+    "Mouth_Ah",
+    "Mouth_Ee",
+    "Mouth_FV",
+    "Mouth_MBP",
+    "Mouth_O"
+   ],
+   "hiddenAtStart": [],
+   "droppedModifiers": [],
+   "materials": 23,
+   "notes": "The bell boy (front roof)."
+  },
+  "WitnessA": {
+   "id": "WitnessA",
+   "source": "Blender/Characters/Citizen_Witnesses/Citizen_Witnesses.blend",
+   "collection": "CH_CitizenA",
+   "rig": "CitizenA_Rig",
+   "fbx": "Assets/Art/E01/RoughCut/Cast/WitnessA/WitnessA.fbx",
+   "bytes": 3678908,
+   "bones": [
+    "root",
+    "hips",
+    "spine",
+    "chest",
+    "neck",
+    "head",
+    "eye.L",
+    "eye.R",
+    "clavicle.L",
+    "upper_arm.L",
+    "forearm.L",
+    "hand.L",
+    "finger_01.L",
+    "finger_02.L",
+    "finger_03.L",
+    "finger_04.L",
+    "thumb.L",
+    "clavicle.R",
+    "upper_arm.R",
+    "forearm.R",
+    "hand.R",
+    "finger_01.R",
+    "finger_02.R",
+    "finger_03.R",
+    "finger_04.R",
+    "thumb.R",
+    "thigh.L",
+    "shin.L",
+    "foot.L",
+    "toes.L",
+    "thigh.R",
+    "shin.R",
+    "foot.R",
+    "toes.R"
+   ],
+   "humanBones": [
+    {
+     "bone": "hips",
+     "human": "Hips"
+    },
+    {
+     "bone": "spine",
+     "human": "Spine"
+    },
+    {
+     "bone": "chest",
+     "human": "Chest"
+    },
+    {
+     "bone": "neck",
+     "human": "Neck"
+    },
+    {
+     "bone": "head",
+     "human": "Head"
+    },
+    {
+     "bone": "eye.L",
+     "human": "LeftEye"
+    },
+    {
+     "bone": "eye.R",
+     "human": "RightEye"
+    },
+    {
+     "bone": "clavicle.L",
+     "human": "LeftShoulder"
+    },
+    {
+     "bone": "upper_arm.L",
+     "human": "LeftUpperArm"
+    },
+    {
+     "bone": "forearm.L",
+     "human": "LeftLowerArm"
+    },
+    {
+     "bone": "hand.L",
+     "human": "LeftHand"
+    },
+    {
+     "bone": "clavicle.R",
+     "human": "RightShoulder"
+    },
+    {
+     "bone": "upper_arm.R",
+     "human": "RightUpperArm"
+    },
+    {
+     "bone": "forearm.R",
+     "human": "RightLowerArm"
+    },
+    {
+     "bone": "hand.R",
+     "human": "RightHand"
+    },
+    {
+     "bone": "thigh.L",
+     "human": "LeftUpperLeg"
+    },
+    {
+     "bone": "shin.L",
+     "human": "LeftLowerLeg"
+    },
+    {
+     "bone": "foot.L",
+     "human": "LeftFoot"
+    },
+    {
+     "bone": "toes.L",
+     "human": "LeftToes"
+    },
+    {
+     "bone": "thigh.R",
+     "human": "RightUpperLeg"
+    },
+    {
+     "bone": "shin.R",
+     "human": "RightLowerLeg"
+    },
+    {
+     "bone": "foot.R",
+     "human": "RightFoot"
+    },
+    {
+     "bone": "toes.R",
+     "human": "RightToes"
+    },
+    {
+     "bone": "thumb.L",
+     "human": "Left Thumb Proximal"
+    },
+    {
+     "bone": "finger_01.L",
+     "human": "Left Index Proximal"
+    },
+    {
+     "bone": "finger_02.L",
+     "human": "Left Middle Proximal"
+    },
+    {
+     "bone": "finger_03.L",
+     "human": "Left Ring Proximal"
+    },
+    {
+     "bone": "finger_04.L",
+     "human": "Left Little Proximal"
+    },
+    {
+     "bone": "thumb.R",
+     "human": "Right Thumb Proximal"
+    },
+    {
+     "bone": "finger_01.R",
+     "human": "Right Index Proximal"
+    },
+    {
+     "bone": "finger_02.R",
+     "human": "Right Middle Proximal"
+    },
+    {
+     "bone": "finger_03.R",
+     "human": "Right Ring Proximal"
+    },
+    {
+     "bone": "finger_04.R",
+     "human": "Right Little Proximal"
+    }
+   ],
+   "missingRequiredBones": [],
+   "heightM": 1.8563,
+   "feetZ": -0.0,
+   "faceForwardBlender": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "triangles": 70774,
+   "shapeKeys": [
+    "Mouth_Ah",
+    "Mouth_Ee",
+    "Mouth_FV",
+    "Mouth_MBP",
+    "Mouth_O"
+   ],
+   "hiddenAtStart": [],
+   "droppedModifiers": [],
+   "materials": 14,
+   "notes": "Citizen witness A, tall."
+  },
+  "WitnessB": {
+   "id": "WitnessB",
+   "source": "Blender/Characters/Citizen_Witnesses/Citizen_Witnesses.blend",
+   "collection": "CH_CitizenB",
+   "rig": "CitizenB_Rig",
+   "fbx": "Assets/Art/E01/RoughCut/Cast/WitnessB/WitnessB.fbx",
+   "bytes": 3814524,
+   "bones": [
+    "root",
+    "hips",
+    "spine",
+    "chest",
+    "neck",
+    "head",
+    "eye.L",
+    "eye.R",
+    "clavicle.L",
+    "upper_arm.L",
+    "forearm.L",
+    "hand.L",
+    "finger_01.L",
+    "finger_02.L",
+    "finger_03.L",
+    "finger_04.L",
+    "thumb.L",
+    "clavicle.R",
+    "upper_arm.R",
+    "forearm.R",
+    "hand.R",
+    "finger_01.R",
+    "finger_02.R",
+    "finger_03.R",
+    "finger_04.R",
+    "thumb.R",
+    "thigh.L",
+    "shin.L",
+    "foot.L",
+    "toes.L",
+    "thigh.R",
+    "shin.R",
+    "foot.R",
+    "toes.R"
+   ],
+   "humanBones": [
+    {
+     "bone": "hips",
+     "human": "Hips"
+    },
+    {
+     "bone": "spine",
+     "human": "Spine"
+    },
+    {
+     "bone": "chest",
+     "human": "Chest"
+    },
+    {
+     "bone": "neck",
+     "human": "Neck"
+    },
+    {
+     "bone": "head",
+     "human": "Head"
+    },
+    {
+     "bone": "eye.L",
+     "human": "LeftEye"
+    },
+    {
+     "bone": "eye.R",
+     "human": "RightEye"
+    },
+    {
+     "bone": "clavicle.L",
+     "human": "LeftShoulder"
+    },
+    {
+     "bone": "upper_arm.L",
+     "human": "LeftUpperArm"
+    },
+    {
+     "bone": "forearm.L",
+     "human": "LeftLowerArm"
+    },
+    {
+     "bone": "hand.L",
+     "human": "LeftHand"
+    },
+    {
+     "bone": "clavicle.R",
+     "human": "RightShoulder"
+    },
+    {
+     "bone": "upper_arm.R",
+     "human": "RightUpperArm"
+    },
+    {
+     "bone": "forearm.R",
+     "human": "RightLowerArm"
+    },
+    {
+     "bone": "hand.R",
+     "human": "RightHand"
+    },
+    {
+     "bone": "thigh.L",
+     "human": "LeftUpperLeg"
+    },
+    {
+     "bone": "shin.L",
+     "human": "LeftLowerLeg"
+    },
+    {
+     "bone": "foot.L",
+     "human": "LeftFoot"
+    },
+    {
+     "bone": "toes.L",
+     "human": "LeftToes"
+    },
+    {
+     "bone": "thigh.R",
+     "human": "RightUpperLeg"
+    },
+    {
+     "bone": "shin.R",
+     "human": "RightLowerLeg"
+    },
+    {
+     "bone": "foot.R",
+     "human": "RightFoot"
+    },
+    {
+     "bone": "toes.R",
+     "human": "RightToes"
+    },
+    {
+     "bone": "thumb.L",
+     "human": "Left Thumb Proximal"
+    },
+    {
+     "bone": "finger_01.L",
+     "human": "Left Index Proximal"
+    },
+    {
+     "bone": "finger_02.L",
+     "human": "Left Middle Proximal"
+    },
+    {
+     "bone": "finger_03.L",
+     "human": "Left Ring Proximal"
+    },
+    {
+     "bone": "finger_04.L",
+     "human": "Left Little Proximal"
+    },
+    {
+     "bone": "thumb.R",
+     "human": "Right Thumb Proximal"
+    },
+    {
+     "bone": "finger_01.R",
+     "human": "Right Index Proximal"
+    },
+    {
+     "bone": "finger_02.R",
+     "human": "Right Middle Proximal"
+    },
+    {
+     "bone": "finger_03.R",
+     "human": "Right Ring Proximal"
+    },
+    {
+     "bone": "finger_04.R",
+     "human": "Right Little Proximal"
+    }
+   ],
+   "missingRequiredBones": [],
+   "heightM": 1.638,
+   "feetZ": 0.0,
+   "faceForwardBlender": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "triangles": 73134,
+   "shapeKeys": [
+    "Mouth_Ah",
+    "Mouth_Ee",
+    "Mouth_FV",
+    "Mouth_MBP",
+    "Mouth_O"
+   ],
+   "hiddenAtStart": [],
+   "droppedModifiers": [],
+   "materials": 15,
+   "notes": "Citizen witness B, short."
+  },
+  "Nandu": {
+   "id": "Nandu",
+   "source": "Blender/Nandu.blend",
+   "collection": "CH_Nandu",
+   "rig": "Nandu_Rig",
+   "fbx": "Assets/Art/E01/RoughCut/Cast/Nandu/Nandu.fbx",
+   "bytes": 51773356,
+   "bones": [
+    "root",
+    "hips",
+    "spine",
+    "chest",
+    "neck",
+    "head",
+    "eye.L",
+    "eye.R",
+    "clavicle.L",
+    "upper_arm.L",
+    "forearm.L",
+    "hand.L",
+    "finger_01.L",
+    "finger_01_mid.L",
+    "finger_01_tip.L",
+    "finger_02.L",
+    "finger_02_mid.L",
+    "finger_02_tip.L",
+    "finger_03.L",
+    "finger_03_mid.L",
+    "finger_03_tip.L",
+    "finger_04.L",
+    "finger_04_mid.L",
+    "finger_04_tip.L",
+    "thumb.L",
+    "thumb_mid.L",
+    "thumb_tip.L",
+    "clavicle.R",
+    "upper_arm.R",
+    "forearm.R",
+    "hand.R",
+    "finger_01.R",
+    "finger_01_mid.R",
+    "finger_01_tip.R",
+    "finger_02.R",
+    "finger_02_mid.R",
+    "finger_02_tip.R",
+    "finger_03.R",
+    "finger_03_mid.R",
+    "finger_03_tip.R",
+    "finger_04.R",
+    "finger_04_mid.R",
+    "finger_04_tip.R",
+    "thumb.R",
+    "thumb_mid.R",
+    "thumb_tip.R",
+    "wrist_bind",
+    "wrist_bind.L",
+    "wrist_bind.R",
+    "thigh.L",
+    "shin.L",
+    "foot.L",
+    "toes.L",
+    "thigh.R",
+    "shin.R",
+    "foot.R",
+    "toes.R"
+   ],
+   "humanBones": [
+    {
+     "bone": "hips",
+     "human": "Hips"
+    },
+    {
+     "bone": "spine",
+     "human": "Spine"
+    },
+    {
+     "bone": "chest",
+     "human": "Chest"
+    },
+    {
+     "bone": "neck",
+     "human": "Neck"
+    },
+    {
+     "bone": "head",
+     "human": "Head"
+    },
+    {
+     "bone": "eye.L",
+     "human": "LeftEye"
+    },
+    {
+     "bone": "eye.R",
+     "human": "RightEye"
+    },
+    {
+     "bone": "clavicle.L",
+     "human": "LeftShoulder"
+    },
+    {
+     "bone": "upper_arm.L",
+     "human": "LeftUpperArm"
+    },
+    {
+     "bone": "forearm.L",
+     "human": "LeftLowerArm"
+    },
+    {
+     "bone": "hand.L",
+     "human": "LeftHand"
+    },
+    {
+     "bone": "clavicle.R",
+     "human": "RightShoulder"
+    },
+    {
+     "bone": "upper_arm.R",
+     "human": "RightUpperArm"
+    },
+    {
+     "bone": "forearm.R",
+     "human": "RightLowerArm"
+    },
+    {
+     "bone": "hand.R",
+     "human": "RightHand"
+    },
+    {
+     "bone": "thigh.L",
+     "human": "LeftUpperLeg"
+    },
+    {
+     "bone": "shin.L",
+     "human": "LeftLowerLeg"
+    },
+    {
+     "bone": "foot.L",
+     "human": "LeftFoot"
+    },
+    {
+     "bone": "toes.L",
+     "human": "LeftToes"
+    },
+    {
+     "bone": "thigh.R",
+     "human": "RightUpperLeg"
+    },
+    {
+     "bone": "shin.R",
+     "human": "RightLowerLeg"
+    },
+    {
+     "bone": "foot.R",
+     "human": "RightFoot"
+    },
+    {
+     "bone": "toes.R",
+     "human": "RightToes"
+    },
+    {
+     "bone": "thumb.L",
+     "human": "Left Thumb Proximal"
+    },
+    {
+     "bone": "thumb_mid.L",
+     "human": "Left Thumb Intermediate"
+    },
+    {
+     "bone": "thumb_tip.L",
+     "human": "Left Thumb Distal"
+    },
+    {
+     "bone": "finger_01.L",
+     "human": "Left Index Proximal"
+    },
+    {
+     "bone": "finger_01_mid.L",
+     "human": "Left Index Intermediate"
+    },
+    {
+     "bone": "finger_01_tip.L",
+     "human": "Left Index Distal"
+    },
+    {
+     "bone": "finger_02.L",
+     "human": "Left Middle Proximal"
+    },
+    {
+     "bone": "finger_02_mid.L",
+     "human": "Left Middle Intermediate"
+    },
+    {
+     "bone": "finger_02_tip.L",
+     "human": "Left Middle Distal"
+    },
+    {
+     "bone": "finger_03.L",
+     "human": "Left Ring Proximal"
+    },
+    {
+     "bone": "finger_03_mid.L",
+     "human": "Left Ring Intermediate"
+    },
+    {
+     "bone": "finger_03_tip.L",
+     "human": "Left Ring Distal"
+    },
+    {
+     "bone": "finger_04.L",
+     "human": "Left Little Proximal"
+    },
+    {
+     "bone": "finger_04_mid.L",
+     "human": "Left Little Intermediate"
+    },
+    {
+     "bone": "finger_04_tip.L",
+     "human": "Left Little Distal"
+    },
+    {
+     "bone": "thumb.R",
+     "human": "Right Thumb Proximal"
+    },
+    {
+     "bone": "thumb_mid.R",
+     "human": "Right Thumb Intermediate"
+    },
+    {
+     "bone": "thumb_tip.R",
+     "human": "Right Thumb Distal"
+    },
+    {
+     "bone": "finger_01.R",
+     "human": "Right Index Proximal"
+    },
+    {
+     "bone": "finger_01_mid.R",
+     "human": "Right Index Intermediate"
+    },
+    {
+     "bone": "finger_01_tip.R",
+     "human": "Right Index Distal"
+    },
+    {
+     "bone": "finger_02.R",
+     "human": "Right Middle Proximal"
+    },
+    {
+     "bone": "finger_02_mid.R",
+     "human": "Right Middle Intermediate"
+    },
+    {
+     "bone": "finger_02_tip.R",
+     "human": "Right Middle Distal"
+    },
+    {
+     "bone": "finger_03.R",
+     "human": "Right Ring Proximal"
+    },
+    {
+     "bone": "finger_03_mid.R",
+     "human": "Right Ring Intermediate"
+    },
+    {
+     "bone": "finger_03_tip.R",
+     "human": "Right Ring Distal"
+    },
+    {
+     "bone": "finger_04.R",
+     "human": "Right Little Proximal"
+    },
+    {
+     "bone": "finger_04_mid.R",
+     "human": "Right Little Intermediate"
+    },
+    {
+     "bone": "finger_04_tip.R",
+     "human": "Right Little Distal"
+    }
+   ],
+   "missingRequiredBones": [],
+   "heightM": 1.7025,
+   "feetZ": 0.0,
+   "faceForwardBlender": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "triangles": 1160328,
+   "shapeKeys": [
+    "Blink",
+    "Blink_L",
+    "Blink_R",
+    "Frown",
+    "Mouth_Ah",
+    "Mouth_Consonant",
+    "Mouth_Ee",
+    "Mouth_FV",
+    "Mouth_L",
+    "Mouth_MBP",
+    "Mouth_O",
+    "Mouth_U",
+    "Raise",
+    "Smile",
+    "Worry"
+   ],
+   "hiddenAtStart": [
+    "Nandu_Jute wrist rope L 1",
+    "Nandu_Jute wrist rope L 2",
+    "Nandu_Jute wrist rope L 3",
+    "Nandu_Jute wrist rope R 1",
+    "Nandu_Jute wrist rope R 2",
+    "Nandu_Jute wrist rope R 3",
+    "Nandu_Jute rope crossing 1",
+    "Nandu_Jute rope crossing 2",
+    "Nandu_Jute rope knot",
+    "Nandu_Jute rope lead end"
+   ],
+   "droppedModifiers": [],
+   "materials": 34,
+   "notes": "Gatekeeper. The wrist rope pieces (Nandu_Jute *) are exported but start hidden; show them for hands_bound."
+  },
+  "Daughter": {
+   "id": "Daughter",
+   "source": "Blender/Nandu_Daughter.blend",
+   "collection": "CH_NanduDaughter",
+   "rig": "NanduDaughter_Rig",
+   "fbx": "Assets/Art/E01/RoughCut/Cast/Daughter/Daughter.fbx",
+   "bytes": 18599068,
+   "bones": [
+    "root",
+    "hips",
+    "spine",
+    "chest",
+    "neck",
+    "head",
+    "eye.L",
+    "eye.R",
+    "clavicle.L",
+    "upper_arm.L",
+    "forearm.L",
+    "hand.L",
+    "finger_01.L",
+    "finger_01_mid.L",
+    "finger_01_tip.L",
+    "finger_02.L",
+    "finger_02_mid.L",
+    "finger_02_tip.L",
+    "finger_03.L",
+    "finger_03_mid.L",
+    "finger_03_tip.L",
+    "finger_04.L",
+    "finger_04_mid.L",
+    "finger_04_tip.L",
+    "thumb.L",
+    "thumb_mid.L",
+    "thumb_tip.L",
+    "prop.L",
+    "clavicle.R",
+    "upper_arm.R",
+    "forearm.R",
+    "hand.R",
+    "finger_01.R",
+    "finger_01_mid.R",
+    "finger_01_tip.R",
+    "finger_02.R",
+    "finger_02_mid.R",
+    "finger_02_tip.R",
+    "finger_03.R",
+    "finger_03_mid.R",
+    "finger_03_tip.R",
+    "finger_04.R",
+    "finger_04_mid.R",
+    "finger_04_tip.R",
+    "thumb.R",
+    "thumb_mid.R",
+    "thumb_tip.R",
+    "prop.R",
+    "thigh.L",
+    "shin.L",
+    "foot.L",
+    "toes.L",
+    "thigh.R",
+    "shin.R",
+    "foot.R",
+    "toes.R"
+   ],
+   "humanBones": [
+    {
+     "bone": "hips",
+     "human": "Hips"
+    },
+    {
+     "bone": "spine",
+     "human": "Spine"
+    },
+    {
+     "bone": "chest",
+     "human": "Chest"
+    },
+    {
+     "bone": "neck",
+     "human": "Neck"
+    },
+    {
+     "bone": "head",
+     "human": "Head"
+    },
+    {
+     "bone": "eye.L",
+     "human": "LeftEye"
+    },
+    {
+     "bone": "eye.R",
+     "human": "RightEye"
+    },
+    {
+     "bone": "clavicle.L",
+     "human": "LeftShoulder"
+    },
+    {
+     "bone": "upper_arm.L",
+     "human": "LeftUpperArm"
+    },
+    {
+     "bone": "forearm.L",
+     "human": "LeftLowerArm"
+    },
+    {
+     "bone": "hand.L",
+     "human": "LeftHand"
+    },
+    {
+     "bone": "clavicle.R",
+     "human": "RightShoulder"
+    },
+    {
+     "bone": "upper_arm.R",
+     "human": "RightUpperArm"
+    },
+    {
+     "bone": "forearm.R",
+     "human": "RightLowerArm"
+    },
+    {
+     "bone": "hand.R",
+     "human": "RightHand"
+    },
+    {
+     "bone": "thigh.L",
+     "human": "LeftUpperLeg"
+    },
+    {
+     "bone": "shin.L",
+     "human": "LeftLowerLeg"
+    },
+    {
+     "bone": "foot.L",
+     "human": "LeftFoot"
+    },
+    {
+     "bone": "toes.L",
+     "human": "LeftToes"
+    },
+    {
+     "bone": "thigh.R",
+     "human": "RightUpperLeg"
+    },
+    {
+     "bone": "shin.R",
+     "human": "RightLowerLeg"
+    },
+    {
+     "bone": "foot.R",
+     "human": "RightFoot"
+    },
+    {
+     "bone": "toes.R",
+     "human": "RightToes"
+    },
+    {
+     "bone": "thumb.L",
+     "human": "Left Thumb Proximal"
+    },
+    {
+     "bone": "thumb_mid.L",
+     "human": "Left Thumb Intermediate"
+    },
+    {
+     "bone": "thumb_tip.L",
+     "human": "Left Thumb Distal"
+    },
+    {
+     "bone": "finger_01.L",
+     "human": "Left Index Proximal"
+    },
+    {
+     "bone": "finger_01_mid.L",
+     "human": "Left Index Intermediate"
+    },
+    {
+     "bone": "finger_01_tip.L",
+     "human": "Left Index Distal"
+    },
+    {
+     "bone": "finger_02.L",
+     "human": "Left Middle Proximal"
+    },
+    {
+     "bone": "finger_02_mid.L",
+     "human": "Left Middle Intermediate"
+    },
+    {
+     "bone": "finger_02_tip.L",
+     "human": "Left Middle Distal"
+    },
+    {
+     "bone": "finger_03.L",
+     "human": "Left Ring Proximal"
+    },
+    {
+     "bone": "finger_03_mid.L",
+     "human": "Left Ring Intermediate"
+    },
+    {
+     "bone": "finger_03_tip.L",
+     "human": "Left Ring Distal"
+    },
+    {
+     "bone": "finger_04.L",
+     "human": "Left Little Proximal"
+    },
+    {
+     "bone": "finger_04_mid.L",
+     "human": "Left Little Intermediate"
+    },
+    {
+     "bone": "finger_04_tip.L",
+     "human": "Left Little Distal"
+    },
+    {
+     "bone": "thumb.R",
+     "human": "Right Thumb Proximal"
+    },
+    {
+     "bone": "thumb_mid.R",
+     "human": "Right Thumb Intermediate"
+    },
+    {
+     "bone": "thumb_tip.R",
+     "human": "Right Thumb Distal"
+    },
+    {
+     "bone": "finger_01.R",
+     "human": "Right Index Proximal"
+    },
+    {
+     "bone": "finger_01_mid.R",
+     "human": "Right Index Intermediate"
+    },
+    {
+     "bone": "finger_01_tip.R",
+     "human": "Right Index Distal"
+    },
+    {
+     "bone": "finger_02.R",
+     "human": "Right Middle Proximal"
+    },
+    {
+     "bone": "finger_02_mid.R",
+     "human": "Right Middle Intermediate"
+    },
+    {
+     "bone": "finger_02_tip.R",
+     "human": "Right Middle Distal"
+    },
+    {
+     "bone": "finger_03.R",
+     "human": "Right Ring Proximal"
+    },
+    {
+     "bone": "finger_03_mid.R",
+     "human": "Right Ring Intermediate"
+    },
+    {
+     "bone": "finger_03_tip.R",
+     "human": "Right Ring Distal"
+    },
+    {
+     "bone": "finger_04.R",
+     "human": "Right Little Proximal"
+    },
+    {
+     "bone": "finger_04_mid.R",
+     "human": "Right Little Intermediate"
+    },
+    {
+     "bone": "finger_04_tip.R",
+     "human": "Right Little Distal"
+    }
+   ],
+   "missingRequiredBones": [],
+   "heightM": 1.1014,
+   "feetZ": -0.0,
+   "faceForwardBlender": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "triangles": 621202,
+   "shapeKeys": [
+    "Blink",
+    "Frown",
+    "Mouth_Ah",
+    "Mouth_Consonant",
+    "Mouth_Ee",
+    "Mouth_FV",
+    "Mouth_L",
+    "Mouth_MBP",
+    "Mouth_O",
+    "Mouth_U",
+    "Raise",
+    "Show",
+    "Smile",
+    "Worry"
+   ],
+   "hiddenAtStart": [],
+   "droppedModifiers": [],
+   "materials": 33,
+   "notes": "Nandu's daughter, child rig (rests in a T-pose)."
+  },
+  "SailorA": {
+   "id": "SailorA",
+   "source": "Blender/Characters/Sailor_Assistants/Sailor_Assistants.blend",
+   "collection": "CH_SailorA",
+   "rig": "SailorA_Rig",
+   "fbx": "Assets/Art/E01/RoughCut/Cast/SailorA/SailorA.fbx",
+   "bytes": 4060524,
+   "bones": [
+    "root",
+    "hips",
+    "spine",
+    "chest",
+    "neck",
+    "head",
+    "eye.L",
+    "eye.R",
+    "clavicle.L",
+    "upper_arm.L",
+    "forearm.L",
+    "hand.L",
+    "finger_01.L",
+    "finger_02.L",
+    "finger_03.L",
+    "finger_04.L",
+    "thumb.L",
+    "clavicle.R",
+    "upper_arm.R",
+    "forearm.R",
+    "hand.R",
+    "finger_01.R",
+    "finger_02.R",
+    "finger_03.R",
+    "finger_04.R",
+    "thumb.R",
+    "thigh.L",
+    "shin.L",
+    "foot.L",
+    "toes.L",
+    "thigh.R",
+    "shin.R",
+    "foot.R",
+    "toes.R"
+   ],
+   "humanBones": [
+    {
+     "bone": "hips",
+     "human": "Hips"
+    },
+    {
+     "bone": "spine",
+     "human": "Spine"
+    },
+    {
+     "bone": "chest",
+     "human": "Chest"
+    },
+    {
+     "bone": "neck",
+     "human": "Neck"
+    },
+    {
+     "bone": "head",
+     "human": "Head"
+    },
+    {
+     "bone": "eye.L",
+     "human": "LeftEye"
+    },
+    {
+     "bone": "eye.R",
+     "human": "RightEye"
+    },
+    {
+     "bone": "clavicle.L",
+     "human": "LeftShoulder"
+    },
+    {
+     "bone": "upper_arm.L",
+     "human": "LeftUpperArm"
+    },
+    {
+     "bone": "forearm.L",
+     "human": "LeftLowerArm"
+    },
+    {
+     "bone": "hand.L",
+     "human": "LeftHand"
+    },
+    {
+     "bone": "clavicle.R",
+     "human": "RightShoulder"
+    },
+    {
+     "bone": "upper_arm.R",
+     "human": "RightUpperArm"
+    },
+    {
+     "bone": "forearm.R",
+     "human": "RightLowerArm"
+    },
+    {
+     "bone": "hand.R",
+     "human": "RightHand"
+    },
+    {
+     "bone": "thigh.L",
+     "human": "LeftUpperLeg"
+    },
+    {
+     "bone": "shin.L",
+     "human": "LeftLowerLeg"
+    },
+    {
+     "bone": "foot.L",
+     "human": "LeftFoot"
+    },
+    {
+     "bone": "toes.L",
+     "human": "LeftToes"
+    },
+    {
+     "bone": "thigh.R",
+     "human": "RightUpperLeg"
+    },
+    {
+     "bone": "shin.R",
+     "human": "RightLowerLeg"
+    },
+    {
+     "bone": "foot.R",
+     "human": "RightFoot"
+    },
+    {
+     "bone": "toes.R",
+     "human": "RightToes"
+    },
+    {
+     "bone": "thumb.L",
+     "human": "Left Thumb Proximal"
+    },
+    {
+     "bone": "finger_01.L",
+     "human": "Left Index Proximal"
+    },
+    {
+     "bone": "finger_02.L",
+     "human": "Left Middle Proximal"
+    },
+    {
+     "bone": "finger_03.L",
+     "human": "Left Ring Proximal"
+    },
+    {
+     "bone": "finger_04.L",
+     "human": "Left Little Proximal"
+    },
+    {
+     "bone": "thumb.R",
+     "human": "Right Thumb Proximal"
+    },
+    {
+     "bone": "finger_01.R",
+     "human": "Right Index Proximal"
+    },
+    {
+     "bone": "finger_02.R",
+     "human": "Right Middle Proximal"
+    },
+    {
+     "bone": "finger_03.R",
+     "human": "Right Ring Proximal"
+    },
+    {
+     "bone": "finger_04.R",
+     "human": "Right Little Proximal"
+    }
+   ],
+   "missingRequiredBones": [],
+   "heightM": 1.7673,
+   "feetZ": 0.0029,
+   "faceForwardBlender": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "triangles": 77722,
+   "shapeKeys": [
+    "Mouth_Ah",
+    "Mouth_Ee",
+    "Mouth_FV",
+    "Mouth_MBP",
+    "Mouth_O"
+   ],
+   "hiddenAtStart": [],
+   "droppedModifiers": [],
+   "materials": 16,
+   "notes": "List-writing sailor A."
+  },
+  "SailorB": {
+   "id": "SailorB",
+   "source": "Blender/Characters/Sailor_Assistants/Sailor_Assistants.blend",
+   "collection": "CH_SailorB",
+   "rig": "SailorB_Rig",
+   "fbx": "Assets/Art/E01/RoughCut/Cast/SailorB/SailorB.fbx",
+   "bytes": 4007596,
+   "bones": [
+    "root",
+    "hips",
+    "spine",
+    "chest",
+    "neck",
+    "head",
+    "eye.L",
+    "eye.R",
+    "clavicle.L",
+    "upper_arm.L",
+    "forearm.L",
+    "hand.L",
+    "finger_01.L",
+    "finger_02.L",
+    "finger_03.L",
+    "finger_04.L",
+    "thumb.L",
+    "clavicle.R",
+    "upper_arm.R",
+    "forearm.R",
+    "hand.R",
+    "finger_01.R",
+    "finger_02.R",
+    "finger_03.R",
+    "finger_04.R",
+    "thumb.R",
+    "thigh.L",
+    "shin.L",
+    "foot.L",
+    "toes.L",
+    "thigh.R",
+    "shin.R",
+    "foot.R",
+    "toes.R"
+   ],
+   "humanBones": [
+    {
+     "bone": "hips",
+     "human": "Hips"
+    },
+    {
+     "bone": "spine",
+     "human": "Spine"
+    },
+    {
+     "bone": "chest",
+     "human": "Chest"
+    },
+    {
+     "bone": "neck",
+     "human": "Neck"
+    },
+    {
+     "bone": "head",
+     "human": "Head"
+    },
+    {
+     "bone": "eye.L",
+     "human": "LeftEye"
+    },
+    {
+     "bone": "eye.R",
+     "human": "RightEye"
+    },
+    {
+     "bone": "clavicle.L",
+     "human": "LeftShoulder"
+    },
+    {
+     "bone": "upper_arm.L",
+     "human": "LeftUpperArm"
+    },
+    {
+     "bone": "forearm.L",
+     "human": "LeftLowerArm"
+    },
+    {
+     "bone": "hand.L",
+     "human": "LeftHand"
+    },
+    {
+     "bone": "clavicle.R",
+     "human": "RightShoulder"
+    },
+    {
+     "bone": "upper_arm.R",
+     "human": "RightUpperArm"
+    },
+    {
+     "bone": "forearm.R",
+     "human": "RightLowerArm"
+    },
+    {
+     "bone": "hand.R",
+     "human": "RightHand"
+    },
+    {
+     "bone": "thigh.L",
+     "human": "LeftUpperLeg"
+    },
+    {
+     "bone": "shin.L",
+     "human": "LeftLowerLeg"
+    },
+    {
+     "bone": "foot.L",
+     "human": "LeftFoot"
+    },
+    {
+     "bone": "toes.L",
+     "human": "LeftToes"
+    },
+    {
+     "bone": "thigh.R",
+     "human": "RightUpperLeg"
+    },
+    {
+     "bone": "shin.R",
+     "human": "RightLowerLeg"
+    },
+    {
+     "bone": "foot.R",
+     "human": "RightFoot"
+    },
+    {
+     "bone": "toes.R",
+     "human": "RightToes"
+    },
+    {
+     "bone": "thumb.L",
+     "human": "Left Thumb Proximal"
+    },
+    {
+     "bone": "finger_01.L",
+     "human": "Left Index Proximal"
+    },
+    {
+     "bone": "finger_02.L",
+     "human": "Left Middle Proximal"
+    },
+    {
+     "bone": "finger_03.L",
+     "human": "Left Ring Proximal"
+    },
+    {
+     "bone": "finger_04.L",
+     "human": "Left Little Proximal"
+    },
+    {
+     "bone": "thumb.R",
+     "human": "Right Thumb Proximal"
+    },
+    {
+     "bone": "finger_01.R",
+     "human": "Right Index Proximal"
+    },
+    {
+     "bone": "finger_02.R",
+     "human": "Right Middle Proximal"
+    },
+    {
+     "bone": "finger_03.R",
+     "human": "Right Ring Proximal"
+    },
+    {
+     "bone": "finger_04.R",
+     "human": "Right Little Proximal"
+    }
+   ],
+   "missingRequiredBones": [],
+   "heightM": 1.6716,
+   "feetZ": 0.0028,
+   "faceForwardBlender": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "triangles": 76670,
+   "shapeKeys": [
+    "Mouth_Ah",
+    "Mouth_Ee",
+    "Mouth_FV",
+    "Mouth_MBP",
+    "Mouth_O"
+   ],
+   "hiddenAtStart": [],
+   "droppedModifiers": [],
+   "materials": 17,
+   "notes": "List-writing sailor B."
+  },
+  "CrowdMan": {
+   "id": "CrowdMan",
+   "source": "Blender/Characters/Crowd_Kit/Crowd_Kit.blend",
+   "collection": "CH_CrowdMan",
+   "rig": "CrowdMan_Rig",
+   "fbx": "Assets/Art/E01/RoughCut/Cast/CrowdMan/CrowdMan.fbx",
+   "bytes": 3501708,
+   "bones": [
+    "root",
+    "hips",
+    "spine",
+    "chest",
+    "neck",
+    "head",
+    "eye.L",
+    "eye.R",
+    "clavicle.L",
+    "upper_arm.L",
+    "forearm.L",
+    "hand.L",
+    "finger_01.L",
+    "finger_02.L",
+    "finger_03.L",
+    "finger_04.L",
+    "thumb.L",
+    "clavicle.R",
+    "upper_arm.R",
+    "forearm.R",
+    "hand.R",
+    "finger_01.R",
+    "finger_02.R",
+    "finger_03.R",
+    "finger_04.R",
+    "thumb.R",
+    "thigh.L",
+    "shin.L",
+    "foot.L",
+    "toes.L",
+    "thigh.R",
+    "shin.R",
+    "foot.R",
+    "toes.R"
+   ],
+   "humanBones": [
+    {
+     "bone": "hips",
+     "human": "Hips"
+    },
+    {
+     "bone": "spine",
+     "human": "Spine"
+    },
+    {
+     "bone": "chest",
+     "human": "Chest"
+    },
+    {
+     "bone": "neck",
+     "human": "Neck"
+    },
+    {
+     "bone": "head",
+     "human": "Head"
+    },
+    {
+     "bone": "eye.L",
+     "human": "LeftEye"
+    },
+    {
+     "bone": "eye.R",
+     "human": "RightEye"
+    },
+    {
+     "bone": "clavicle.L",
+     "human": "LeftShoulder"
+    },
+    {
+     "bone": "upper_arm.L",
+     "human": "LeftUpperArm"
+    },
+    {
+     "bone": "forearm.L",
+     "human": "LeftLowerArm"
+    },
+    {
+     "bone": "hand.L",
+     "human": "LeftHand"
+    },
+    {
+     "bone": "clavicle.R",
+     "human": "RightShoulder"
+    },
+    {
+     "bone": "upper_arm.R",
+     "human": "RightUpperArm"
+    },
+    {
+     "bone": "forearm.R",
+     "human": "RightLowerArm"
+    },
+    {
+     "bone": "hand.R",
+     "human": "RightHand"
+    },
+    {
+     "bone": "thigh.L",
+     "human": "LeftUpperLeg"
+    },
+    {
+     "bone": "shin.L",
+     "human": "LeftLowerLeg"
+    },
+    {
+     "bone": "foot.L",
+     "human": "LeftFoot"
+    },
+    {
+     "bone": "toes.L",
+     "human": "LeftToes"
+    },
+    {
+     "bone": "thigh.R",
+     "human": "RightUpperLeg"
+    },
+    {
+     "bone": "shin.R",
+     "human": "RightLowerLeg"
+    },
+    {
+     "bone": "foot.R",
+     "human": "RightFoot"
+    },
+    {
+     "bone": "toes.R",
+     "human": "RightToes"
+    },
+    {
+     "bone": "thumb.L",
+     "human": "Left Thumb Proximal"
+    },
+    {
+     "bone": "finger_01.L",
+     "human": "Left Index Proximal"
+    },
+    {
+     "bone": "finger_02.L",
+     "human": "Left Middle Proximal"
+    },
+    {
+     "bone": "finger_03.L",
+     "human": "Left Ring Proximal"
+    },
+    {
+     "bone": "finger_04.L",
+     "human": "Left Little Proximal"
+    },
+    {
+     "bone": "thumb.R",
+     "human": "Right Thumb Proximal"
+    },
+    {
+     "bone": "finger_01.R",
+     "human": "Right Index Proximal"
+    },
+    {
+     "bone": "finger_02.R",
+     "human": "Right Middle Proximal"
+    },
+    {
+     "bone": "finger_03.R",
+     "human": "Right Ring Proximal"
+    },
+    {
+     "bone": "finger_04.R",
+     "human": "Right Little Proximal"
+    }
+   ],
+   "missingRequiredBones": [],
+   "heightM": 1.7751,
+   "feetZ": -0.0019,
+   "faceForwardBlender": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "triangles": 68598,
+   "shapeKeys": [
+    "Mouth_Ah",
+    "Mouth_Ee",
+    "Mouth_FV",
+    "Mouth_MBP",
+    "Mouth_O"
+   ],
+   "hiddenAtStart": [],
+   "droppedModifiers": [],
+   "materials": 15,
+   "notes": "Crowd kit body."
+  },
+  "CrowdWoman": {
+   "id": "CrowdWoman",
+   "source": "Blender/Characters/Crowd_Kit/Crowd_Kit.blend",
+   "collection": "CH_CrowdWoman",
+   "rig": "CrowdWoman_Rig",
+   "fbx": "Assets/Art/E01/RoughCut/Cast/CrowdWoman/CrowdWoman.fbx",
+   "bytes": 3488188,
+   "bones": [
+    "root",
+    "hips",
+    "spine",
+    "chest",
+    "neck",
+    "head",
+    "eye.L",
+    "eye.R",
+    "clavicle.L",
+    "upper_arm.L",
+    "forearm.L",
+    "hand.L",
+    "finger_01.L",
+    "finger_02.L",
+    "finger_03.L",
+    "finger_04.L",
+    "thumb.L",
+    "clavicle.R",
+    "upper_arm.R",
+    "forearm.R",
+    "hand.R",
+    "finger_01.R",
+    "finger_02.R",
+    "finger_03.R",
+    "finger_04.R",
+    "thumb.R",
+    "thigh.L",
+    "shin.L",
+    "foot.L",
+    "toes.L",
+    "thigh.R",
+    "shin.R",
+    "foot.R",
+    "toes.R"
+   ],
+   "humanBones": [
+    {
+     "bone": "hips",
+     "human": "Hips"
+    },
+    {
+     "bone": "spine",
+     "human": "Spine"
+    },
+    {
+     "bone": "chest",
+     "human": "Chest"
+    },
+    {
+     "bone": "neck",
+     "human": "Neck"
+    },
+    {
+     "bone": "head",
+     "human": "Head"
+    },
+    {
+     "bone": "eye.L",
+     "human": "LeftEye"
+    },
+    {
+     "bone": "eye.R",
+     "human": "RightEye"
+    },
+    {
+     "bone": "clavicle.L",
+     "human": "LeftShoulder"
+    },
+    {
+     "bone": "upper_arm.L",
+     "human": "LeftUpperArm"
+    },
+    {
+     "bone": "forearm.L",
+     "human": "LeftLowerArm"
+    },
+    {
+     "bone": "hand.L",
+     "human": "LeftHand"
+    },
+    {
+     "bone": "clavicle.R",
+     "human": "RightShoulder"
+    },
+    {
+     "bone": "upper_arm.R",
+     "human": "RightUpperArm"
+    },
+    {
+     "bone": "forearm.R",
+     "human": "RightLowerArm"
+    },
+    {
+     "bone": "hand.R",
+     "human": "RightHand"
+    },
+    {
+     "bone": "thigh.L",
+     "human": "LeftUpperLeg"
+    },
+    {
+     "bone": "shin.L",
+     "human": "LeftLowerLeg"
+    },
+    {
+     "bone": "foot.L",
+     "human": "LeftFoot"
+    },
+    {
+     "bone": "toes.L",
+     "human": "LeftToes"
+    },
+    {
+     "bone": "thigh.R",
+     "human": "RightUpperLeg"
+    },
+    {
+     "bone": "shin.R",
+     "human": "RightLowerLeg"
+    },
+    {
+     "bone": "foot.R",
+     "human": "RightFoot"
+    },
+    {
+     "bone": "toes.R",
+     "human": "RightToes"
+    },
+    {
+     "bone": "thumb.L",
+     "human": "Left Thumb Proximal"
+    },
+    {
+     "bone": "finger_01.L",
+     "human": "Left Index Proximal"
+    },
+    {
+     "bone": "finger_02.L",
+     "human": "Left Middle Proximal"
+    },
+    {
+     "bone": "finger_03.L",
+     "human": "Left Ring Proximal"
+    },
+    {
+     "bone": "finger_04.L",
+     "human": "Left Little Proximal"
+    },
+    {
+     "bone": "thumb.R",
+     "human": "Right Thumb Proximal"
+    },
+    {
+     "bone": "finger_01.R",
+     "human": "Right Index Proximal"
+    },
+    {
+     "bone": "finger_02.R",
+     "human": "Right Middle Proximal"
+    },
+    {
+     "bone": "finger_03.R",
+     "human": "Right Ring Proximal"
+    },
+    {
+     "bone": "finger_04.R",
+     "human": "Right Little Proximal"
+    }
+   ],
+   "missingRequiredBones": [],
+   "heightM": 1.6398,
+   "feetZ": -0.0018,
+   "faceForwardBlender": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "triangles": 67870,
+   "shapeKeys": [
+    "Mouth_Ah",
+    "Mouth_Ee",
+    "Mouth_FV",
+    "Mouth_MBP",
+    "Mouth_O"
+   ],
+   "hiddenAtStart": [],
+   "droppedModifiers": [],
+   "materials": 14,
+   "notes": "Crowd kit body; also used for Mausi, so keep it away from Mausi in crowd shots."
+  },
+  "CrowdElder": {
+   "id": "CrowdElder",
+   "source": "Blender/Characters/Crowd_Kit/Crowd_Kit.blend",
+   "collection": "CH_CrowdElder",
+   "rig": "CrowdElder_Rig",
+   "fbx": "Assets/Art/E01/RoughCut/Cast/CrowdElder/CrowdElder.fbx",
+   "bytes": 3629244,
+   "bones": [
+    "root",
+    "hips",
+    "spine",
+    "chest",
+    "neck",
+    "head",
+    "eye.L",
+    "eye.R",
+    "clavicle.L",
+    "upper_arm.L",
+    "forearm.L",
+    "hand.L",
+    "finger_01.L",
+    "finger_02.L",
+    "finger_03.L",
+    "finger_04.L",
+    "thumb.L",
+    "clavicle.R",
+    "upper_arm.R",
+    "forearm.R",
+    "hand.R",
+    "finger_01.R",
+    "finger_02.R",
+    "finger_03.R",
+    "finger_04.R",
+    "thumb.R",
+    "thigh.L",
+    "shin.L",
+    "foot.L",
+    "toes.L",
+    "thigh.R",
+    "shin.R",
+    "foot.R",
+    "toes.R"
+   ],
+   "humanBones": [
+    {
+     "bone": "hips",
+     "human": "Hips"
+    },
+    {
+     "bone": "spine",
+     "human": "Spine"
+    },
+    {
+     "bone": "chest",
+     "human": "Chest"
+    },
+    {
+     "bone": "neck",
+     "human": "Neck"
+    },
+    {
+     "bone": "head",
+     "human": "Head"
+    },
+    {
+     "bone": "eye.L",
+     "human": "LeftEye"
+    },
+    {
+     "bone": "eye.R",
+     "human": "RightEye"
+    },
+    {
+     "bone": "clavicle.L",
+     "human": "LeftShoulder"
+    },
+    {
+     "bone": "upper_arm.L",
+     "human": "LeftUpperArm"
+    },
+    {
+     "bone": "forearm.L",
+     "human": "LeftLowerArm"
+    },
+    {
+     "bone": "hand.L",
+     "human": "LeftHand"
+    },
+    {
+     "bone": "clavicle.R",
+     "human": "RightShoulder"
+    },
+    {
+     "bone": "upper_arm.R",
+     "human": "RightUpperArm"
+    },
+    {
+     "bone": "forearm.R",
+     "human": "RightLowerArm"
+    },
+    {
+     "bone": "hand.R",
+     "human": "RightHand"
+    },
+    {
+     "bone": "thigh.L",
+     "human": "LeftUpperLeg"
+    },
+    {
+     "bone": "shin.L",
+     "human": "LeftLowerLeg"
+    },
+    {
+     "bone": "foot.L",
+     "human": "LeftFoot"
+    },
+    {
+     "bone": "toes.L",
+     "human": "LeftToes"
+    },
+    {
+     "bone": "thigh.R",
+     "human": "RightUpperLeg"
+    },
+    {
+     "bone": "shin.R",
+     "human": "RightLowerLeg"
+    },
+    {
+     "bone": "foot.R",
+     "human": "RightFoot"
+    },
+    {
+     "bone": "toes.R",
+     "human": "RightToes"
+    },
+    {
+     "bone": "thumb.L",
+     "human": "Left Thumb Proximal"
+    },
+    {
+     "bone": "finger_01.L",
+     "human": "Left Index Proximal"
+    },
+    {
+     "bone": "finger_02.L",
+     "human": "Left Middle Proximal"
+    },
+    {
+     "bone": "finger_03.L",
+     "human": "Left Ring Proximal"
+    },
+    {
+     "bone": "finger_04.L",
+     "human": "Left Little Proximal"
+    },
+    {
+     "bone": "thumb.R",
+     "human": "Right Thumb Proximal"
+    },
+    {
+     "bone": "finger_01.R",
+     "human": "Right Index Proximal"
+    },
+    {
+     "bone": "finger_02.R",
+     "human": "Right Middle Proximal"
+    },
+    {
+     "bone": "finger_03.R",
+     "human": "Right Ring Proximal"
+    },
+    {
+     "bone": "finger_04.R",
+     "human": "Right Little Proximal"
+    }
+   ],
+   "missingRequiredBones": [],
+   "heightM": 1.6919,
+   "feetZ": -0.0018,
+   "faceForwardBlender": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "triangles": 67526,
+   "shapeKeys": [
+    "Mouth_Ah",
+    "Mouth_Ee",
+    "Mouth_FV",
+    "Mouth_MBP",
+    "Mouth_O"
+   ],
+   "hiddenAtStart": [],
+   "droppedModifiers": [],
+   "materials": 15,
+   "notes": "Crowd kit body."
+  },
+  "CrowdChild": {
+   "id": "CrowdChild",
+   "source": "Blender/Characters/Crowd_Kit/Crowd_Kit.blend",
+   "collection": "CH_CrowdChild",
+   "rig": "CrowdChild_Rig",
+   "fbx": "Assets/Art/E01/RoughCut/Cast/CrowdChild/CrowdChild.fbx",
+   "bytes": 15716476,
+   "bones": [
+    "root",
+    "hips",
+    "spine",
+    "chest",
+    "neck",
+    "head",
+    "eye.L",
+    "eye.R",
+    "clavicle.L",
+    "upper_arm.L",
+    "forearm.L",
+    "hand.L",
+    "finger_01.L",
+    "finger_01_mid.L",
+    "finger_01_tip.L",
+    "finger_02.L",
+    "finger_02_mid.L",
+    "finger_02_tip.L",
+    "finger_03.L",
+    "finger_03_mid.L",
+    "finger_03_tip.L",
+    "finger_04.L",
+    "finger_04_mid.L",
+    "finger_04_tip.L",
+    "thumb.L",
+    "thumb_mid.L",
+    "thumb_tip.L",
+    "prop.L",
+    "clavicle.R",
+    "upper_arm.R",
+    "forearm.R",
+    "hand.R",
+    "finger_01.R",
+    "finger_01_mid.R",
+    "finger_01_tip.R",
+    "finger_02.R",
+    "finger_02_mid.R",
+    "finger_02_tip.R",
+    "finger_03.R",
+    "finger_03_mid.R",
+    "finger_03_tip.R",
+    "finger_04.R",
+    "finger_04_mid.R",
+    "finger_04_tip.R",
+    "thumb.R",
+    "thumb_mid.R",
+    "thumb_tip.R",
+    "prop.R",
+    "thigh.L",
+    "shin.L",
+    "foot.L",
+    "toes.L",
+    "thigh.R",
+    "shin.R",
+    "foot.R",
+    "toes.R"
+   ],
+   "humanBones": [
+    {
+     "bone": "hips",
+     "human": "Hips"
+    },
+    {
+     "bone": "spine",
+     "human": "Spine"
+    },
+    {
+     "bone": "chest",
+     "human": "Chest"
+    },
+    {
+     "bone": "neck",
+     "human": "Neck"
+    },
+    {
+     "bone": "head",
+     "human": "Head"
+    },
+    {
+     "bone": "eye.L",
+     "human": "LeftEye"
+    },
+    {
+     "bone": "eye.R",
+     "human": "RightEye"
+    },
+    {
+     "bone": "clavicle.L",
+     "human": "LeftShoulder"
+    },
+    {
+     "bone": "upper_arm.L",
+     "human": "LeftUpperArm"
+    },
+    {
+     "bone": "forearm.L",
+     "human": "LeftLowerArm"
+    },
+    {
+     "bone": "hand.L",
+     "human": "LeftHand"
+    },
+    {
+     "bone": "clavicle.R",
+     "human": "RightShoulder"
+    },
+    {
+     "bone": "upper_arm.R",
+     "human": "RightUpperArm"
+    },
+    {
+     "bone": "forearm.R",
+     "human": "RightLowerArm"
+    },
+    {
+     "bone": "hand.R",
+     "human": "RightHand"
+    },
+    {
+     "bone": "thigh.L",
+     "human": "LeftUpperLeg"
+    },
+    {
+     "bone": "shin.L",
+     "human": "LeftLowerLeg"
+    },
+    {
+     "bone": "foot.L",
+     "human": "LeftFoot"
+    },
+    {
+     "bone": "toes.L",
+     "human": "LeftToes"
+    },
+    {
+     "bone": "thigh.R",
+     "human": "RightUpperLeg"
+    },
+    {
+     "bone": "shin.R",
+     "human": "RightLowerLeg"
+    },
+    {
+     "bone": "foot.R",
+     "human": "RightFoot"
+    },
+    {
+     "bone": "toes.R",
+     "human": "RightToes"
+    },
+    {
+     "bone": "thumb.L",
+     "human": "Left Thumb Proximal"
+    },
+    {
+     "bone": "thumb_mid.L",
+     "human": "Left Thumb Intermediate"
+    },
+    {
+     "bone": "thumb_tip.L",
+     "human": "Left Thumb Distal"
+    },
+    {
+     "bone": "finger_01.L",
+     "human": "Left Index Proximal"
+    },
+    {
+     "bone": "finger_01_mid.L",
+     "human": "Left Index Intermediate"
+    },
+    {
+     "bone": "finger_01_tip.L",
+     "human": "Left Index Distal"
+    },
+    {
+     "bone": "finger_02.L",
+     "human": "Left Middle Proximal"
+    },
+    {
+     "bone": "finger_02_mid.L",
+     "human": "Left Middle Intermediate"
+    },
+    {
+     "bone": "finger_02_tip.L",
+     "human": "Left Middle Distal"
+    },
+    {
+     "bone": "finger_03.L",
+     "human": "Left Ring Proximal"
+    },
+    {
+     "bone": "finger_03_mid.L",
+     "human": "Left Ring Intermediate"
+    },
+    {
+     "bone": "finger_03_tip.L",
+     "human": "Left Ring Distal"
+    },
+    {
+     "bone": "finger_04.L",
+     "human": "Left Little Proximal"
+    },
+    {
+     "bone": "finger_04_mid.L",
+     "human": "Left Little Intermediate"
+    },
+    {
+     "bone": "finger_04_tip.L",
+     "human": "Left Little Distal"
+    },
+    {
+     "bone": "thumb.R",
+     "human": "Right Thumb Proximal"
+    },
+    {
+     "bone": "thumb_mid.R",
+     "human": "Right Thumb Intermediate"
+    },
+    {
+     "bone": "thumb_tip.R",
+     "human": "Right Thumb Distal"
+    },
+    {
+     "bone": "finger_01.R",
+     "human": "Right Index Proximal"
+    },
+    {
+     "bone": "finger_01_mid.R",
+     "human": "Right Index Intermediate"
+    },
+    {
+     "bone": "finger_01_tip.R",
+     "human": "Right Index Distal"
+    },
+    {
+     "bone": "finger_02.R",
+     "human": "Right Middle Proximal"
+    },
+    {
+     "bone": "finger_02_mid.R",
+     "human": "Right Middle Intermediate"
+    },
+    {
+     "bone": "finger_02_tip.R",
+     "human": "Right Middle Distal"
+    },
+    {
+     "bone": "finger_03.R",
+     "human": "Right Ring Proximal"
+    },
+    {
+     "bone": "finger_03_mid.R",
+     "human": "Right Ring Intermediate"
+    },
+    {
+     "bone": "finger_03_tip.R",
+     "human": "Right Ring Distal"
+    },
+    {
+     "bone": "finger_04.R",
+     "human": "Right Little Proximal"
+    },
+    {
+     "bone": "finger_04_mid.R",
+     "human": "Right Little Intermediate"
+    },
+    {
+     "bone": "finger_04_tip.R",
+     "human": "Right Little Distal"
+    }
+   ],
+   "missingRequiredBones": [],
+   "heightM": 1.0561,
+   "feetZ": -0.0051,
+   "faceForwardBlender": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "triangles": 480802,
+   "shapeKeys": [
+    "Blink",
+    "Frown",
+    "Mouth_Ah",
+    "Mouth_Consonant",
+    "Mouth_Ee",
+    "Mouth_FV",
+    "Mouth_L",
+    "Mouth_MBP",
+    "Mouth_O",
+    "Mouth_U",
+    "Raise",
+    "Show",
+    "Smile",
+    "Worry"
+   ],
+   "hiddenAtStart": [],
+   "droppedModifiers": [],
+   "materials": 30,
+   "notes": "Crowd kit child, child rig."
+  }
+ },
+ "roughCut": {
+  "Guard": [
+   "Guard",
+   "Guard_Duty"
+  ],
+  "Clerk": [
+   "Clerk"
+  ],
+  "Halwai": [
+   "Halwai"
+  ],
+  "Neighbour": [
+   "Neighbour"
+  ],
+  "BellBoy": [
+   "BellBoy"
+  ],
+  "Mausi": [
+   "CrowdWoman"
+  ],
+  "WitnessA": [
+   "WitnessA"
+  ],
+  "WitnessB": [
+   "WitnessB"
+  ],
+  "Nandu": [
+   "Nandu"
+  ],
+  "Daughter": [
+   "Daughter"
+  ],
+  "Sailors": [
+   "SailorA",
+   "SailorB"
+  ],
+  "Crowd": [
+   "CrowdMan",
+   "CrowdWoman",
+   "CrowdElder",
+   "CrowdChild"
+  ]
+ },
+ "coordinates": "Unity = (Blender x, Blender z, Blender y); metres; +Y up, +Z north.",
+ "props": {
+  "Horse": {
+   "id": "Horse",
+   "fbx": "Assets/Art/E01/RoughCut/Props/Horse/Horse.fbx",
+   "bytes": 661020,
+   "triangles": 37600,
+   "sizeM": [
+    1.13534,
+    1.78,
+    2.66379
+   ],
+   "shapeKeys": [],
+   "notes": "group_horse: Vikram's horse with bridle, mane, saddle and tether rope. Static mesh (no rig). Origin between the hooves; it faces Blender -Y like the cast."
+  },
+  "order": {
+   "id": "order",
+   "fbx": "Assets/Art/E01/RoughCut/Props/order/order.fbx",
+   "bytes": 108796,
+   "triangles": 3296,
+   "sizeM": [
+    0.24,
+    0.0006,
+    0.32
+   ],
+   "shapeKeys": [
+    "Corner_Curl",
+    "Crumple",
+    "Fold_Half",
+    "Fold_Third"
+   ],
+   "notes": "The royal order to arrest Nandu (SC05), with the royal seal. Paper 0.24 x 0.32 m, origin at its centre; shape keys Fold_Half, Fold_Third, Corner_Curl, Crumple."
+  },
+  "order_returned": {
+   "id": "order_returned",
+   "fbx": "Assets/Art/E01/RoughCut/Props/order_returned/order_returned.fbx",
+   "bytes": 108828,
+   "triangles": 3296,
+   "sizeM": [
+    0.24,
+    0.0006,
+    0.32
+   ],
+   "shapeKeys": [
+    "Corner_Curl",
+    "Crumple",
+    "Fold_Half",
+    "Fold_Third"
+   ],
+   "notes": "The same order with the clerk's return written beneath. Paper 0.24 x 0.32 m, origin at its centre; shape keys Fold_Half, Fold_Third, Corner_Curl, Crumple."
+  },
+  "list": {
+   "id": "list",
+   "fbx": "Assets/Art/E01/RoughCut/Props/list/list.fbx",
+   "bytes": 108764,
+   "triangles": 3296,
+   "sizeM": [
+    0.24,
+    0.0006,
+    0.32
+   ],
+   "shapeKeys": [
+    "Corner_Curl",
+    "Crumple",
+    "Fold_Half",
+    "Fold_Third"
+   ],
+   "notes": "The sailors' arrival-order list from the refuge slope. Paper 0.24 x 0.32 m, origin at its centre; shape keys Fold_Half, Fold_Third, Corner_Curl, Crumple."
+  },
+  "page_seal": {
+   "id": "page_seal",
+   "fbx": "Assets/Art/E01/RoughCut/Props/page_seal/page_seal.fbx",
+   "bytes": 108780,
+   "triangles": 3296,
+   "sizeM": [
+    0.24,
+    0.0006,
+    0.32
+   ],
+   "shapeKeys": [
+    "Corner_Curl",
+    "Crumple",
+    "Fold_Half",
+    "Fold_Third"
+   ],
+   "notes": "Page with Vikram's own seal (SC06), same seal as the order. Paper 0.24 x 0.32 m, origin at its centre; shape keys Fold_Half, Fold_Third, Corner_Curl, Crumple."
+  },
+  "page_mohalla": {
+   "id": "page_mohalla",
+   "fbx": "Assets/Art/E01/RoughCut/Props/page_mohalla/page_mohalla.fbx",
+   "bytes": 108780,
+   "triangles": 3296,
+   "sizeM": [
+    0.24,
+    0.0006,
+    0.32
+   ],
+   "shapeKeys": [
+    "Corner_Curl",
+    "Crumple",
+    "Fold_Half",
+    "Fold_Third"
+   ],
+   "notes": "The mohalla tally page Betal hands over (SC06). Paper 0.24 x 0.32 m, origin at its centre; shape keys Fold_Half, Fold_Third, Corner_Curl, Crumple."
+  },
+  "statement_1": {
+   "id": "statement_1",
+   "fbx": "Assets/Art/E01/RoughCut/Props/statement_1/statement_1.fbx",
+   "bytes": 108780,
+   "triangles": 3296,
+   "sizeM": [
+    0.24,
+    0.01285,
+    0.32
+   ],
+   "shapeKeys": [
+    "Corner_Curl",
+    "Crumple",
+    "Fold_Half",
+    "Fold_Third"
+   ],
+   "notes": "Witness statement 1 of 7 (SC01 reading). Paper 0.24 x 0.32 m, origin at its centre; shape keys Fold_Half, Fold_Third, Corner_Curl, Crumple."
+  },
+  "statement_2": {
+   "id": "statement_2",
+   "fbx": "Assets/Art/E01/RoughCut/Props/statement_2/statement_2.fbx",
+   "bytes": 108780,
+   "triangles": 3296,
+   "sizeM": [
+    0.24,
+    0.0006,
+    0.32
+   ],
+   "shapeKeys": [
+    "Corner_Curl",
+    "Crumple",
+    "Fold_Half",
+    "Fold_Third"
+   ],
+   "notes": "Witness statement 2 of 7 (SC01 reading). Paper 0.24 x 0.32 m, origin at its centre; shape keys Fold_Half, Fold_Third, Corner_Curl, Crumple."
+  },
+  "statement_3": {
+   "id": "statement_3",
+   "fbx": "Assets/Art/E01/RoughCut/Props/statement_3/statement_3.fbx",
+   "bytes": 108780,
+   "triangles": 3296,
+   "sizeM": [
+    0.24,
+    0.0006,
+    0.32
+   ],
+   "shapeKeys": [
+    "Corner_Curl",
+    "Crumple",
+    "Fold_Half",
+    "Fold_Third"
+   ],
+   "notes": "Witness statement 3 of 7 (SC01 reading). Paper 0.24 x 0.32 m, origin at its centre; shape keys Fold_Half, Fold_Third, Corner_Curl, Crumple."
+  },
+  "statement_4": {
+   "id": "statement_4",
+   "fbx": "Assets/Art/E01/RoughCut/Props/statement_4/statement_4.fbx",
+   "bytes": 108780,
+   "triangles": 3296,
+   "sizeM": [
+    0.24,
+    0.0006,
+    0.32
+   ],
+   "shapeKeys": [
+    "Corner_Curl",
+    "Crumple",
+    "Fold_Half",
+    "Fold_Third"
+   ],
+   "notes": "Witness statement 4 of 7 (SC01 reading). Paper 0.24 x 0.32 m, origin at its centre; shape keys Fold_Half, Fold_Third, Corner_Curl, Crumple."
+  },
+  "statement_5": {
+   "id": "statement_5",
+   "fbx": "Assets/Art/E01/RoughCut/Props/statement_5/statement_5.fbx",
+   "bytes": 108780,
+   "triangles": 3296,
+   "sizeM": [
+    0.24,
+    0.0006,
+    0.32
+   ],
+   "shapeKeys": [
+    "Corner_Curl",
+    "Crumple",
+    "Fold_Half",
+    "Fold_Third"
+   ],
+   "notes": "Witness statement 5 of 7 (SC01 reading). Paper 0.24 x 0.32 m, origin at its centre; shape keys Fold_Half, Fold_Third, Corner_Curl, Crumple."
+  },
+  "statement_6": {
+   "id": "statement_6",
+   "fbx": "Assets/Art/E01/RoughCut/Props/statement_6/statement_6.fbx",
+   "bytes": 108780,
+   "triangles": 3296,
+   "sizeM": [
+    0.24,
+    0.0006,
+    0.32
+   ],
+   "shapeKeys": [
+    "Corner_Curl",
+    "Crumple",
+    "Fold_Half",
+    "Fold_Third"
+   ],
+   "notes": "Witness statement 6 of 7 (SC01 reading). Paper 0.24 x 0.32 m, origin at its centre; shape keys Fold_Half, Fold_Third, Corner_Curl, Crumple."
+  },
+  "statement_7": {
+   "id": "statement_7",
+   "fbx": "Assets/Art/E01/RoughCut/Props/statement_7/statement_7.fbx",
+   "bytes": 108780,
+   "triangles": 3296,
+   "sizeM": [
+    0.24,
+    0.015,
+    0.11742
+   ],
+   "shapeKeys": [
+    "Corner_Curl",
+    "Crumple",
+    "Fold_Half",
+    "Fold_Third"
+   ],
+   "notes": "Witness statement 7 of 7 (SC01 reading). Paper 0.24 x 0.32 m, origin at its centre; shape keys Fold_Half, Fold_Third, Corner_Curl, Crumple."
+  },
+  "potli": {
+   "id": "potli",
+   "fbx": "Assets/Art/E01/RoughCut/Props/potli/potli.fbx",
+   "bytes": 83116,
+   "triangles": 1568,
+   "sizeM": [
+    0.26171,
+    0.29381,
+    0.26079
+   ],
+   "shapeKeys": [
+    "In_Hand",
+    "Open",
+    "Tied"
+   ],
+   "notes": "Oil-cloth bundle; shape keys Open, Tied, In_Hand."
+  },
+  "reed_boat": {
+   "id": "reed_boat",
+   "fbx": "Assets/Art/E01/RoughCut/Props/reed_boat/reed_boat.fbx",
+   "bytes": 58588,
+   "triangles": 3008,
+   "sizeM": [
+    0.13221,
+    0.03324,
+    0.048
+   ],
+   "shapeKeys": [],
+   "notes": "Reed toy boat (13 cm), origin and grip point at the centre of the hull bottom, length along Blender X."
+  },
+  "jalebi_dona": {
+   "id": "jalebi_dona",
+   "fbx": "Assets/Art/E01/RoughCut/Props/jalebi_dona/jalebi_dona.fbx",
+   "bytes": 137724,
+   "triangles": 6552,
+   "sizeM": [
+    0.1672,
+    0.07509,
+    0.16461
+   ],
+   "shapeKeys": [],
+   "notes": "Leaf bowl of jalebis (16 cm); origin at the bottom centre."
+  },
+  "jalebi_dona_string": {
+   "id": "jalebi_dona_string",
+   "fbx": "Assets/Art/E01/RoughCut/Props/jalebi_dona_string/jalebi_dona_string.fbx",
+   "bytes": 77116,
+   "triangles": 3248,
+   "sizeM": [
+    0.166,
+    2.60101,
+    0.16359
+   ],
+   "shapeKeys": [],
+   "notes": "The same dona on a string that runs 2.6 m up (SC01_SH05)."
+  },
+  "ledger": {
+   "id": "ledger",
+   "fbx": "Assets/Art/E01/RoughCut/Props/ledger/ledger.fbx",
+   "bytes": 52092,
+   "triangles": 2428,
+   "sizeM": [
+    0.4,
+    0.02163,
+    0.29
+   ],
+   "shapeKeys": [],
+   "notes": "The ghost ledger, open: 41 lines, 38 crossed in red. Lies flat, top edge towards Blender +Y."
+  },
+  "royal_seal": {
+   "id": "royal_seal",
+   "fbx": "Assets/Art/E01/RoughCut/Props/royal_seal/royal_seal.fbx",
+   "bytes": 21228,
+   "triangles": 560,
+   "sizeM": [
+    0.054,
+    0.071,
+    0.054
+   ],
+   "shapeKeys": [],
+   "notes": "Vikram's brass seal, 7 cm, standing on its face."
+  },
+  "red_thread": {
+   "id": "red_thread",
+   "fbx": "Assets/Art/E01/RoughCut/Props/red_thread/red_thread.fbx",
+   "bytes": 21420,
+   "triangles": 348,
+   "sizeM": [
+    0.11314,
+    0.00536,
+    0.02517
+   ],
+   "shapeKeys": [],
+   "notes": "The other half of the broken red thread (11 cm)."
+  },
+  "cut_plank": {
+   "id": "cut_plank",
+   "fbx": "Assets/Art/E01/RoughCut/Props/cut_plank/cut_plank.fbx",
+   "bytes": 35964,
+   "triangles": 1300,
+   "sizeM": [
+    1.3,
+    0.035,
+    0.24
+   ],
+   "shapeKeys": [],
+   "notes": "Boat plank 1.3 m along Blender X with a dead-straight saw cut; lies flat."
+  },
+  "gopal_boat": {
+   "id": "gopal_boat",
+   "fbx": "Assets/Art/E01/RoughCut/Props/gopal_boat/gopal_boat.fbx",
+   "bytes": 67788,
+   "triangles": 3520,
+   "sizeM": [
+    1.16925,
+    0.73957,
+    4.62347
+   ],
+   "shapeKeys": [],
+   "notes": "Gopal's boat, 4.6 m along Blender Y, keel at the origin; saw cut under the bottom, +X side."
+  },
+  "yagya_vedi": {
+   "id": "yagya_vedi",
+   "fbx": "Assets/Art/E01/RoughCut/Props/yagya_vedi/yagya_vedi.fbx",
+   "bytes": 159052,
+   "triangles": 11104,
+   "sizeM": [
+    1.30785,
+    0.86019,
+    1.30785
+   ],
+   "shapeKeys": [],
+   "notes": "Three-step fire altar 1.25 m wide with flames, kalash and coin plate."
+  },
+  "tree_hollow": {
+   "id": "tree_hollow",
+   "fbx": "Assets/Art/E01/RoughCut/Props/tree_hollow/tree_hollow.fbx",
+   "bytes": 146444,
+   "triangles": 7146,
+   "sizeM": [
+    0.63952,
+    0.89983,
+    0.25277
+   ],
+   "shapeKeys": [],
+   "notes": "Hollow of the banyan with oil and a broken red thread; front faces Blender -Y, origin at its centre."
+  },
+  "tree_hollow_glow": {
+   "id": "tree_hollow_glow",
+   "fbx": "Assets/Art/E01/RoughCut/Props/tree_hollow_glow/tree_hollow_glow.fbx",
+   "bytes": 157852,
+   "triangles": 7914,
+   "sizeM": [
+    0.63952,
+    0.89983,
+    0.25277
+   ],
+   "shapeKeys": [],
+   "notes": "The same hollow with the pale green glow inside."
+  },
+  "family_bundle": {
+   "id": "family_bundle",
+   "fbx": "Assets/Art/E01/RoughCut/Props/family_bundle/family_bundle.fbx",
+   "bytes": 53180,
+   "triangles": 2272,
+   "sizeM": [
+    0.54757,
+    0.38387,
+    0.36991
+   ],
+   "shapeKeys": [],
+   "notes": "Gopal's household bundle (0.42 m) with a lota."
+  },
+  "buffalo": {
+   "id": "buffalo",
+   "fbx": "Assets/Art/E01/RoughCut/Props/buffalo/buffalo.fbx",
+   "bytes": 136316,
+   "triangles": 8140,
+   "sizeM": [
+    0.8,
+    1.39295,
+    2.77903
+   ],
+   "shapeKeys": [],
+   "notes": "Lakshmi the buffalo, 2.7 m long, faces Blender -Y; origin on the ground at mid-body."
+  },
+  "ghat_riser": {
+   "id": "ghat_riser",
+   "fbx": "Assets/Art/E01/RoughCut/Props/ghat_riser/ghat_riser.fbx",
+   "bytes": 19020,
+   "triangles": 312,
+   "sizeM": [
+    37.29446,
+    0.4175,
+    0.12399
+   ],
+   "shapeKeys": [],
+   "notes": "Top riser of the ghat, 36 m along Blender X; origin at the quay edge, top at z 0."
+  }
+ }
+}

@@ -112,6 +112,38 @@ namespace Vikram.Editor.Series
                       $"{failed} characters without a humanoid avatar -> {ManifestPath}");
         }
 
+        /// <summary>
+        /// Imports only props: the ids of -roughProps a,b,c or, without it, every exported prop that has no prefab yet.
+        /// Updates the "props" part of the manifest and leaves the cast alone. -roughSets Town also imports those sets again.
+        /// </summary>
+        [MenuItem("Vikram/Rough Cut/Import New Props")]
+        public static void ImportProps()
+        {
+            AssetDatabase.Refresh(ImportAssetOptions.ForceSynchronousImport);
+            var export = ReadJson($"{Root}/Cast/Cast_Export.json").Child("props");
+            string[] args = System.Environment.GetCommandLineArgs();
+            int option = System.Array.IndexOf(args, "-roughProps");
+            string[] ids = option >= 0 && option < args.Length - 1
+                ? args[option + 1].Split(',').Select(s => s.Trim()).Where(s => s.Length > 0).ToArray()
+                : export.Keys.Where(id => !File.Exists(Disk($"{Prefabs}/Props/{id}.prefab"))).OrderBy(id => id).ToArray();
+            var manifest = ReadJson(ManifestPath);
+            var props = manifest.Child("props");
+            foreach (string id in ids)
+                props[id] = ImportProp(id, export.Child(id));
+            manifest["props"] = props;
+            option = System.Array.IndexOf(args, "-roughSets");
+            if (option >= 0 && option < args.Length - 1)
+            {
+                var sets = manifest.Child("sets");
+                foreach (string name in args[option + 1].Split(',').Select(s => s.Trim()).Where(s => s.Length > 0))
+                    sets[name] = ImportSet(name);
+                manifest["sets"] = sets;
+            }
+            File.WriteAllText(Disk(ManifestPath), RoughCutJson.Write(manifest), new UTF8Encoding(false));
+            AssetDatabase.SaveAssets();
+            Debug.Log($"VIKRAM ROUGHCUT PROPS IMPORTED {ids.Length}: {string.Join(", ", ids)}");
+        }
+
         [MenuItem("Vikram/Rough Cut/Import All and Render Proofs")]
         public static void ImportAndRenderProofs()
         {
@@ -778,8 +810,10 @@ namespace Vikram.Editor.Series
         public static void Stand(ref HumanPose pose)
         {
             float[] muscles = pose.muscles;
-            for (int i = 0; i < muscles.Length; i++) muscles[i] = 0f;
             string[] names = HumanTrait.MuscleName;
+            // A jaw muscle of 0 is a half-open mouth, so the jaw keeps the closed pose of the model.
+            for (int i = 0; i < muscles.Length; i++)
+                if (!names[i].StartsWith("Jaw", StringComparison.Ordinal)) muscles[i] = 0f;
             void SetMuscle(string name, float value)
             {
                 int index = Array.IndexOf(names, name);

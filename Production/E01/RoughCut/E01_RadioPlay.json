@@ -1,0 +1,89 @@
+{
+ "purpose": "Chapter 1 radio play: which music, room tone and effects play where. Mixed by Production/tools/radio_play.py on the timing in E01_RoughCut_Timeline.json.",
+ "notes": [
+  "music: take, from/to shot (inclusive), optional start_s inside the take and lufs. Music stops for the रुकिए pauses and for the buffalo joke.",
+  "beds: room tone for a range of shots; rms_db is its level before ducking.",
+  "effects: at = seconds from the start of the shot, or after = line number in the shot plus offset; peak_db is its peak."
+ ],
+ "levels": {"voice_lufs": -18, "music_lufs": -31, "music_duck_db": -8, "bed_duck_db": -4, "program_lufs": -16, "true_peak_db": -1.5},
+ "scene_gap_s": 1.5,
+ "scenes": {
+  "SC01": {
+   "room": "open",
+   "music": [{"take": "E01_sc02_smashan_30s_5202.wav", "from": "SC01_SH02", "to": "SC01_SH05"}],
+   "beds": [{"sfx": "night_wind", "rms_db": -43}, {"sfx": "crickets", "rms_db": -49}],
+   "effects": [
+    {"shot": "SC01_SH02", "sfx": "wind_gust", "at": 0.0, "peak_db": -17},
+    {"shot": "SC01_SH02", "sfx": "cloth_flap", "at": 0.4, "peak_db": -17},
+    {"shot": "SC01_SH03", "sfx": "ghost_hum", "at": -0.8, "peak_db": -24},
+    {"shot": "SC01_SH04", "sfx": "running_feet", "at": -0.2, "peak_db": -14},
+    {"shot": "SC01_SH04", "sfx": "dona_drop", "at": 0.7, "peak_db": -14},
+    {"shot": "SC01_SH05", "sfx": "rope_creak", "after": 1, "offset": 0.15, "peak_db": -17}
+   ]
+  },
+  "SC02": {
+   "room": "hall",
+   "music": [
+    {"take": "E01_sc04_court_20s_4602.wav", "from": "SC02_SH01", "to": "SC02_SH05"},
+    {"take": "E01_sc01_chamber_30s_5102.wav", "from": "SC02_SH06", "to": "SC02_SH07"}
+   ],
+   "beds": [{"sfx": "crowd_murmur", "rms_db": -42, "from": "SC02_SH01", "to": "SC02_SH02"}],
+   "effects": [{"shot": "SC02_SH02", "sfx": "crowd_gasp", "after": 2, "offset": 0.0, "peak_db": -17}]
+  },
+  "SC03": {
+   "room": "open",
+   "music": [
+    {"take": "E01_sc02_smashan_30s_5201.wav", "from": "SC03_SH01", "to": "SC03_SH05"},
+    {"take": "E01_sc03_reasoning_30s_5302.wav", "from": "SC03_SH06", "to": "SC03_SH09"},
+    {"take": "E01_sc03_reasoning_30s_5301.wav", "from": "SC03_SH10", "to": "SC03_SH11"}
+   ],
+   "beds": [{"sfx": "night_wind", "rms_db": -46}, {"sfx": "crickets", "rms_db": -50}],
+   "effects": [
+    {"shot": "SC03_SH06", "sfx": "footsteps_gravel", "at": -0.6, "peak_db": -24},
+    {"shot": "SC03_SH07", "sfx": "hop_steps", "after": 1, "offset": -0.5, "peak_db": -16}
+   ]
+  },
+  "SC04": {
+   "room": "street",
+   "music": [
+    {"take": "E01_bk_sc04_count_30s_6402.wav", "from": "SC04_SH01", "to": "SC04_SH04"},
+    {"take": "E01_sc04_river_20s_4623.wav", "from": "SC04_SH05", "to": "SC04_SH07"}
+   ],
+   "beds": [
+    {"sfx": "crowd_murmur", "rms_db": -52, "from": "SC04_SH01", "to": "SC04_SH04"},
+    {"sfx": "river_lap", "rms_db": -44, "from": "SC04_SH05", "to": "SC04_SH07"}
+   ],
+   "effects": [{"shot": "SC04_SH01", "sfx": "buffalo_moo", "after": 4, "offset": 0.12, "peak_db": -12}]
+  },
+  "SC05": {
+   "room": "hall",
+   "music": [
+    {"take": "E01_sc04_court_20s_4602.wav", "from": "SC05_SH01", "to": "SC05_SH04"},
+    {"take": "E01_sc05_darbar_30s_5503.wav", "from": "SC05_SH06", "to": "SC05_SH09"}
+   ],
+   "beds": [
+    {"sfx": "fire_crackle", "rms_db": -46},
+    {"sfx": "crowd_murmur", "rms_db": -44, "from": "SC05_SH01", "to": "SC05_SH01"}
+   ],
+   "effects": [
+    {"shot": "SC05_SH03", "sfx": "crowd_whisper", "after": 1, "offset": -0.3, "peak_db": -23},
+    {"shot": "SC05_SH05", "sfx": "buffalo_moo", "after": 1, "offset": 0.1, "peak_db": -12},
+    {"shot": "SC05_SH05", "sfx": "crowd_laugh", "after": 2, "offset": 0.1, "peak_db": -22},
+    {"shot": "SC05_SH05", "sfx": "crowd_laugh", "after": 3, "offset": -0.5, "peak_db": -14}
+   ]
+  },
+  "SC06": {
+   "room": "open",
+   "music": [
+    {"take": "E01_sc06_dusk_30s_5605.wav", "from": "SC06_SH01", "to": "SC06_SH02"},
+    {"take": "E01_sc06_dusk_30s_5605.wav", "from": "SC06_SH04", "to": "SC06_SH06"}
+   ],
+   "beds": [{"sfx": "night_wind", "rms_db": -48}, {"sfx": "crickets", "rms_db": -49}],
+   "effects": [
+    {"shot": "SC06_SH05", "sfx": "hop_steps", "after": 1, "offset": -0.4, "peak_db": -16},
+    {"shot": "SC06_SH05", "sfx": "leaves_rustle", "after": 1, "offset": 0.3, "peak_db": -20},
+    {"shot": "SC06_SH06", "sfx": "paper_flutter", "at": -0.3, "peak_db": -21}
+   ]
+  }
+ }
+}
