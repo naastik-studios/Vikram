@@ -98,4 +98,11 @@ These stay in the repository for reference. Do not use them for new work:
 
 ## Status
 
-On 24 December 2026, all 42 characters are finished: every person in Chapter 1, the main cast, and the named guests of the later chapters. Each has a Blender file, a review sheet and a humanoid Unity prefab with the Hindi mouth shapes. The [cast page](../Blender/Characters/CAST.md) lists them with their pictures.
+**Finished on 25 December 2026: all 42 characters.** They cover every person in Chapter 1, the main cast, and the named guests of the later chapters. Each has a Blender file, a review sheet and a humanoid Unity prefab with the Hindi mouth shapes. Their clothes are tested with raised and bent arms and, for Betal and the Clerk, sitting. The [cast page](../Blender/Characters/CAST.md) lists them with their pictures.
+
+**Use these characters in every video.** In each new chapter:
+
+1. Look the person up on the cast page and use the prefab `Unity/Assets/Art/Characters/<Name>/<Name>.prefab`. Do not build the person again, and do not use the older models.
+2. For a person in a crowd, use the crowd and support characters.
+3. Only for a named person who is not on the cast page, add a recipe as described under [Adding a character](#adding-a-character), and then a row on the cast page.
+4. If something looks wrong in a shot, fix the recipe or the builder, so that every later video gets the fix.

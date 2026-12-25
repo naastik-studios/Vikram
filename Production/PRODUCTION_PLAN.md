@@ -54,7 +54,7 @@ Each pass ends with a 1440p still or a short turntable that must be approved bef
 
 1. **Foundation.** URP, packages, shared shaders, text renderer and the intro and credits pipeline.
 2. **Voices and music.** Record reference clips, generate IndicF5 dialogue for SC04, regenerate the score with the new model, remix SC04 and judge it by ear.
-3. **Characters.** Rebuild Vikram, Betal and Gopal on MPFB2 bases (face shapes, visemes, Unity rigs), then the rest of the cast.
+3. **Characters.** Done: all 42 are finished on MPFB2 bases (face shapes, visemes, Unity rigs). Use them from the [cast page](../Blender/Characters/CAST.md) in every scene.
 4. **SC04 gold shot.** Take the existing 62 s testimony through all twelve passes. It becomes the reference for every other scene.
 5. **Remaining scenes.** SC02 and SC03 (smashan), SC01 (palace), SC05 (darbar), SC06 (dusk), each through the twelve passes.
 6. **Edit.** Assemble the full chapter with the intro and credits; final mix; delivery masters.

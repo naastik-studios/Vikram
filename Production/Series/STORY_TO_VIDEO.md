@@ -70,20 +70,40 @@ Rules:
 
 `roughcut_timeline.py` times every shot from the chosen takes. The dialogue, music and effects are then mixed into one WAV with nothing on screen, and the user listens straight through.
 
+- [radio_play.py](../tools/radio_play.py) does the mix. The sound plan is `Production/<episode>/RoughCut/<episode>_RadioPlay.json`: which music, room tone and effects play in which shot.
+- Effects come from the shared library, `Audio/SFX`, built by [sfx_library.py](../tools/sfx_library.py). Crowd sounds are layered from background voices made by [sfx_crowd_voices.py](../tools/sfx_crowd_voices.py). Build a sound once and reuse it.
+- Reuse music takes that already passed the gate before generating new ones.
+- The mix fails its check if any line stands less than 15 dB above the music and effects.
+
 🎧 **Gate 5, the big one.** Is it gripping, clear and funny **by ear alone**? Fix the script, the delivery or the timing here, where it is cheap. Picture work starts only when this passes.
 
 ## 6. Assets
 
 - List the new characters and props from the chapter's निर्माण नोट.
-- Build every human with MPFB 2 through `cast_build.py` ([HUMAN_MODELS.md](../HUMAN_MODELS.md)). Build the props in Blender, and add marks and cameras to the sets.
-- `export_roughcut_unity.py`, then `RoughCutImport` in Unity.
+- Use the finished characters from the [cast page](../../Blender/Characters/CAST.md). Only a named person who is not listed there is built new, with MPFB 2 through `cast_build.py` ([HUMAN_MODELS.md](../HUMAN_MODELS.md)). Build the props in Blender, and add marks and cameras to the sets.
+- Chapter props live in one script per chapter (`Blender/tools/chapter1_props.py`): one builder per prop, listed in `PROPS`. Run it with a picture path to look at them.
+- `export_roughcut_unity.py -- --props <ids>`, then `RoughCutImport.ImportProps` in Unity (new props only), or `ImportAll` for sets and cast too.
 
 ✅ **Gate 6:** every actor, prop, mark and camera in the script exists in `RoughCut_Manifest.json`.
 
 ## 7. Blockout film
 
-1. **Proof stills first:** `RoughCutBuild.RenderShotProofs`, one still per shot, takes about 15 minutes. Check framing, faces, blocking and anything blocking the camera, and fix those before the full render.
-2. **All scenes:** `RoughCutBuild.RenderScenes`, then `roughcut_assemble.py`.
+1. **Stage every shot** in the script JSON. Staging fields never change the timing, so the approved sound stays in place. Rerun `roughcut_timeline.py` after each change.
+2. **Proof stills:** `RoughCutBuild.RenderShotProofs`, one still per camera setup. Check framing, faces, hands, blocking and anything in front of the camera, and fix those before the full render. `ImportPropsAndRenderShotProofs` also imports new props first.
+3. **All scenes:** `RoughCutBuild.RenderScenes`, then `roughcut_assemble.py`, which lays the picture on the approved radio play without remixing it.
+
+### Staging fields
+
+Positions are Blender metres `[x, y, z]`; bearings are compass degrees (0 is north, +Y).
+
+| Field | What it does |
+| --- | --- |
+| `camera` | `{"near": actor, "framing", "from" or "yaw"}`, `{"over": actor, "near": actor, "side"}` over the shoulder, `{"two": [actors], "side"}`, `{"eye", "look", "fov"}`, or `{"set_camera"}`. All take `push` (slow move in) and `follow`. |
+| `cuts` | `[{"line": 2, "camera": ...}, {"at_s": 1.5, ...}]`: a new setup inside the shot, starting just before that line. It may replace `camera`, `actors`, `set_props` or `hide`. |
+| `actors` | `at` or `mark`, `face`, `look`, `pose`, `legs` (`stand`, `sit`, `sit_ground`, `kneel`, `ride`), `prop` and `prop_l` in the hands, `hand_l` and `hand_r` (a hand target), `point_at`, `move_to`, `attach` (carried). `spots` and `cast` place a crowd. |
+| `set_props` | `prop`, `at`, `face` or `yaw`, `tilt`, `to` and `window` (it moves), `light` (`color`, `range`, `intensity`, `from`, `flicker`). |
+
+Rules that made Chapter 1 readable: cut to whoever speaks, keep the camera on one side of two people, give every line a visible speaker or a reason not to, and show each clue in its own close-up.
 
 ✅ **Gate 7:** 🎧👀 the user watches the blockout.
 

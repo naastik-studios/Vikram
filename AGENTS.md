@@ -36,6 +36,8 @@ Notes:
 
 Build every human character, in every chapter, with **MPFB 2 (MakeHuman)** through `Blender/tools/cast_build.py` and a recipe in `cast_recipes*.py`. Do not hand-sculpt humans or add one-off builder scripts. See [Production/HUMAN_MODELS.md](Production/HUMAN_MODELS.md).
 
+All 42 characters are finished. Every video uses their Unity prefabs, listed in [Blender/Characters/CAST.md](Blender/Characters/CAST.md). Build a new human only for a named person who is not on that page.
+
 ## Layout
 
 See [README.md](README.md) for the file index, [Production/ART_PASSES.md](Production/ART_PASSES.md) for the art gates, and the per-character READMEs under `Blender/Characters/`.

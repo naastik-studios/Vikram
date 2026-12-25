@@ -2,6 +2,8 @@
 
 Every human in the series, built with MPFB 2 (MakeHuman) by [cast_build.py](../tools/cast_build.py). [HUMAN_MODELS.md](../../Production/HUMAN_MODELS.md) explains the method and the commands.
 
+**All 42 characters are finished (25 December 2026). Use them in every video:** take the prefab from the table below, and build a new person only when the story names someone who is not listed here.
+
 Each character `<Name>` has the same files:
 
 | File | Use |

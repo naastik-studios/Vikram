@@ -17,6 +17,7 @@ Shared production shaders live in `Assets/Shaders/Series`:
 | `Vikram/Series/Night Sky` | Moon, halo, cloud bands and stars |
 | `Vikram/Series/Text Reveal` | Ember-edged reveals for Hindi titles, captions and credits |
 
+The reusable series intro and end credits are in `Assets/Series`. See [Production/Series](../Production/Series/README.md).
 
 The ghat sightline scene below was generated for the Built-in pipeline. Its builder uses the `Standard` shader and built-in custom shaders, so in URP it renders without its materials until it is rebuilt ([production plan](../Production/PRODUCTION_PLAN.md)). The Gopal testimony is rebuilt for URP.
 
