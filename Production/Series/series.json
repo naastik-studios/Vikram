@@ -1,0 +1,36 @@
+{
+  "seriesTitleHi": "विक्रम-बेताल",
+  "seriesSubtitleHi": "तर्क पच्चीसी",
+  "presentsHi": "नास्तिक की प्रस्तुति",
+  "brand": {
+    "name": "Naastik | नास्तिक",
+    "wordmark": "NAASTIK",
+    "tagline": "Question everything.",
+    "taglineHi": "सोचो, समझो, फिर मानो",
+    "description": "Songs, satire, visuals, scientific temper, and rationalist internet culture.",
+    "website": "naastik.in",
+    "email": "connect@naastik.in",
+    "socials": [
+      { "label": "YouTube", "handle": "@NaastikAdda", "url": "https://www.youtube.com/@NaastikAdda" },
+      { "label": "Instagram", "handle": "@naastikofficial", "url": "https://www.instagram.com/naastikofficial/" },
+      { "label": "X", "handle": "@naastikadda", "url": "https://x.com/naastikadda" },
+      { "label": "Facebook", "handle": "/NaastikAdda", "url": "https://www.facebook.com/NaastikAdda/" },
+      { "label": "Spotify", "handle": "Naastik", "url": "https://open.spotify.com/artist/4PBPElrsDeAiBlzmos8GrA" },
+      { "label": "SoundCloud", "handle": "/naastikadda", "url": "https://soundcloud.com/naastikadda" },
+      { "label": "Suno", "handle": "@naastikadda", "url": "https://suno.com/@naastikadda" },
+      { "label": "Twitch", "handle": "/naastikadda", "url": "https://www.twitch.tv/naastikadda" },
+      { "label": "Patreon", "handle": "/naastik", "url": "https://patreon.com/naastik" }
+    ]
+  },
+  "credits": [
+    { "roleHi": "प्रस्तुति", "roleEn": "Presented by", "names": ["Naastik | नास्तिक"] },
+    { "roleHi": "कहानी और पटकथा", "roleEn": "Story & Screenplay", "names": ["Naastik"] },
+    { "roleHi": "निर्देशन", "roleEn": "Direction", "names": ["Naastik"] },
+    { "roleHi": "3D, एनिमेशन और रेंडरिंग", "roleEn": "3D, Animation & Rendering", "names": ["Naastik"] },
+    { "roleHi": "आवाज़ें", "roleEn": "Voices", "names": ["Naastik"], "episodeKey": "voices" },
+    { "roleHi": "संगीत", "roleEn": "Music", "names": ["Naastik"] },
+    { "roleHi": "औज़ार", "roleEn": "Made with", "names": ["Blender · Unity", "AI4Bharat IndicF5 · ACE-Step 1.5"] },
+    { "roleHi": "खुले संसाधन", "roleEn": "Open assets", "names": ["Human Base Meshes — Blender Studio (CC0)", "Poly Haven textures (CC0)", "Fonts: Rozha One, Tiro Devanagari Hindi, Mukta, Anton (SIL OFL)"] }
+  ],
+  "disclaimerHi": "यह कहानी काल्पनिक है और विक्रम-बेताल की लोककथाओं से प्रेरित है।"
+}
