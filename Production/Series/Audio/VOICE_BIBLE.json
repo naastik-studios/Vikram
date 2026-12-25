@@ -1,0 +1,67 @@
+{
+  "voices": {
+    "Vikram": {
+      "voice": "Rohit",
+      "person": "a young king in his early thirties, sharp and curious, with a clear, warm, mid-pitched voice and lively intelligence",
+      "pronoun": "he",
+      "seed": 4101,
+      "picked_from": "voice_design B:4101"
+    },
+    "Betal": {
+      "voice": "Yash",
+      "person": "a sly, amused, quick-witted man in his forties with a clear, lively, mid-to-high-pitched voice",
+      "pronoun": "he",
+      "seed": 4101,
+      "picked_from": "voice_design C:4101"
+    },
+    "Narrator": {
+      "voice": "Rani",
+      "person": "a woman in her thirties, a warm, engaging storyteller with a clear, expressive, mid-pitched voice",
+      "pronoun": "she",
+      "seed": 4101,
+      "picked_from": "voice_design B:4101"
+    },
+    "Ojha": {
+      "voice": "Harish",
+      "person": "a commanding holy man in his fifties with a deep, rich, resonant voice and a preacher's confidence",
+      "pronoun": "he",
+      "seed": 4101,
+      "picked_from": "voice_design D:4101"
+    },
+    "Clerk": {
+      "voice": "Chetan",
+      "person": "a middle-aged court clerk in his forties with a plain, precise, mid-pitched voice",
+      "pronoun": "he",
+      "seed": 4202,
+      "picked_from": "voice_design C:4202"
+    },
+    "Halwai": {
+      "voice": "Aryan",
+      "person": "a plump, older sweet-seller in his fifties with a full, round, warm voice",
+      "pronoun": "he",
+      "seed": 4101,
+      "picked_from": "voice_design A:4101"
+    },
+    "Chela": {
+      "voice": "Kiran",
+      "person": "a nervous young apprentice in his late teens with a light, clear, slightly high voice",
+      "pronoun": "he",
+      "seed": 4101,
+      "picked_from": "voice_design C:4101"
+    },
+    "Gopal": {
+      "voice": "Aman",
+      "person": "a boatman in his thirties with a warm, clear, mid-pitched voice",
+      "pronoun": "he",
+      "seed": null,
+      "picked_from": "locked without audition"
+    },
+    "Guard": {
+      "voice": "Nikhil",
+      "person": "a young palace guard in his twenties with a plain, clear, mid-pitched voice",
+      "pronoun": "he",
+      "seed": null,
+      "picked_from": "locked without audition"
+    }
+  }
+}

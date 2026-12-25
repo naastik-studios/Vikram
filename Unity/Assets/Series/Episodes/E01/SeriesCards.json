@@ -1,0 +1,175 @@
+{
+ "episode": "E01",
+ "roll": [
+  {
+   "kind": "roleHi",
+   "id": "Credit_00_RoleHi"
+  },
+  {
+   "kind": "roleEn",
+   "id": "Credit_00_RoleEn"
+  },
+  {
+   "kind": "name",
+   "id": "Credit_00_Name_0"
+  },
+  {
+   "kind": "gap"
+  },
+  {
+   "kind": "roleHi",
+   "id": "Credit_01_RoleHi"
+  },
+  {
+   "kind": "roleEn",
+   "id": "Credit_01_RoleEn"
+  },
+  {
+   "kind": "name",
+   "id": "Credit_01_Name_0"
+  },
+  {
+   "kind": "gap"
+  },
+  {
+   "kind": "roleHi",
+   "id": "Credit_02_RoleHi"
+  },
+  {
+   "kind": "roleEn",
+   "id": "Credit_02_RoleEn"
+  },
+  {
+   "kind": "name",
+   "id": "Credit_02_Name_0"
+  },
+  {
+   "kind": "gap"
+  },
+  {
+   "kind": "roleHi",
+   "id": "Credit_03_RoleHi"
+  },
+  {
+   "kind": "roleEn",
+   "id": "Credit_03_RoleEn"
+  },
+  {
+   "kind": "name",
+   "id": "Credit_03_Name_0"
+  },
+  {
+   "kind": "gap"
+  },
+  {
+   "kind": "roleHi",
+   "id": "Credit_04_RoleHi"
+  },
+  {
+   "kind": "roleEn",
+   "id": "Credit_04_RoleEn"
+  },
+  {
+   "kind": "name",
+   "id": "Credit_04_Name_0"
+  },
+  {
+   "kind": "gap"
+  },
+  {
+   "kind": "roleHi",
+   "id": "Credit_05_RoleHi"
+  },
+  {
+   "kind": "roleEn",
+   "id": "Credit_05_RoleEn"
+  },
+  {
+   "kind": "name",
+   "id": "Credit_05_Name_0"
+  },
+  {
+   "kind": "gap"
+  },
+  {
+   "kind": "roleHi",
+   "id": "Credit_06_RoleHi"
+  },
+  {
+   "kind": "roleEn",
+   "id": "Credit_06_RoleEn"
+  },
+  {
+   "kind": "name",
+   "id": "Credit_06_Name_0"
+  },
+  {
+   "kind": "name",
+   "id": "Credit_06_Name_1"
+  },
+  {
+   "kind": "gap"
+  },
+  {
+   "kind": "roleHi",
+   "id": "Credit_07_RoleHi"
+  },
+  {
+   "kind": "roleEn",
+   "id": "Credit_07_RoleEn"
+  },
+  {
+   "kind": "name",
+   "id": "Credit_07_Name_0"
+  },
+  {
+   "kind": "name",
+   "id": "Credit_07_Name_1"
+  },
+  {
+   "kind": "name",
+   "id": "Credit_07_Name_2"
+  },
+  {
+   "kind": "gap"
+  }
+ ],
+ "socials": [
+  {
+   "label": "Social_00_Label",
+   "handle": "Social_00_Handle"
+  },
+  {
+   "label": "Social_01_Label",
+   "handle": "Social_01_Handle"
+  },
+  {
+   "label": "Social_02_Label",
+   "handle": "Social_02_Handle"
+  },
+  {
+   "label": "Social_03_Label",
+   "handle": "Social_03_Handle"
+  },
+  {
+   "label": "Social_04_Label",
+   "handle": "Social_04_Handle"
+  },
+  {
+   "label": "Social_05_Label",
+   "handle": "Social_05_Handle"
+  },
+  {
+   "label": "Social_06_Label",
+   "handle": "Social_06_Handle"
+  },
+  {
+   "label": "Social_07_Label",
+   "handle": "Social_07_Handle"
+  },
+  {
+   "label": "Social_08_Label",
+   "handle": "Social_08_Handle"
+  }
+ ]
+}

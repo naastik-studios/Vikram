@@ -1,0 +1,116 @@
+{
+    "Card_ChapterNumber":  {
+                               "text":  "अध्याय १",
+                               "font":  "Mukta/#Mukta",
+                               "size":  130,
+                               "baseline":  146.9,
+                               "layoutWidth":  416.52000000000004,
+                               "layoutHeight":  216.06,
+                               "ink":  [
+                                           1.2999999523162842,
+                                           62.919998168945313,
+                                           410.02000737190247,
+                                           92.039993286132813
+                                       ],
+                               "png":  [
+                                           443,
+                                           125,
+                                           16
+                                       ]
+                           },
+    "Card_ChapterTitle":  {
+                              "text":  "सात गवाह, एक आवाज़",
+                              "font":  "RozhaOne/#Rozha One",
+                              "size":  230,
+                              "baseline":  229.54000000000002,
+                              "layoutWidth":  1944.65,
+                              "layoutHeight":  326.6,
+                              "ink":  [
+                                          -4.5999999046325684,
+                                          97.979995727539063,
+                                          1953.8499999046326,
+                                          169.96998596191406
+                                      ],
+                              "png":  [
+                                          2010,
+                                          226,
+                                          28
+                                      ]
+                          },
+    "Card_ChapterTitleEn":  {
+                                "text":  "SEVEN WITNESSES, ONE VOICE",
+                                "font":  "Mukta/#Mukta",
+                                "size":  70,
+                                "baseline":  79.100000000000009,
+                                "layoutWidth":  907.69,
+                                "layoutHeight":  116.34,
+                                "ink":  [
+                                            3.0099997520446777,
+                                            34.299999237060547,
+                                            902.09003686904907,
+                                            55.789997100830078
+                                        ],
+                                "png":  [
+                                            921,
+                                            74,
+                                            9
+                                        ]
+                            },
+    "End_Title":  {
+                      "text":  "अध्याय १ समाप्त",
+                      "font":  "TiroDevanagariHindi/#Tiro Devanagari Hindi",
+                      "size":  200,
+                      "baseline":  184,
+                      "layoutWidth":  1219,
+                      "layoutHeight":  266,
+                      "ink":  [
+                                  7.2000002861022949,
+                                  57.400001525878906,
+                                  1217.3999752998352,
+                                  130.59999847412109
+                              ],
+                      "png":  [
+                                  1266,
+                                  179,
+                                  24
+                              ]
+                  },
+    "End_NextLabel":  {
+                          "text":  "अगले अध्याय में",
+                          "font":  "Mukta/#Mukta",
+                          "size":  90,
+                          "baseline":  101.7,
+                          "layoutWidth":  485.73,
+                          "layoutHeight":  149.58,
+                          "ink":  [
+                                      1.3500000238418579,
+                                      21.779991149902344,
+                                      486.179998755455,
+                                      81.090003967285156
+                                  ],
+                          "png":  [
+                                      509,
+                                      104,
+                                      11
+                                  ]
+                      },
+    "End_NextTitle":  {
+                          "text":  "जिस मुहल्ले में कोई नहीं मरा",
+                          "font":  "RozhaOne/#Rozha One",
+                          "size":  150,
+                          "baseline":  149.70000000000002,
+                          "layoutWidth":  1503.75,
+                          "layoutHeight":  213,
+                          "ink":  [
+                                      -3,
+                                      25.049995422363281,
+                                      1509.75,
+                                      159.00000762939453
+                                  ],
+                          "png":  [
+                                      1546,
+                                      196,
+                                      18
+                                  ]
+                      }
+}
